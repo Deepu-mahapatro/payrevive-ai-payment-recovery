@@ -1,0 +1,63 @@
+# Local installation
+.receipt-install-v1
+.workspace/
+.venv/
+
+# Private configuration
+.env
+.env.*
+!.env.example
+credentials.key
+*.key
+*.pem
+
+# Development utilities
+project_structure.txt
+scripts/export_source_files.ps1
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Additional private files
+*.p12
+*.pfx
+*.dump
+credentials*.json
+secrets/
+*.env
+
+# Additional caches
+.mypy_cache/
+.ruff_cache/
+
+# Debugging outputs
+*debug*.txt
+*integration_source*.txt
+logs/
+
+# Local databases
+*.db
+*.db-*
+*.sqlite*
+
+# Generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+*.log
+*.tmp
+*.bak*
+*.zip
+
+# Local backups
+backups/
+reports/
+celerybeat-schedule*
+
+# Operating system files
+.DS_Store
+Thumbs.db
