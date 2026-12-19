@@ -1,0 +1,65 @@
+# Git
+.git
+.github
+
+# Environment files
+.env*
+**/.env*
+**/*.env
+.venv
+venv
+
+# Private application storage
+.workspace
+**/.workspace
+**/credentials.key
+**/secrets
+
+# Python cache
+**/__pycache__
+**/*.pyc
+**/*.pyo
+.pytest_cache
+.mypy_cache
+.ruff_cache
+
+# Testing coverage
+.coverage
+htmlcov
+
+# Database files
+**/*.db*
+**/*.sqlite*
+**/*.dump
+
+# Private credentials
+**/*.key
+**/*.pem
+**/*.p12
+**/*.pfx
+**/credentials*.json
+
+# Temporary files
+**/*.log
+**/*.tmp
+**/*.bak*
+**/*.zip
+
+# Development files
+.vscode
+.idea
+**/.ipynb_checkpoints
+
+# Logs and backups
+reports/
+backups/
+logs/
+
+# Celery
+celerybeat-schedule*
+
+# Debugging files
+*debug*.txt
+*integration_source*.txt
+automatic_recovery_complete.txt
+final_recovery_integration.txt
