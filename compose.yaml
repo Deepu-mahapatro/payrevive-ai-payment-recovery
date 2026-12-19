@@ -1,0 +1,69 @@
+name: payrevive
+x-app: &app
+  build: .
+  image: payrevive:local
+  user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
+  env_file: .env
+  init: true
+  stop_grace_period: 40s
+  environment:
+    PAYREVIVE_AUTH: clerk
+    PAYREVIVE_BIND: 0.0.0.0
+    PAYREVIVE_PYTHON: /opt/venv/bin/python
+    PAYREVIVE_STATE: /state
+    PAYREVIVE_KEY_DIR: /vault
+    RABBITMQ_HOST: broker
+    RABBITMQ_PORT: "5672"
+    RABBITMQ_VHOST: ${RABBITMQ_VHOST:-payment_recovery}
+    REDIS_URL: redis://cache:6379/0
+  volumes:
+    - ./.workspace:/state
+    - ${HOME}/.config/payrevive:/vault
+  depends_on:
+    cache:
+      condition: service_healthy
+    broker:
+      condition: service_healthy
+services:
+  web:
+    <<: *app
+    command: ["web"]
+    ports: ["127.0.0.1:8001:8001"]
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/health', timeout=5)"]
+      interval: 15s
+      timeout: 8s
+      retries: 8
+      start_period: 40s
+  worker:
+    <<: *app
+    profiles: [ledger]
+    command: ["worker"]
+  publisher:
+    <<: *app
+    profiles: [ledger]
+    command: ["publisher"]
+  automatic:
+    <<: *app
+    profiles: [automatic]
+    command: ["automatic"]
+  cache:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD","redis-cli","ping"]
+      interval: 5s
+      retries: 15
+  broker:
+    image: rabbitmq:4-alpine
+    hostname: broker
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_USERNAME:?Set RABBITMQ_USERNAME in .env}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD:?Set RABBITMQ_PASSWORD in .env}
+      RABBITMQ_DEFAULT_VHOST: ${RABBITMQ_VHOST:-payment_recovery}
+    volumes: [rabbit-data:/var/lib/rabbitmq]
+    healthcheck:
+      test: ["CMD","rabbitmq-diagnostics","-q","ping"]
+      interval: 10s
+      retries: 15
+volumes:
+  rabbit-data:
