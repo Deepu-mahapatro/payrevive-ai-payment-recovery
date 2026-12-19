@@ -1,0 +1,2 @@
+Predicted Cause,Confidence,Confidence Level,Explanation Status,Recovery Policy Allowed,Automatic Retry Allowed,Status
+AUTH_TIMEOUT,0.9992964605355804,HIGH,AVAILABLE,True,False,PASSED

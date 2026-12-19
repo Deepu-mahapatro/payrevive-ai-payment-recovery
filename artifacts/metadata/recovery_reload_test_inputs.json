@@ -1,0 +1,810 @@
+{
+  "simulation_only": true,
+  "policy_cases": [
+    {
+      "name": "HIGH_CONFIDENCE_NETWORK_FAILURE",
+      "seed": 42,
+      "decision_id": "RELOAD-TEST-001",
+      "diagnosis": {
+        "predicted_cause": "NETWORK_TRANSIENT",
+        "confidence": 0.99,
+        "confidence_level": "HIGH",
+        "confidence_verified": true,
+        "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+        "diagnosis_status": "ACCEPTED",
+        "explanation_status": "AVAILABLE",
+        "recovery_policy_allowed": true,
+        "manual_review_required": false,
+        "automatic_payment_retry_allowed": false,
+        "simulation_only": true
+      },
+      "payment_context": {
+        "predicted_cause": "NETWORK_TRANSIENT",
+        "payment_method": "CARD",
+        "amount": 1000.0,
+        "bank_success_rate_1h": 0.92,
+        "customer_success_rate_30d": 0.78,
+        "attempt_number": 1,
+        "diagnosis_confidence": 0.99
+      },
+      "operational_context": {
+        "payment_status": "FAILED",
+        "amount": 1000.0,
+        "attempt_number": 1,
+        "previous_attempt_resolved": true,
+        "retry_authorized": true,
+        "gateway_retry_allowed": true,
+        "customer_contact_allowed": true,
+        "bank_available": true
+      },
+      "expected_payload": {
+        "decision_id": "RELOAD-TEST-001",
+        "policy_version": "1.0.0",
+        "model_version": "1.0.0",
+        "decision_status": "RECOVERY_RECOMMENDED",
+        "selected_action": "NOTIFY_CUSTOMER",
+        "selection_method": "CONTEXT_AWARE_ENHANCED_THOMPSON_SAMPLING",
+        "eligible_actions": [
+          "DELAYED_RETRY",
+          "IMMEDIATE_RETRY",
+          "NOTIFY_CUSTOMER"
+        ],
+        "excluded_actions": {},
+        "context": {
+          "failure_cause": "NETWORK_TRANSIENT",
+          "payment_method": "CARD",
+          "bank_reliability": "HIGH",
+          "customer_reliability": "MEDIUM",
+          "amount_bucket": "MEDIUM",
+          "attempt_bucket": "FIRST"
+        },
+        "context_key": "[\"NETWORK_TRANSIENT\",\"CARD\",\"HIGH\",\"MEDIUM\",\"MEDIUM\",\"FIRST\"]",
+        "sampled_probability": 0.8968029669142108,
+        "posterior_mean": 0.5,
+        "action_scores": [
+          {
+            "action": "NOTIFY_CUSTOMER",
+            "alpha": 1.0,
+            "beta": 1.0,
+            "sampled_probability": 0.8968029669142108,
+            "posterior_mean": 0.5,
+            "observations": 0,
+            "mean_observed_cost": null
+          },
+          {
+            "action": "IMMEDIATE_RETRY",
+            "alpha": 1.0,
+            "beta": 1.0,
+            "sampled_probability": 0.6611679233762598,
+            "posterior_mean": 0.5,
+            "observations": 0,
+            "mean_observed_cost": null
+          },
+          {
+            "action": "DELAYED_RETRY",
+            "alpha": 1.0,
+            "beta": 1.0,
+            "sampled_probability": 0.22145847498048798,
+            "posterior_mean": 0.5,
+            "observations": 0,
+            "mean_observed_cost": null
+          }
+        ],
+        "diagnosis": {
+          "predicted_cause": "NETWORK_TRANSIENT",
+          "confidence": 0.99,
+          "confidence_level": "HIGH",
+          "confidence_verified": true,
+          "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+          "diagnosis_status": "ACCEPTED",
+          "explanation_status": "AVAILABLE",
+          "recovery_policy_allowed": true,
+          "manual_review_required": false,
+          "automatic_payment_retry_allowed": false,
+          "simulation_only": true
+        },
+        "amount": 1000.0,
+        "minimum_delay_minutes": 0,
+        "reason": "Highest sampled probability among eligible actions",
+        "learning_allowed": true,
+        "feedback_expected": true,
+        "simulation_only": true,
+        "automatic_payment_retry_allowed": false,
+        "execution_authorized": false,
+        "latency_ms": 0.18131100000573497
+      }
+    },
+    {
+      "name": "LOW_CONFIDENCE_FAILURE",
+      "seed": 42,
+      "decision_id": "RELOAD-TEST-002",
+      "diagnosis": {
+        "predicted_cause": "NETWORK_TRANSIENT",
+        "confidence": 0.4,
+        "confidence_level": "LOW",
+        "confidence_verified": true,
+        "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+        "diagnosis_status": "UNCERTAIN",
+        "explanation_status": "AVAILABLE",
+        "recovery_policy_allowed": false,
+        "manual_review_required": true,
+        "automatic_payment_retry_allowed": false,
+        "simulation_only": true
+      },
+      "payment_context": {
+        "predicted_cause": "NETWORK_TRANSIENT",
+        "payment_method": "CARD",
+        "amount": 1000.0,
+        "bank_success_rate_1h": 0.92,
+        "customer_success_rate_30d": 0.78,
+        "attempt_number": 1,
+        "diagnosis_confidence": 0.99
+      },
+      "operational_context": {
+        "payment_status": "FAILED",
+        "amount": 1000.0,
+        "attempt_number": 1,
+        "previous_attempt_resolved": true,
+        "retry_authorized": true,
+        "gateway_retry_allowed": true,
+        "customer_contact_allowed": true,
+        "bank_available": true
+      },
+      "expected_payload": {
+        "decision_id": "RELOAD-TEST-002",
+        "policy_version": "1.0.0",
+        "model_version": "1.0.0",
+        "decision_status": "MANUAL_REVIEW_REQUIRED",
+        "selected_action": "MANUAL_REVIEW",
+        "selection_method": "SAFETY_ROUTING",
+        "eligible_actions": [
+          "MANUAL_REVIEW"
+        ],
+        "excluded_actions": {},
+        "context": null,
+        "context_key": null,
+        "sampled_probability": null,
+        "posterior_mean": null,
+        "action_scores": [],
+        "diagnosis": {
+          "predicted_cause": "NETWORK_TRANSIENT",
+          "confidence": 0.4,
+          "confidence_level": "LOW",
+          "confidence_verified": true,
+          "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+          "diagnosis_status": "UNCERTAIN",
+          "explanation_status": "AVAILABLE",
+          "recovery_policy_allowed": false,
+          "manual_review_required": true,
+          "automatic_payment_retry_allowed": false,
+          "simulation_only": true
+        },
+        "amount": 1000.0,
+        "reason": "Diagnosis confidence is insufficient",
+        "learning_allowed": false,
+        "feedback_expected": false,
+        "simulation_only": true,
+        "automatic_payment_retry_allowed": false,
+        "execution_authorized": false,
+        "latency_ms": 0.017162999938591383
+      }
+    },
+    {
+      "name": "RETRY_NOT_AUTHORIZED",
+      "seed": 42,
+      "decision_id": "RELOAD-TEST-003",
+      "diagnosis": {
+        "predicted_cause": "NETWORK_TRANSIENT",
+        "confidence": 0.99,
+        "confidence_level": "HIGH",
+        "confidence_verified": true,
+        "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+        "diagnosis_status": "ACCEPTED",
+        "explanation_status": "AVAILABLE",
+        "recovery_policy_allowed": true,
+        "manual_review_required": false,
+        "automatic_payment_retry_allowed": false,
+        "simulation_only": true
+      },
+      "payment_context": {
+        "predicted_cause": "NETWORK_TRANSIENT",
+        "payment_method": "CARD",
+        "amount": 1000.0,
+        "bank_success_rate_1h": 0.92,
+        "customer_success_rate_30d": 0.78,
+        "attempt_number": 1,
+        "diagnosis_confidence": 0.99
+      },
+      "operational_context": {
+        "payment_status": "FAILED",
+        "amount": 1000.0,
+        "attempt_number": 1,
+        "previous_attempt_resolved": true,
+        "retry_authorized": false,
+        "gateway_retry_allowed": true,
+        "customer_contact_allowed": true,
+        "bank_available": true
+      },
+      "expected_payload": {
+        "decision_id": "RELOAD-TEST-003",
+        "policy_version": "1.0.0",
+        "model_version": "1.0.0",
+        "decision_status": "RECOVERY_RECOMMENDED",
+        "selected_action": "NOTIFY_CUSTOMER",
+        "selection_method": "CONTEXT_AWARE_ENHANCED_THOMPSON_SAMPLING",
+        "eligible_actions": [
+          "NOTIFY_CUSTOMER"
+        ],
+        "excluded_actions": {
+          "IMMEDIATE_RETRY": [
+            "Retry authorization missing"
+          ],
+          "DELAYED_RETRY": [
+            "Retry authorization missing"
+          ]
+        },
+        "context": {
+          "failure_cause": "NETWORK_TRANSIENT",
+          "payment_method": "CARD",
+          "bank_reliability": "HIGH",
+          "customer_reliability": "MEDIUM",
+          "amount_bucket": "MEDIUM",
+          "attempt_bucket": "FIRST"
+        },
+        "context_key": "[\"NETWORK_TRANSIENT\",\"CARD\",\"HIGH\",\"MEDIUM\",\"MEDIUM\",\"FIRST\"]",
+        "sampled_probability": 0.22145847498048798,
+        "posterior_mean": 0.5,
+        "action_scores": [
+          {
+            "action": "NOTIFY_CUSTOMER",
+            "alpha": 1.0,
+            "beta": 1.0,
+            "sampled_probability": 0.22145847498048798,
+            "posterior_mean": 0.5,
+            "observations": 0,
+            "mean_observed_cost": null
+          }
+        ],
+        "diagnosis": {
+          "predicted_cause": "NETWORK_TRANSIENT",
+          "confidence": 0.99,
+          "confidence_level": "HIGH",
+          "confidence_verified": true,
+          "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+          "diagnosis_status": "ACCEPTED",
+          "explanation_status": "AVAILABLE",
+          "recovery_policy_allowed": true,
+          "manual_review_required": false,
+          "automatic_payment_retry_allowed": false,
+          "simulation_only": true
+        },
+        "amount": 1000.0,
+        "minimum_delay_minutes": 0,
+        "reason": "Highest sampled probability among eligible actions",
+        "learning_allowed": true,
+        "feedback_expected": true,
+        "simulation_only": true,
+        "automatic_payment_retry_allowed": false,
+        "execution_authorized": false,
+        "latency_ms": 0.07035299995550304
+      }
+    },
+    {
+      "name": "PERMANENT_DECLINE",
+      "seed": 42,
+      "decision_id": "RELOAD-TEST-004",
+      "diagnosis": {
+        "predicted_cause": "PERMANENT_DECLINE",
+        "confidence": 0.99,
+        "confidence_level": "HIGH",
+        "confidence_verified": true,
+        "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+        "diagnosis_status": "ACCEPTED",
+        "explanation_status": "AVAILABLE",
+        "recovery_policy_allowed": true,
+        "manual_review_required": false,
+        "automatic_payment_retry_allowed": false,
+        "simulation_only": true
+      },
+      "payment_context": {
+        "predicted_cause": "PERMANENT_DECLINE",
+        "payment_method": "CARD",
+        "amount": 1000.0,
+        "bank_success_rate_1h": 0.92,
+        "customer_success_rate_30d": 0.78,
+        "attempt_number": 1,
+        "diagnosis_confidence": 0.99
+      },
+      "operational_context": {
+        "payment_status": "FAILED",
+        "amount": 1000.0,
+        "attempt_number": 1,
+        "previous_attempt_resolved": true,
+        "retry_authorized": true,
+        "gateway_retry_allowed": true,
+        "customer_contact_allowed": true,
+        "bank_available": true
+      },
+      "expected_payload": {
+        "decision_id": "RELOAD-TEST-004",
+        "policy_version": "1.0.0",
+        "model_version": "1.0.0",
+        "decision_status": "PERMANENT_FAILURE",
+        "selected_action": "STOP_RETRY",
+        "selection_method": "SAFETY_ROUTING",
+        "eligible_actions": [
+          "STOP_RETRY"
+        ],
+        "excluded_actions": {},
+        "context": null,
+        "context_key": null,
+        "sampled_probability": null,
+        "posterior_mean": null,
+        "action_scores": [],
+        "diagnosis": {
+          "predicted_cause": "PERMANENT_DECLINE",
+          "confidence": 0.99,
+          "confidence_level": "HIGH",
+          "confidence_verified": true,
+          "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+          "diagnosis_status": "ACCEPTED",
+          "explanation_status": "AVAILABLE",
+          "recovery_policy_allowed": true,
+          "manual_review_required": false,
+          "automatic_payment_retry_allowed": false,
+          "simulation_only": true
+        },
+        "amount": 1000.0,
+        "reason": "Permanent decline must not be retried",
+        "learning_allowed": false,
+        "feedback_expected": false,
+        "simulation_only": true,
+        "automatic_payment_retry_allowed": false,
+        "execution_authorized": false,
+        "latency_ms": 0.012158000117779011
+      }
+    },
+    {
+      "name": "ALREADY_RECOVERED_PAYMENT",
+      "seed": 42,
+      "decision_id": "RELOAD-TEST-005",
+      "diagnosis": {
+        "predicted_cause": "NETWORK_TRANSIENT",
+        "confidence": 0.99,
+        "confidence_level": "HIGH",
+        "confidence_verified": true,
+        "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+        "diagnosis_status": "ACCEPTED",
+        "explanation_status": "AVAILABLE",
+        "recovery_policy_allowed": true,
+        "manual_review_required": false,
+        "automatic_payment_retry_allowed": false,
+        "simulation_only": true
+      },
+      "payment_context": {
+        "predicted_cause": "NETWORK_TRANSIENT",
+        "payment_method": "CARD",
+        "amount": 1000.0,
+        "bank_success_rate_1h": 0.92,
+        "customer_success_rate_30d": 0.78,
+        "attempt_number": 1,
+        "diagnosis_confidence": 0.99
+      },
+      "operational_context": {
+        "payment_status": "RECOVERED",
+        "amount": 1000.0,
+        "attempt_number": 1,
+        "previous_attempt_resolved": true,
+        "retry_authorized": true,
+        "gateway_retry_allowed": true,
+        "customer_contact_allowed": true,
+        "bank_available": true
+      },
+      "expected_payload": {
+        "decision_id": "RELOAD-TEST-005",
+        "policy_version": "1.0.0",
+        "model_version": "1.0.0",
+        "decision_status": "TERMINAL_PAYMENT",
+        "selected_action": "STOP_RETRY",
+        "selection_method": "SAFETY_ROUTING",
+        "eligible_actions": [
+          "STOP_RETRY"
+        ],
+        "excluded_actions": {},
+        "context": null,
+        "context_key": null,
+        "sampled_probability": null,
+        "posterior_mean": null,
+        "action_scores": [],
+        "diagnosis": {
+          "predicted_cause": "NETWORK_TRANSIENT",
+          "confidence": 0.99,
+          "confidence_level": "HIGH",
+          "confidence_verified": true,
+          "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+          "diagnosis_status": "ACCEPTED",
+          "explanation_status": "AVAILABLE",
+          "recovery_policy_allowed": true,
+          "manual_review_required": false,
+          "automatic_payment_retry_allowed": false,
+          "simulation_only": true
+        },
+        "amount": 1000.0,
+        "reason": "Payment is already in a terminal state",
+        "learning_allowed": false,
+        "feedback_expected": false,
+        "simulation_only": true,
+        "automatic_payment_retry_allowed": false,
+        "execution_authorized": false,
+        "latency_ms": 0.00939200003813312
+      }
+    }
+  ],
+  "integration_case": {
+    "payment_features": {
+      "error_source": "customer",
+      "error_step": "payment_authentication",
+      "error_reason": "authentication_failed",
+      "payment_method": "card",
+      "amount_bucket": "small",
+      "hour_of_day": 17,
+      "day_of_week": 0,
+      "bank_success_rate_1h": 0.8067,
+      "bank_failure_count_1h": 1,
+      "method_success_rate_1h": 0.7513,
+      "customer_success_rate_30d": 0.995,
+      "customer_failure_count_7d": 0,
+      "is_month_end": true,
+      "is_maintenance_window": false
+    },
+    "operational_context": {
+      "payment_status": "FAILED",
+      "amount": 1000.0,
+      "attempt_number": 1,
+      "previous_attempt_resolved": true,
+      "retry_authorized": true,
+      "gateway_retry_allowed": true,
+      "customer_contact_allowed": true,
+      "bank_available": true
+    },
+    "seed": 42,
+    "decision_id": "INTEGRATION-EXAMPLE-001",
+    "expected_payload": {
+      "decision_id": "INTEGRATION-EXAMPLE-001",
+      "policy_version": "1.0.0",
+      "model_version": "1.0.0",
+      "decision_status": "RECOVERY_RECOMMENDED",
+      "selected_action": "REQUEST_REAUTHENTICATION",
+      "selection_method": "CONTEXT_AWARE_ENHANCED_THOMPSON_SAMPLING",
+      "eligible_actions": [
+        "NOTIFY_CUSTOMER",
+        "REQUEST_REAUTHENTICATION"
+      ],
+      "excluded_actions": {},
+      "context": {
+        "failure_cause": "AUTH_TIMEOUT",
+        "payment_method": "CARD",
+        "bank_reliability": "MEDIUM",
+        "customer_reliability": "HIGH",
+        "amount_bucket": "MEDIUM",
+        "attempt_bucket": "FIRST"
+      },
+      "context_key": "[\"AUTH_TIMEOUT\",\"CARD\",\"MEDIUM\",\"HIGH\",\"MEDIUM\",\"FIRST\"]",
+      "sampled_probability": 0.6611679233762598,
+      "posterior_mean": 0.5,
+      "action_scores": [
+        {
+          "action": "REQUEST_REAUTHENTICATION",
+          "alpha": 1.0,
+          "beta": 1.0,
+          "sampled_probability": 0.6611679233762598,
+          "posterior_mean": 0.5,
+          "observations": 0,
+          "mean_observed_cost": null
+        },
+        {
+          "action": "NOTIFY_CUSTOMER",
+          "alpha": 1.0,
+          "beta": 1.0,
+          "sampled_probability": 0.22145847498048798,
+          "posterior_mean": 0.5,
+          "observations": 0,
+          "mean_observed_cost": null
+        }
+      ],
+      "diagnosis": {
+        "model_version": "1.0.0",
+        "calibration_method": "Sigmoid",
+        "predicted_cause": "AUTH_TIMEOUT",
+        "original_predicted_cause": "AUTH_TIMEOUT",
+        "prediction_changed_by_calibration": false,
+        "confidence": 0.9992964605355804,
+        "confidence_level": "HIGH",
+        "normalized_entropy": 0.0034151821225533716,
+        "probability_margin": 0.9988988077040633,
+        "probabilities": {
+          "AUTH_TIMEOUT": 0.9992964605355804,
+          "BANK_DOWNTIME": 3.180031552854733e-05,
+          "INSUFFICIENT_FUNDS": 0.00016229639096064505,
+          "MERCHANT_ERROR": 5.686328216267459e-06,
+          "NETWORK_TRANSIENT": 0.00039765283151711983,
+          "PERMANENT_DECLINE": 1.5190403453604969e-05,
+          "WRONG_CREDENTIALS": 9.091319474333049e-05
+        },
+        "diagnosis_status": "ACCEPTED",
+        "explanation_status": "AVAILABLE",
+        "fallback_reason": null,
+        "next_step": "RECOVERY_POLICY_EVALUATION",
+        "recovery_policy_allowed": true,
+        "automatic_payment_retry_allowed": false,
+        "manual_review_required": false,
+        "explanation": {
+          "method": "SHAP",
+          "explained_class": "AUTH_TIMEOUT",
+          "output_space": "Raw Class Margin",
+          "baseline_score": -1.9707355957216866,
+          "original_model_score": 5.412515640258789,
+          "reconstructed_score": 5.412511815063776,
+          "additivity_error": 3.825195013185123e-06,
+          "top_features": [
+            {
+              "feature": "error_reason",
+              "display_name": "Payment error reason",
+              "feature_value": "authentication_failed",
+              "shap_value": 3.541419972523291,
+              "absolute_contribution": 3.541419972523291,
+              "direction": "SUPPORTS",
+              "description": "Payment error reason (authentication_failed) increased the explained model class score."
+            },
+            {
+              "feature": "error_step",
+              "display_name": "Payment failure step",
+              "feature_value": "payment_authentication",
+              "shap_value": 1.5311205845390212,
+              "absolute_contribution": 1.5311205845390212,
+              "direction": "SUPPORTS",
+              "description": "Payment failure step (payment_authentication) increased the explained model class score."
+            },
+            {
+              "feature": "customer_success_rate_30d",
+              "display_name": "Customer success rate during the last 30 days",
+              "feature_value": 0.995,
+              "shap_value": 1.0319251537474339,
+              "absolute_contribution": 1.0319251537474339,
+              "direction": "SUPPORTS",
+              "description": "Customer success rate during the last 30 days (0.995) increased the explained model class score."
+            },
+            {
+              "feature": "customer_failure_count_7d",
+              "display_name": "Customer failures during the last seven days",
+              "feature_value": 0.0,
+              "shap_value": 0.813216658493966,
+              "absolute_contribution": 0.813216658493966,
+              "direction": "SUPPORTS",
+              "description": "Customer failures during the last seven days (0.0) increased the explained model class score."
+            },
+            {
+              "feature": "payment_method",
+              "display_name": "Payment method",
+              "feature_value": "card",
+              "shap_value": 0.23406713639793453,
+              "absolute_contribution": 0.23406713639793453,
+              "direction": "SUPPORTS",
+              "description": "Payment method (card) increased the explained model class score."
+            }
+          ],
+          "supporting_features": [
+            {
+              "feature": "error_reason",
+              "display_name": "Payment error reason",
+              "feature_value": "authentication_failed",
+              "shap_value": 3.541419972523291,
+              "absolute_contribution": 3.541419972523291,
+              "direction": "SUPPORTS",
+              "description": "Payment error reason (authentication_failed) increased the explained model class score."
+            },
+            {
+              "feature": "error_step",
+              "display_name": "Payment failure step",
+              "feature_value": "payment_authentication",
+              "shap_value": 1.5311205845390212,
+              "absolute_contribution": 1.5311205845390212,
+              "direction": "SUPPORTS",
+              "description": "Payment failure step (payment_authentication) increased the explained model class score."
+            },
+            {
+              "feature": "customer_success_rate_30d",
+              "display_name": "Customer success rate during the last 30 days",
+              "feature_value": 0.995,
+              "shap_value": 1.0319251537474339,
+              "absolute_contribution": 1.0319251537474339,
+              "direction": "SUPPORTS",
+              "description": "Customer success rate during the last 30 days (0.995) increased the explained model class score."
+            },
+            {
+              "feature": "customer_failure_count_7d",
+              "display_name": "Customer failures during the last seven days",
+              "feature_value": 0.0,
+              "shap_value": 0.813216658493966,
+              "absolute_contribution": 0.813216658493966,
+              "direction": "SUPPORTS",
+              "description": "Customer failures during the last seven days (0.0) increased the explained model class score."
+            },
+            {
+              "feature": "payment_method",
+              "display_name": "Payment method",
+              "feature_value": "card",
+              "shap_value": 0.23406713639793453,
+              "absolute_contribution": 0.23406713639793453,
+              "direction": "SUPPORTS",
+              "description": "Payment method (card) increased the explained model class score."
+            }
+          ],
+          "opposing_features": [
+            {
+              "feature": "bank_success_rate_1h",
+              "display_name": "Bank success rate during the last hour",
+              "feature_value": 0.8067,
+              "shap_value": -0.17723431961552705,
+              "absolute_contribution": 0.17723431961552705,
+              "direction": "OPPOSES",
+              "description": "Bank success rate during the last hour (0.8067) decreased the explained model class score."
+            },
+            {
+              "feature": "day_of_week",
+              "display_name": "Day of the week",
+              "feature_value": 0.0,
+              "shap_value": -0.017638639877550304,
+              "absolute_contribution": 0.017638639877550304,
+              "direction": "OPPOSES",
+              "description": "Day of the week (0.0) decreased the explained model class score."
+            }
+          ],
+          "all_feature_contributions": [
+            {
+              "feature": "error_reason",
+              "display_name": "Payment error reason",
+              "feature_value": "authentication_failed",
+              "shap_value": 3.541419972523291,
+              "absolute_contribution": 3.541419972523291,
+              "direction": "SUPPORTS",
+              "description": "Payment error reason (authentication_failed) increased the explained model class score."
+            },
+            {
+              "feature": "error_step",
+              "display_name": "Payment failure step",
+              "feature_value": "payment_authentication",
+              "shap_value": 1.5311205845390212,
+              "absolute_contribution": 1.5311205845390212,
+              "direction": "SUPPORTS",
+              "description": "Payment failure step (payment_authentication) increased the explained model class score."
+            },
+            {
+              "feature": "customer_success_rate_30d",
+              "display_name": "Customer success rate during the last 30 days",
+              "feature_value": 0.995,
+              "shap_value": 1.0319251537474339,
+              "absolute_contribution": 1.0319251537474339,
+              "direction": "SUPPORTS",
+              "description": "Customer success rate during the last 30 days (0.995) increased the explained model class score."
+            },
+            {
+              "feature": "customer_failure_count_7d",
+              "display_name": "Customer failures during the last seven days",
+              "feature_value": 0.0,
+              "shap_value": 0.813216658493966,
+              "absolute_contribution": 0.813216658493966,
+              "direction": "SUPPORTS",
+              "description": "Customer failures during the last seven days (0.0) increased the explained model class score."
+            },
+            {
+              "feature": "payment_method",
+              "display_name": "Payment method",
+              "feature_value": "card",
+              "shap_value": 0.23406713639793453,
+              "absolute_contribution": 0.23406713639793453,
+              "direction": "SUPPORTS",
+              "description": "Payment method (card) increased the explained model class score."
+            },
+            {
+              "feature": "error_source",
+              "display_name": "Payment error source",
+              "feature_value": "customer",
+              "shap_value": 0.21331908811698666,
+              "absolute_contribution": 0.21331908811698666,
+              "direction": "SUPPORTS",
+              "description": "Payment error source (customer) increased the explained model class score."
+            },
+            {
+              "feature": "bank_success_rate_1h",
+              "display_name": "Bank success rate during the last hour",
+              "feature_value": 0.8067,
+              "shap_value": -0.17723431961552705,
+              "absolute_contribution": 0.17723431961552705,
+              "direction": "OPPOSES",
+              "description": "Bank success rate during the last hour (0.8067) decreased the explained model class score."
+            },
+            {
+              "feature": "hour_of_day",
+              "display_name": "Payment hour",
+              "feature_value": 17.0,
+              "shap_value": 0.10291913478984498,
+              "absolute_contribution": 0.10291913478984498,
+              "direction": "SUPPORTS",
+              "description": "Payment hour (17.0) increased the explained model class score."
+            },
+            {
+              "feature": "method_success_rate_1h",
+              "display_name": "Payment method success rate",
+              "feature_value": 0.7513,
+              "shap_value": 0.09534392363275401,
+              "absolute_contribution": 0.09534392363275401,
+              "direction": "SUPPORTS",
+              "description": "Payment method success rate (0.7513) increased the explained model class score."
+            },
+            {
+              "feature": "day_of_week",
+              "display_name": "Day of the week",
+              "feature_value": 0.0,
+              "shap_value": -0.017638639877550304,
+              "absolute_contribution": 0.017638639877550304,
+              "direction": "OPPOSES",
+              "description": "Day of the week (0.0) decreased the explained model class score."
+            },
+            {
+              "feature": "amount_bucket",
+              "display_name": "Payment amount category",
+              "feature_value": "small",
+              "shap_value": 0.014788718037307262,
+              "absolute_contribution": 0.014788718037307262,
+              "direction": "SUPPORTS",
+              "description": "Payment amount category (small) increased the explained model class score."
+            },
+            {
+              "feature": "bank_failure_count_1h",
+              "display_name": "Bank failures during the last hour",
+              "feature_value": 1.0,
+              "shap_value": 0.0,
+              "absolute_contribution": 0.0,
+              "direction": "NEUTRAL",
+              "description": "Bank failures during the last hour (1.0) had negligible contribution."
+            },
+            {
+              "feature": "is_month_end",
+              "display_name": "Month-end payment",
+              "feature_value": true,
+              "shap_value": 0.0,
+              "absolute_contribution": 0.0,
+              "direction": "NEUTRAL",
+              "description": "Month-end payment (True) had negligible contribution."
+            },
+            {
+              "feature": "is_maintenance_window",
+              "display_name": "Scheduled maintenance window",
+              "feature_value": false,
+              "shap_value": 0.0,
+              "absolute_contribution": 0.0,
+              "direction": "NEUTRAL",
+              "description": "Scheduled maintenance window (False) had negligible contribution."
+            }
+          ],
+          "summary": "The model predicts AUTH_TIMEOUT with calibrated confidence of 99.93%. The largest supporting contribution comes from Payment error reason. The largest opposing contribution comes from Bank success rate during the last hour. ",
+          "limitation": "SHAP explains original model class scores, not calibrated probability changes or causal relationships."
+        },
+        "latency_ms": 442.1732499999962,
+        "confidence_verified": true,
+        "confidence_source": "CALIBRATED_MODEL_PIPELINE"
+      },
+      "amount": 1000.0,
+      "minimum_delay_minutes": 0,
+      "reason": "Highest sampled probability among eligible actions",
+      "learning_allowed": true,
+      "feedback_expected": true,
+      "simulation_only": true,
+      "automatic_payment_retry_allowed": false,
+      "execution_authorized": false,
+      "latency_ms": 0.17938399992090126,
+      "end_to_end_latency_ms": 443.57551000007334
+    }
+  }
+}

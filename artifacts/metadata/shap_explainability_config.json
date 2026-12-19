@@ -1,0 +1,244 @@
+{
+  "created_at": "2026-11-27T17:14:13.370106+00:00",
+  "notebook": "05_shap_analysis.ipynb",
+  "explainability_version": "1.0.0",
+  "model_version": "1.0.0",
+  "model_type": "XGBoost",
+  "calibration_method": "Sigmoid",
+  "explanation_method": "TreeExplainer",
+  "output_space": "Raw Class Margin",
+  "number_of_classes": 7,
+  "class_names": [
+    "AUTH_TIMEOUT",
+    "BANK_DOWNTIME",
+    "INSUFFICIENT_FUNDS",
+    "MERCHANT_ERROR",
+    "NETWORK_TRANSIENT",
+    "PERMANENT_DECLINE",
+    "WRONG_CREDENTIALS"
+  ],
+  "raw_features": [
+    "error_source",
+    "error_step",
+    "error_reason",
+    "payment_method",
+    "amount_bucket",
+    "hour_of_day",
+    "day_of_week",
+    "bank_success_rate_1h",
+    "bank_failure_count_1h",
+    "method_success_rate_1h",
+    "customer_success_rate_30d",
+    "customer_failure_count_7d",
+    "is_month_end",
+    "is_maintenance_window"
+  ],
+  "processed_features": [
+    "error_source_business",
+    "error_source_customer",
+    "error_source_gateway",
+    "error_source_razorpay",
+    "error_step_payment_authentication",
+    "error_step_payment_authorization",
+    "error_step_payment_initiation",
+    "error_step_payment_processing",
+    "error_reason_authentication_failed",
+    "error_reason_bank_not_enabled",
+    "error_reason_card_blocked",
+    "error_reason_gateway_technical_error",
+    "error_reason_insufficient_funds",
+    "error_reason_invalid_card",
+    "error_reason_limit_exceeded",
+    "error_reason_mandate_expired",
+    "error_reason_network_error",
+    "error_reason_other",
+    "error_reason_payment_cancelled",
+    "error_reason_payment_failed",
+    "error_reason_timeout",
+    "error_reason_upi_psp_error",
+    "payment_method_card",
+    "payment_method_netbanking",
+    "payment_method_upi",
+    "payment_method_wallet",
+    "amount_bucket_large",
+    "amount_bucket_medium",
+    "amount_bucket_micro",
+    "amount_bucket_premium",
+    "amount_bucket_small",
+    "hour_of_day",
+    "day_of_week",
+    "bank_success_rate_1h",
+    "bank_failure_count_1h",
+    "method_success_rate_1h",
+    "customer_success_rate_30d",
+    "customer_failure_count_7d",
+    "hour_sin",
+    "hour_cos",
+    "day_sin",
+    "day_cos",
+    "is_month_end",
+    "is_maintenance_window"
+  ],
+  "raw_feature_count": 14,
+  "processed_feature_count": 44,
+  "feature_aggregation": "SIGNED_SUM",
+  "explained_class_selection": "CALIBRATED_PREDICTED_CLASS",
+  "explained_score": "ORIGINAL_MODEL_CLASS_SCORE",
+  "additivity_configuration": {
+    "absolute_tolerance": 0.0001,
+    "relative_tolerance": 0.0001,
+    "zero_contribution_tolerance": 1e-08
+  },
+  "sampling_configuration": {
+    "background_records": 100,
+    "test_records": 1000,
+    "shifted_records": 1000,
+    "local_records": 10,
+    "random_state": 42,
+    "shifted_sampling_method": "Scenario and Class"
+  },
+  "local_explanation_configuration": {
+    "default_top_features": 5,
+    "maximum_waterfall_features": 10,
+    "maximum_force_plots": 4
+  },
+  "confidence_policy": {
+    "created_at": "2026-11-26T15:33:13.790977+00:00",
+    "policy_version": "1.0.0",
+    "model_version": "1.0.0",
+    "calibration_version": "1.0.0",
+    "calibration_method": "Sigmoid",
+    "policy_status": "CANDIDATE_POLICY",
+    "candidate_thresholds": [
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "high_confidence": {
+      "enabled": true,
+      "threshold": 0.8,
+      "target_accuracy": 0.95,
+      "minimum_coverage": 0.2,
+      "minimum_records": 100,
+      "minimum_records_per_group": 30
+    },
+    "medium_confidence": {
+      "enabled": false,
+      "threshold": null,
+      "target_accuracy": 0.8,
+      "minimum_coverage": 0.2,
+      "minimum_records": 100,
+      "minimum_records_per_group": 30
+    },
+    "uncertainty_safeguards": {
+      "maximum_normalized_entropy": 0.5,
+      "minimum_probability_margin": 0.2,
+      "applied_to": "HIGH"
+    },
+    "routing_policy": {
+      "HIGH": {
+        "diagnosis_status": "ACCEPTED",
+        "next_step": "RECOVERY_POLICY_EVALUATION",
+        "recovery_policy_allowed": true,
+        "automatic_payment_retry_allowed": false,
+        "manual_review_required": false
+      },
+      "MEDIUM": {
+        "diagnosis_status": "REQUIRES_VERIFICATION",
+        "next_step": "ADDITIONAL_VERIFICATION",
+        "recovery_policy_allowed": false,
+        "automatic_payment_retry_allowed": false,
+        "manual_review_required": true
+      },
+      "LOW": {
+        "diagnosis_status": "UNCERTAIN",
+        "next_step": "MANUAL_REVIEW",
+        "recovery_policy_allowed": false,
+        "automatic_payment_retry_allowed": false,
+        "manual_review_required": true
+      }
+    },
+    "invalid_input_fallback": {
+      "diagnosis_status": "INVALID_INPUT",
+      "next_step": "MANUAL_REVIEW",
+      "recovery_policy_allowed": false,
+      "automatic_payment_retry_allowed": false,
+      "manual_review_required": true
+    },
+    "inference_failure_fallback": {
+      "diagnosis_status": "INFERENCE_FAILED",
+      "next_step": "MANUAL_REVIEW",
+      "recovery_policy_allowed": false,
+      "automatic_payment_retry_allowed": false,
+      "manual_review_required": true
+    },
+    "assessment_performance": [
+      {
+        "Confidence Level": "HIGH",
+        "Records": 499,
+        "Coverage": 0.62375,
+        "Correct Predictions": 477,
+        "Accuracy": 0.9559118236472945,
+        "Mean Confidence": 0.9428923799544634,
+        "Mean Entropy": 0.11473328548095525,
+        "Mean Margin": 0.8986265950839486
+      },
+      {
+        "Confidence Level": "MEDIUM",
+        "Records": 0,
+        "Coverage": 0.0,
+        "Correct Predictions": 0,
+        "Accuracy": null,
+        "Mean Confidence": null,
+        "Mean Entropy": null,
+        "Mean Margin": null
+      },
+      {
+        "Confidence Level": "LOW",
+        "Records": 301,
+        "Coverage": 0.37625,
+        "Correct Predictions": 173,
+        "Accuracy": 0.574750830564784,
+        "Mean Confidence": 0.62060862014542,
+        "Mean Entropy": 0.44937146198287603,
+        "Mean Margin": 0.33954863708725563
+      }
+    ],
+    "automatic_payment_retry_allowed": false,
+    "independent_evaluation_status": "PENDING",
+    "deployment_status": "NOT_APPROVED"
+  },
+  "failure_handling": {
+    "invalid_input": "MANUAL_REVIEW",
+    "feature_preparation_failure": "MANUAL_REVIEW",
+    "inference_failure": "MANUAL_REVIEW",
+    "explanation_failure": "MANUAL_REVIEW"
+  },
+  "automatic_payment_retry_allowed": false,
+  "library_versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "scipy": "1.16.3",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "matplotlib": "3.10.0",
+    "joblib": "1.6.0",
+    "cloudpickle": "3.1.2"
+  },
+  "deployment_status": "NOT_APPROVED"
+}

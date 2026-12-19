@@ -1,0 +1,4 @@
+Confidence Level,diagnosis_status,next_step,recovery_policy_allowed,automatic_payment_retry_allowed,manual_review_required
+HIGH,ACCEPTED,RECOVERY_POLICY_EVALUATION,True,False,False
+MEDIUM,REQUIRES_VERIFICATION,ADDITIONAL_VERIFICATION,False,False,True
+LOW,UNCERTAIN,MANUAL_REVIEW,False,False,True

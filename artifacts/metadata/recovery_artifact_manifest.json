@@ -1,0 +1,1895 @@
+{
+  "manifest_version": "1.0.0",
+  "artifact_version": "1.0.0",
+  "model_version": "1.0.0",
+  "policy_version": "1.0.0",
+  "created_at": "2026-11-27T17:48:32.699032+00:00",
+  "simulation_only": true,
+  "deployment_status": "NOT_APPROVED",
+  "recovery_artifacts": {
+    "recovery_pipeline": {
+      "name": "recovery_policy_pipeline.pkl",
+      "path": "artifacts/models/recovery_policy_pipeline.pkl",
+      "format": "pkl",
+      "size_bytes": 6786404,
+      "sha256": "f51e1a014f4ac11bbfcbfcfc81e7e8e40a9d0ce687213ff992fe082cf94aaab4"
+    },
+    "initial_policy_state": {
+      "name": "recovery_initial_state.pkl",
+      "path": "artifacts/models/recovery_initial_state.pkl",
+      "format": "pkl",
+      "size_bytes": 310,
+      "sha256": "9560db4b987d61895893e383285a1eb0fb8ebd559ef0939afdb3669fb2c06024"
+    },
+    "warmup_policy_states": {
+      "name": "recovery_warmup_states.pkl",
+      "path": "artifacts/models/recovery_warmup_states.pkl",
+      "format": "pkl",
+      "size_bytes": 11195173,
+      "sha256": "4abcf337d8a2a35579c78ebdb1bc450bd41e96233f2ddbb3113c25d9a94920c3"
+    },
+    "simulation_policy_states": {
+      "name": "recovery_simulation_states.pkl",
+      "path": "artifacts/models/recovery_simulation_states.pkl",
+      "format": "pkl",
+      "size_bytes": 15758077,
+      "sha256": "e441b2c942919b16273ec416d312a859191b467f51105cb0105239595183cab8"
+    }
+  },
+  "analysis_reports": {
+    "library_versions": {
+      "name": "recovery_library_versions.csv",
+      "path": "artifacts/metrics/recovery_library_versions.csv",
+      "format": "csv",
+      "size_bytes": 178,
+      "sha256": "d85a1d2c0f5e4e74049f4822791573fcb358122d2f255cf4ab4a8e851f60ceed"
+    },
+    "configuration": {
+      "name": "recovery_configuration.csv",
+      "path": "artifacts/metrics/recovery_configuration.csv",
+      "format": "csv",
+      "size_bytes": 358,
+      "sha256": "16561aae5cdd63cfbd84f34a25bea8fa0f1b9a573a033708f21dff1d18b9d013"
+    },
+    "dependency_verification": {
+      "name": "recovery_dependency_verification.csv",
+      "path": "artifacts/metrics/recovery_dependency_verification.csv",
+      "format": "csv",
+      "size_bytes": 2555,
+      "sha256": "8da83d8bbeeab94099d785591b9621a187590f844091d070cf485727884243c0"
+    },
+    "previous_notebook_verification": {
+      "name": "recovery_previous_notebook_verification.csv",
+      "path": "artifacts/metrics/recovery_previous_notebook_verification.csv",
+      "format": "csv",
+      "size_bytes": 167,
+      "sha256": "5cb33036969efe3fe5bfa808fe003a36e7148b9fe335490c1ac8d3b34f272cef"
+    },
+    "manifest_verification": {
+      "name": "recovery_manifest_verification.csv",
+      "path": "artifacts/metrics/recovery_manifest_verification.csv",
+      "format": "csv",
+      "size_bytes": 25230,
+      "sha256": "18f85a019358efd5ae73bb4b681a084e305955f5868dfad88ab7e052bc0a3dbe"
+    },
+    "model_information": {
+      "name": "recovery_model_information.csv",
+      "path": "artifacts/metrics/recovery_model_information.csv",
+      "format": "csv",
+      "size_bytes": 299,
+      "sha256": "799b3969645e778696ec9e77e25720ed2c768d16395350d9156617fc33549924"
+    },
+    "class_mapping": {
+      "name": "recovery_class_mapping.csv",
+      "path": "artifacts/metrics/recovery_class_mapping.csv",
+      "format": "csv",
+      "size_bytes": 152,
+      "sha256": "04a6e5b05c5fa1f7538ef8ff9543f2776c6e4972ebf989bece3839992cc1da8e"
+    },
+    "diagnosis_verification": {
+      "name": "recovery_diagnosis_verification.csv",
+      "path": "artifacts/metrics/recovery_diagnosis_verification.csv",
+      "format": "csv",
+      "size_bytes": 183,
+      "sha256": "05ac578d85438fc8fa6e68a6d69a8b80ff09318c786bdd8f499c004009f77c59"
+    },
+    "dataset_schema": {
+      "name": "recovery_dataset_schema.csv",
+      "path": "artifacts/metrics/recovery_dataset_schema.csv",
+      "format": "csv",
+      "size_bytes": 517,
+      "sha256": "3b61a4b5aecea2946723d878afd972e3b20e81d2e55125d67303ead3019dd7e8"
+    },
+    "dataset_validation": {
+      "name": "recovery_dataset_validation.csv",
+      "path": "artifacts/metrics/recovery_dataset_validation.csv",
+      "format": "csv",
+      "size_bytes": 1125,
+      "sha256": "0dacf0fdbd7102f7dfcd3554a27fb00913db78751051fdcff81403c620aba4ce"
+    },
+    "dataset_summary": {
+      "name": "recovery_dataset_summary.csv",
+      "path": "artifacts/metrics/recovery_dataset_summary.csv",
+      "format": "csv",
+      "size_bytes": 607,
+      "sha256": "f648e374dfca0ae5210b50ccc2c9349d439deb82e992cb324ddf8eae04a6f356"
+    },
+    "action_analysis": {
+      "name": "recovery_action_analysis.csv",
+      "path": "artifacts/metrics/recovery_action_analysis.csv",
+      "format": "csv",
+      "size_bytes": 1193,
+      "sha256": "1f3360d7e80f7fc30dc51badcab902c0a36a8d88d84c4b9eded947502dad7ee0"
+    },
+    "cause_analysis": {
+      "name": "recovery_cause_analysis.csv",
+      "path": "artifacts/metrics/recovery_cause_analysis.csv",
+      "format": "csv",
+      "size_bytes": 1263,
+      "sha256": "446e330f6a6b515b5d1ecd3cf99c0471559f1f3cd3a6cccd3e7ffd9f98f1f946"
+    },
+    "method_analysis": {
+      "name": "recovery_method_analysis.csv",
+      "path": "artifacts/metrics/recovery_method_analysis.csv",
+      "format": "csv",
+      "size_bytes": 768,
+      "sha256": "9539da79b71d210877a5ee892cec8c4ce2098a673b5099f51a715fb6a075b6de"
+    },
+    "cause_action_analysis": {
+      "name": "recovery_cause_action_analysis.csv",
+      "path": "artifacts/metrics/recovery_cause_action_analysis.csv",
+      "format": "csv",
+      "size_bytes": 3445,
+      "sha256": "cbe54ee66767a3f4d48206bc6d895a25fecfe9ee611ff5621852020a6f76434d"
+    },
+    "attempt_analysis": {
+      "name": "recovery_attempt_analysis.csv",
+      "path": "artifacts/metrics/recovery_attempt_analysis.csv",
+      "format": "csv",
+      "size_bytes": 302,
+      "sha256": "93aa427bb0f34892b471608c93a2a1d3a8a148c7bede3cf55430c80930abcde0"
+    },
+    "confidence_analysis": {
+      "name": "recovery_confidence_analysis.csv",
+      "path": "artifacts/metrics/recovery_confidence_analysis.csv",
+      "format": "csv",
+      "size_bytes": 641,
+      "sha256": "0844654fb9a8078105ca68cc6f87fa498578182138e7dd05d98bda11bda4ea42"
+    },
+    "numerical_summary": {
+      "name": "recovery_numerical_summary.csv",
+      "path": "artifacts/metrics/recovery_numerical_summary.csv",
+      "format": "csv",
+      "size_bytes": 849,
+      "sha256": "bf24babaf50f8b520f0b2ec7df62d9d838fb123d8cea96dff2c505b52f45a5e3"
+    },
+    "eligibility_analysis": {
+      "name": "recovery_eligibility_analysis.csv",
+      "path": "artifacts/metrics/recovery_eligibility_analysis.csv",
+      "format": "csv",
+      "size_bytes": 513,
+      "sha256": "fb9bc4f74d09a4c89e4b1e05bce6a18202cef53db8cb92febd2363698bf544d5"
+    },
+    "split_assignments": {
+      "name": "recovery_split_assignments.csv",
+      "path": "artifacts/metrics/recovery_split_assignments.csv",
+      "format": "csv",
+      "size_bytes": 763842,
+      "sha256": "62b4ab6e0d3760b787e49d0a2b6e9365b9c7e0277e5a767ce0326fcd48be2203"
+    },
+    "split_summary": {
+      "name": "recovery_split_summary.csv",
+      "path": "artifacts/metrics/recovery_split_summary.csv",
+      "format": "csv",
+      "size_bytes": 146,
+      "sha256": "72dcd6b36c917007ef133da8b6bb47afd4fff5415e477198589b316ca82e3d77"
+    },
+    "split_cause_coverage": {
+      "name": "recovery_split_cause_coverage.csv",
+      "path": "artifacts/metrics/recovery_split_cause_coverage.csv",
+      "format": "csv",
+      "size_bytes": 212,
+      "sha256": "428ab15964d1c1e4699b2d61a70d4c870f96be855239af2959f7c4aa92200dcf"
+    },
+    "feature_roles": {
+      "name": "recovery_feature_roles.csv",
+      "path": "artifacts/metrics/recovery_feature_roles.csv",
+      "format": "csv",
+      "size_bytes": 868,
+      "sha256": "b7cfcee44e012b486d49c0922a14ce986009be2f7f9155c9fd0b01d884ee0d59"
+    },
+    "simulation_configuration": {
+      "name": "recovery_simulation_configuration.csv",
+      "path": "artifacts/metrics/recovery_simulation_configuration.csv",
+      "format": "csv",
+      "size_bytes": 1619,
+      "sha256": "9b1eb89cc36bcdeaad8aae947df903b883106f070c80e81eebbe43a027334db9"
+    },
+    "dependency_integrity": {
+      "name": "recovery_dependency_integrity.csv",
+      "path": "artifacts/metrics/recovery_dependency_integrity.csv",
+      "format": "csv",
+      "size_bytes": 18692,
+      "sha256": "3c2580dbc801ca6b05b577d70f3352208412a276f39a0403b9eb55bf79dfb976"
+    },
+    "stage_01_verification": {
+      "name": "recovery_stage_01_verification.csv",
+      "path": "artifacts/metrics/recovery_stage_01_verification.csv",
+      "format": "csv",
+      "size_bytes": 1907,
+      "sha256": "929482987a9e005a93218df0b2137aa878912087ee909be217c3042c1e55d8c9"
+    },
+    "stage_01_summary": {
+      "name": "recovery_stage_01_summary.csv",
+      "path": "artifacts/metrics/recovery_stage_01_summary.csv",
+      "format": "csv",
+      "size_bytes": 737,
+      "sha256": "7c46bce78ce0f2228fd6f7186a934770e18e596f5248af377275c29a8708b245"
+    },
+    "action_space": {
+      "name": "recovery_action_space.csv",
+      "path": "artifacts/metrics/recovery_action_space.csv",
+      "format": "csv",
+      "size_bytes": 664,
+      "sha256": "1c3b8a50b23e7f21f5a2d013240328b5c903c2f497209ddf576cbbd97ee120b3"
+    },
+    "action_compatibility": {
+      "name": "recovery_action_compatibility.csv",
+      "path": "artifacts/metrics/recovery_action_compatibility.csv",
+      "format": "csv",
+      "size_bytes": 374,
+      "sha256": "603012b01f339873b5f64f36c641e5f472511df6a3df925b3d7ac5b15e4e5763"
+    },
+    "safety_policy": {
+      "name": "recovery_safety_policy.csv",
+      "path": "artifacts/metrics/recovery_safety_policy.csv",
+      "format": "csv",
+      "size_bytes": 329,
+      "sha256": "78e9698d8859b477767582b7c6cf4ef70105c18f193689bbfd552fac677a66f8"
+    },
+    "context_configuration": {
+      "name": "recovery_context_configuration.csv",
+      "path": "artifacts/metrics/recovery_context_configuration.csv",
+      "format": "csv",
+      "size_bytes": 484,
+      "sha256": "25c45b0d38b6a53f853c4d71024df21578744fef3abca38d528817aa612fba87"
+    },
+    "context_coverage": {
+      "name": "recovery_context_coverage.csv",
+      "path": "artifacts/metrics/recovery_context_coverage.csv",
+      "format": "csv",
+      "size_bytes": 252,
+      "sha256": "b8309b3afcb3b0051fd146e4bf04f0b5f61f2eb2146fc2f1d80e49f65f5a8c1c"
+    },
+    "warmup_context_buckets": {
+      "name": "recovery_warmup_context_buckets.csv",
+      "path": "artifacts/metrics/recovery_warmup_context_buckets.csv",
+      "format": "csv",
+      "size_bytes": 1926839,
+      "sha256": "014221f6c3e693aa38494df97d30b187fef153cab7853440323da91eaf3363c9"
+    },
+    "evaluation_context_buckets": {
+      "name": "recovery_evaluation_context_buckets.csv",
+      "path": "artifacts/metrics/recovery_evaluation_context_buckets.csv",
+      "format": "csv",
+      "size_bytes": 816471,
+      "sha256": "1d2f8bca955a9e93f6223faaa81386fa2d4dec5b9aab59b960c66c74125f84e6"
+    },
+    "prior_configuration": {
+      "name": "recovery_prior_configuration.csv",
+      "path": "artifacts/metrics/recovery_prior_configuration.csv",
+      "format": "csv",
+      "size_bytes": 252,
+      "sha256": "758d91a2aecce274edd69717c46a2d4c709faff2d5c28607d5c3c694cfb6635c"
+    },
+    "thompson_action_scores": {
+      "name": "recovery_thompson_action_scores.csv",
+      "path": "artifacts/metrics/recovery_thompson_action_scores.csv",
+      "format": "csv",
+      "size_bytes": 234,
+      "sha256": "907fec5fe9d8b320751a6e72e6f5635bb1ccf69c423e555e2682332fe8aad27e"
+    },
+    "pipeline_example": {
+      "name": "recovery_pipeline_example.csv",
+      "path": "artifacts/metrics/recovery_pipeline_example.csv",
+      "format": "csv",
+      "size_bytes": 390,
+      "sha256": "6a88fa66955c6de2e8cc5ffdd4a7cc1c9602ea0701c08ff032643fca23fce6b2"
+    },
+    "feedback_updates": {
+      "name": "recovery_feedback_updates.csv",
+      "path": "artifacts/metrics/recovery_feedback_updates.csv",
+      "format": "csv",
+      "size_bytes": 165,
+      "sha256": "340df8b6b30073f3dad95e12170bc73d1f57ce9159fc9717975a58c8d43e31b4"
+    },
+    "feedback_validation": {
+      "name": "recovery_feedback_validation.csv",
+      "path": "artifacts/metrics/recovery_feedback_validation.csv",
+      "format": "csv",
+      "size_bytes": 364,
+      "sha256": "9df8c524f1ad0f61b040704e27d8324790eba7525d06798d5601c692a7b084d6"
+    },
+    "feedback_summary": {
+      "name": "recovery_feedback_summary.csv",
+      "path": "artifacts/metrics/recovery_feedback_summary.csv",
+      "format": "csv",
+      "size_bytes": 363,
+      "sha256": "c47a774e9a0863fd399fe135704421a76718c2c0d7c2d1a61ff9cc490f2b5795"
+    },
+    "stage_02_verification": {
+      "name": "recovery_stage_02_verification.csv",
+      "path": "artifacts/metrics/recovery_stage_02_verification.csv",
+      "format": "csv",
+      "size_bytes": 2719,
+      "sha256": "d7aaad8f30255672c8a80d925ae28422f876b52f62d8f36715f5b0804a272ff5"
+    },
+    "stage_02_summary": {
+      "name": "recovery_stage_02_summary.csv",
+      "path": "artifacts/metrics/recovery_stage_02_summary.csv",
+      "format": "csv",
+      "size_bytes": 543,
+      "sha256": "22332dcc544c51544e4b628c8134215de8424d1decbe6a70d7f52a7724c84d82"
+    },
+    "stage_02_dependency_verification": {
+      "name": "recovery_stage_02_dependency_verification.csv",
+      "path": "artifacts/metrics/recovery_stage_02_dependency_verification.csv",
+      "format": "csv",
+      "size_bytes": 31948,
+      "sha256": "ac2a25782dade652141f8af16fbfb8d769d5ca3f5068ad5755331176437500fc"
+    },
+    "simulation_example": {
+      "name": "recovery_simulation_example.csv",
+      "path": "artifacts/metrics/recovery_simulation_example.csv",
+      "format": "csv",
+      "size_bytes": 755,
+      "sha256": "75206a90b06d9e2699e7de82d3309e97ccea736148ced53562bf867583836dbf"
+    },
+    "simulation_parameters": {
+      "name": "recovery_simulation_parameters.csv",
+      "path": "artifacts/metrics/recovery_simulation_parameters.csv",
+      "format": "csv",
+      "size_bytes": 244,
+      "sha256": "892c8252d1ff273e86a7228e1470e355da3c35051113a5caee2abbc13c8c4d02"
+    },
+    "simulation_probability_assumptions": {
+      "name": "recovery_simulation_probability_assumptions.csv",
+      "path": "artifacts/metrics/recovery_simulation_probability_assumptions.csv",
+      "format": "csv",
+      "size_bytes": 341,
+      "sha256": "998b1b773513864041cb331e93987e27830447aefe244d87c81405ec8574eaea"
+    },
+    "baseline_strategy_tests": {
+      "name": "recovery_baseline_strategy_tests.csv",
+      "path": "artifacts/metrics/recovery_baseline_strategy_tests.csv",
+      "format": "csv",
+      "size_bytes": 262,
+      "sha256": "2717aa86415ac16f46c01b64432e58b80c07f6586a01cc3a8a2880ff4d54204e"
+    },
+    "warmup_results": {
+      "name": "recovery_warmup_results.csv",
+      "path": "artifacts/metrics/recovery_warmup_results.csv",
+      "format": "csv",
+      "size_bytes": 17104839,
+      "sha256": "19c578551062dbf85ca90c4d6a6bfea9dd100c3575d1ed9cc9c0c3af6041312b"
+    },
+    "warmup_summary": {
+      "name": "recovery_warmup_summary.csv",
+      "path": "artifacts/metrics/recovery_warmup_summary.csv",
+      "format": "csv",
+      "size_bytes": 356,
+      "sha256": "3e8a0f5729ba434ebb8bde2628cf61360a8ca65902fe3cab4599d33776e9c29e"
+    },
+    "benchmark_results": {
+      "name": "recovery_benchmark_results.csv",
+      "path": "artifacts/metrics/recovery_benchmark_results.csv",
+      "format": "csv",
+      "size_bytes": 27888918,
+      "sha256": "ab595f7726df087a00e2464e597c37bf83e46b294fc4ea55202f864119c265fb"
+    },
+    "benchmark_execution": {
+      "name": "recovery_benchmark_execution.csv",
+      "path": "artifacts/metrics/recovery_benchmark_execution.csv",
+      "format": "csv",
+      "size_bytes": 1973,
+      "sha256": "3fe97aeb30ef9c28463d35555aa25d330e57a81235211fad0ccbf50658fd7da2"
+    },
+    "benchmark_coverage": {
+      "name": "recovery_benchmark_coverage.csv",
+      "path": "artifacts/metrics/recovery_benchmark_coverage.csv",
+      "format": "csv",
+      "size_bytes": 1169,
+      "sha256": "fbcd1d3ab52757581d7b2edf2d97cf6790488ecac1352c4e9b3c6b93a9ea297f"
+    },
+    "benchmark_run_metrics": {
+      "name": "recovery_benchmark_run_metrics.csv",
+      "path": "artifacts/metrics/recovery_benchmark_run_metrics.csv",
+      "format": "csv",
+      "size_bytes": 8848,
+      "sha256": "10d4721c7b46a680a038c08cdc3cb5421eb33d44a60db6531f928827a73372f2"
+    },
+    "strategy_comparison": {
+      "name": "recovery_strategy_comparison.csv",
+      "path": "artifacts/metrics/recovery_strategy_comparison.csv",
+      "format": "csv",
+      "size_bytes": 1217,
+      "sha256": "cceaf75d8a622127d1e959f791bb9f9390081e8b32d93d421939c29f1c773b61"
+    },
+    "strategy_variability": {
+      "name": "recovery_strategy_variability.csv",
+      "path": "artifacts/metrics/recovery_strategy_variability.csv",
+      "format": "csv",
+      "size_bytes": 393,
+      "sha256": "5340ea7489ab730eceac9a29864b3fc01777dec203c76f912babdfe9e8e16f17"
+    },
+    "paired_comparison": {
+      "name": "recovery_paired_comparison.csv",
+      "path": "artifacts/metrics/recovery_paired_comparison.csv",
+      "format": "csv",
+      "size_bytes": 429,
+      "sha256": "7cc40dd5a0263e559dd15556eab6bcda1ac9dbdf08dd9768f9c1a81f7fdedea2"
+    },
+    "strategy_ranking": {
+      "name": "recovery_strategy_ranking.csv",
+      "path": "artifacts/metrics/recovery_strategy_ranking.csv",
+      "format": "csv",
+      "size_bytes": 1230,
+      "sha256": "ed8266d44a9b93104d7836e205984b2867525cb5026e45bb128116c2e3f2a99e"
+    },
+    "cause_performance": {
+      "name": "recovery_cause_performance.csv",
+      "path": "artifacts/metrics/recovery_cause_performance.csv",
+      "format": "csv",
+      "size_bytes": 3262,
+      "sha256": "409f4d5b480c493636c4c6a652f14c5210834170ab90fcaf0b023d97e50f80db"
+    },
+    "method_performance": {
+      "name": "recovery_method_performance.csv",
+      "path": "artifacts/metrics/recovery_method_performance.csv",
+      "format": "csv",
+      "size_bytes": 1879,
+      "sha256": "aa3473aa704d72cbb94c1f0dbf086f930665d418e27f5fce1a47bb8cc421970d"
+    },
+    "confidence_performance": {
+      "name": "recovery_confidence_performance.csv",
+      "path": "artifacts/metrics/recovery_confidence_performance.csv",
+      "format": "csv",
+      "size_bytes": 1350,
+      "sha256": "5457429f892dac324d606fea9706017d055788b47d7ad85d35536d19b494a1df"
+    },
+    "context_performance": {
+      "name": "recovery_context_performance.csv",
+      "path": "artifacts/metrics/recovery_context_performance.csv",
+      "format": "csv",
+      "size_bytes": 155325,
+      "sha256": "a9af5ee91feb153d44198cd68d75f016a81b2d3e8316b734d5f35668439f9385"
+    },
+    "action_performance": {
+      "name": "recovery_action_performance.csv",
+      "path": "artifacts/metrics/recovery_action_performance.csv",
+      "format": "csv",
+      "size_bytes": 2460,
+      "sha256": "fc28e7bbbba522589e2376c47e90c2f19ae0ef8a6e48d874593885cb947c48bb"
+    },
+    "action_distribution": {
+      "name": "recovery_action_distribution.csv",
+      "path": "artifacts/metrics/recovery_action_distribution.csv",
+      "format": "csv",
+      "size_bytes": 1258,
+      "sha256": "792e60716d00742ac23fb32ce21fe939ce20c296f3c177028c52f72753209749"
+    },
+    "learning_history": {
+      "name": "recovery_learning_history.csv",
+      "path": "artifacts/metrics/recovery_learning_history.csv",
+      "format": "csv",
+      "size_bytes": 5898877,
+      "sha256": "83e991824a1808b0f30bc110480f6c713b65c7452efe41c71f226e699dcec984"
+    },
+    "learning_curve": {
+      "name": "recovery_learning_curve.csv",
+      "path": "artifacts/metrics/recovery_learning_curve.csv",
+      "format": "csv",
+      "size_bytes": 504082,
+      "sha256": "c35a8b1793b0041416d42116f2247f99fdd8fc42b0bf68913b2205f7b3ac5e5d"
+    },
+    "warmup_learning": {
+      "name": "recovery_warmup_learning.csv",
+      "path": "artifacts/metrics/recovery_warmup_learning.csv",
+      "format": "csv",
+      "size_bytes": 17469301,
+      "sha256": "eff6aad4cdd2c55a4fc69a6aa496380ad2d0d3d0809221b84bce3121986d6d24"
+    },
+    "posterior_analysis": {
+      "name": "recovery_posterior_analysis.csv",
+      "path": "artifacts/metrics/recovery_posterior_analysis.csv",
+      "format": "csv",
+      "size_bytes": 501879,
+      "sha256": "68123a14e1e8305e547f044426a377c27160b160e08f55a9af27bfa450781b3e"
+    },
+    "robustness_results": {
+      "name": "recovery_robustness_results.csv",
+      "path": "artifacts/metrics/recovery_robustness_results.csv",
+      "format": "csv",
+      "size_bytes": 29808916,
+      "sha256": "96c85a74fe142421f4bd1644695d7013190689c2753fbeac0cddf9cdeb1f0db1"
+    },
+    "robustness_run_metrics": {
+      "name": "recovery_robustness_run_metrics.csv",
+      "path": "artifacts/metrics/recovery_robustness_run_metrics.csv",
+      "format": "csv",
+      "size_bytes": 15030,
+      "sha256": "52cc7d4cdd27d3bf004c9b4e6c14feeb135985e92fc52415daf891cb29e03bc0"
+    },
+    "robustness_analysis": {
+      "name": "recovery_robustness_analysis.csv",
+      "path": "artifacts/metrics/recovery_robustness_analysis.csv",
+      "format": "csv",
+      "size_bytes": 6414,
+      "sha256": "85e3c6388a340b1a7fc4d87af390491381a530d600e22998f60992246a3de4dd"
+    },
+    "safety_verification": {
+      "name": "recovery_safety_verification.csv",
+      "path": "artifacts/metrics/recovery_safety_verification.csv",
+      "format": "csv",
+      "size_bytes": 799,
+      "sha256": "ef413426a2a4848027604f5c0badfa506425e2bcf1f0d409721baa01cb26bf3e"
+    },
+    "stage_03_verification": {
+      "name": "recovery_stage_03_verification.csv",
+      "path": "artifacts/metrics/recovery_stage_03_verification.csv",
+      "format": "csv",
+      "size_bytes": 1827,
+      "sha256": "3dac22abaa8498447e86a6f5e9d5c9dbabdf5adf04ca64b68316cd1ee7ce9cf4"
+    },
+    "stage_03_summary": {
+      "name": "recovery_stage_03_summary.csv",
+      "path": "artifacts/metrics/recovery_stage_03_summary.csv",
+      "format": "csv",
+      "size_bytes": 568,
+      "sha256": "e0125fa9385dd568a091a93984a65dca356bc057a2a6f18c938cab6216ae81f2"
+    },
+    "stage_03_dependency_integrity": {
+      "name": "recovery_stage_03_dependency_integrity.csv",
+      "path": "artifacts/metrics/recovery_stage_03_dependency_integrity.csv",
+      "format": "csv",
+      "size_bytes": 31803,
+      "sha256": "82f3aae0565b825d55a6f2f2d345582f370b12c8c3d0ccd74238a87e14b56c13"
+    },
+    "consolidated_summary": {
+      "name": "recovery_consolidated_summary.csv",
+      "path": "artifacts/metrics/recovery_consolidated_summary.csv",
+      "format": "csv",
+      "size_bytes": 860,
+      "sha256": "19ddf3f97145e40c575319061a2cf75f6ba3634282cdf6aeb09c3cadd7bb7f93"
+    },
+    "artifact_storage": {
+      "name": "recovery_artifact_storage.csv",
+      "path": "artifacts/metrics/recovery_artifact_storage.csv",
+      "format": "csv",
+      "size_bytes": 594,
+      "sha256": "3fba9db45ba8720138dd06a279cd3a51c2d91736c93fe3e5d1d9736fa9071fda"
+    },
+    "decision_examples": {
+      "name": "recovery_decision_examples.csv",
+      "path": "artifacts/metrics/recovery_decision_examples.csv",
+      "format": "csv",
+      "size_bytes": 425,
+      "sha256": "3a3cc0fc419baedd49abc0c3ca29e0c1688ae47f9f27541c4169bedb1b328077"
+    },
+    "report_storage": {
+      "name": "recovery_report_storage.csv",
+      "path": "artifacts/metrics/recovery_report_storage.csv",
+      "format": "csv",
+      "size_bytes": 5409,
+      "sha256": "fa1f07572baaa61c6ed528c04f1498e8552fcef29a9909d965d8d9b49faa06e1"
+    },
+    "visualization_storage": {
+      "name": "recovery_visualization_storage.csv",
+      "path": "artifacts/metrics/recovery_visualization_storage.csv",
+      "format": "csv",
+      "size_bytes": 2776,
+      "sha256": "6fd96fcdda368db1a4dc37f61aa4a78eec87de3249f6102df813134f081fb1b6"
+    },
+    "metadata_storage": {
+      "name": "recovery_metadata_storage.csv",
+      "path": "artifacts/metrics/recovery_metadata_storage.csv",
+      "format": "csv",
+      "size_bytes": 786,
+      "sha256": "e901f49b04e3d9036cd098794816d58b2842e0dd5bd8ffa58fbb48f0277bc8a8"
+    },
+    "artifact_integrity": {
+      "name": "recovery_artifact_integrity.csv",
+      "path": "artifacts/metrics/recovery_artifact_integrity.csv",
+      "format": "csv",
+      "size_bytes": 28059,
+      "sha256": "d55aa628510ae2f31e68d6f206104e7e3dc5cea441fcfde4c1b068b12e67030c"
+    },
+    "reload_verification": {
+      "name": "recovery_reload_verification.csv",
+      "path": "artifacts/metrics/recovery_reload_verification.csv",
+      "format": "csv",
+      "size_bytes": 938,
+      "sha256": "1ec3166a5310d2f0efdcc7891d86246fc56aa0fbf70397e998166e2e1cd528bf"
+    },
+    "stage_04_verification": {
+      "name": "recovery_stage_04_verification.csv",
+      "path": "artifacts/metrics/recovery_stage_04_verification.csv",
+      "format": "csv",
+      "size_bytes": 1724,
+      "sha256": "856bacfdc593e442bd230a41ccd19f90ae9da0c5deec3b677250e90446f3ca6f"
+    },
+    "previous_notebook_completion": {
+      "name": "recovery_previous_notebook_completion.csv",
+      "path": "artifacts/metrics/recovery_previous_notebook_completion.csv",
+      "format": "csv",
+      "size_bytes": 143,
+      "sha256": "2143f21adb652f73f4551b79e9c3373c8570a1bc090de76ba5ace134c2c53565"
+    },
+    "stage_04_summary": {
+      "name": "recovery_stage_04_summary.csv",
+      "path": "artifacts/metrics/recovery_stage_04_summary.csv",
+      "format": "csv",
+      "size_bytes": 252,
+      "sha256": "c2069a6cddca73fbbc5ebb37e3275862a439e877b9a3c0639021b3ac848eaaa9"
+    }
+  },
+  "visualizations": {
+    "outcome_distribution": {
+      "name": "recovery_outcome_distribution.png",
+      "path": "artifacts/plots/recovery_outcome_distribution.png",
+      "format": "png",
+      "size_bytes": 111751,
+      "sha256": "1e8d8252c79ec254419c9c1a0b3d1ff819968d5eac7aa534afd525e09b59ba3d"
+    },
+    "action_distribution": {
+      "name": "recovery_action_distribution.png",
+      "path": "artifacts/plots/recovery_action_distribution.png",
+      "format": "png",
+      "size_bytes": 240903,
+      "sha256": "37077aa2e6052bbce16c0f3f7bc110f9f5aed6cc7272ad30eb440f02418ffb44"
+    },
+    "historical_action_success": {
+      "name": "recovery_historical_action_success.png",
+      "path": "artifacts/plots/recovery_historical_action_success.png",
+      "format": "png",
+      "size_bytes": 182636,
+      "sha256": "02d2d69706825f747e76850b62bf98635c7408f00cb70148d584a6d7728724c7"
+    },
+    "historical_cause_success": {
+      "name": "recovery_historical_cause_success.png",
+      "path": "artifacts/plots/recovery_historical_cause_success.png",
+      "format": "png",
+      "size_bytes": 136775,
+      "sha256": "bd010485a927c1f911d56e311d2d14d8e67d2ab65a3b6ab9c7cb6d5e7b823342"
+    },
+    "cause_action_success_heatmap": {
+      "name": "recovery_cause_action_success_heatmap.png",
+      "path": "artifacts/plots/recovery_cause_action_success_heatmap.png",
+      "format": "png",
+      "size_bytes": 439661,
+      "sha256": "da0e97505280a42f92e2009b19e9cc2ae56e2a16c29cc57c860629ab164b4161"
+    },
+    "recorded_confidence_distribution": {
+      "name": "recovery_recorded_confidence_distribution.png",
+      "path": "artifacts/plots/recovery_recorded_confidence_distribution.png",
+      "format": "png",
+      "size_bytes": 117614,
+      "sha256": "4c624d7f97e6539272380f51ea8296583f6bfd3f4394f142961cf4e47846424b"
+    },
+    "historical_action_cost": {
+      "name": "recovery_historical_action_cost.png",
+      "path": "artifacts/plots/recovery_historical_action_cost.png",
+      "format": "png",
+      "size_bytes": 144187,
+      "sha256": "f56fa28e433f94dd7ff57ffeab918d6161f2476e577ddff62efffe62aaf2f0d4"
+    },
+    "historical_recovery_duration": {
+      "name": "recovery_historical_recovery_duration.png",
+      "path": "artifacts/plots/recovery_historical_recovery_duration.png",
+      "format": "png",
+      "size_bytes": 150417,
+      "sha256": "61e9881906f31110600c443aa4cf724adccc527c022dd83c8446e8b4e8fa4796"
+    },
+    "dataset_partition_distribution": {
+      "name": "recovery_dataset_partition_distribution.png",
+      "path": "artifacts/plots/recovery_dataset_partition_distribution.png",
+      "format": "png",
+      "size_bytes": 97138,
+      "sha256": "bab8f9059cb0a5b2e5d465b3b2ec22ef084553eff20227c1eac012cc3e44e0a7"
+    },
+    "partition_failure_cause_coverage": {
+      "name": "recovery_partition_failure_cause_coverage.png",
+      "path": "artifacts/plots/recovery_partition_failure_cause_coverage.png",
+      "format": "png",
+      "size_bytes": 251881,
+      "sha256": "8218a9e149d1fe4bbec278580ef590e678c4d180d63fda98ca3c6154cc8b326e"
+    },
+    "action_compatibility": {
+      "name": "recovery_action_compatibility.png",
+      "path": "artifacts/plots/recovery_action_compatibility.png",
+      "format": "png",
+      "size_bytes": 317063,
+      "sha256": "62fae5497b00848ad35b4bd145ec31adf34b7ccd70064e264f9cf35ea45f4c73"
+    },
+    "context_reliability_distribution": {
+      "name": "recovery_context_reliability_distribution.png",
+      "path": "artifacts/plots/recovery_context_reliability_distribution.png",
+      "format": "png",
+      "size_bytes": 122827,
+      "sha256": "51da6a459957bbb84efd20e1c5c3a145f98b7ef807e1382ca43d725b47d65e12"
+    },
+    "initial_thompson_prior": {
+      "name": "recovery_initial_thompson_prior.png",
+      "path": "artifacts/plots/recovery_initial_thompson_prior.png",
+      "format": "png",
+      "size_bytes": 118124,
+      "sha256": "b27ed5f0ff172d02f617463c8175961735dceb5ff0bbd7e146401f8b386556f7"
+    },
+    "thompson_action_selection": {
+      "name": "recovery_thompson_action_selection.png",
+      "path": "artifacts/plots/recovery_thompson_action_selection.png",
+      "format": "png",
+      "size_bytes": 94749,
+      "sha256": "dd98634a374ae3cd7c08f5894a944ef839f3263a240e2ae1d740d4ed31c43e96"
+    },
+    "stage_02_verification_results": {
+      "name": "recovery_stage_02_verification_results.png",
+      "path": "artifacts/plots/recovery_stage_02_verification_results.png",
+      "format": "png",
+      "size_bytes": 88673,
+      "sha256": "2a35c7f14c58b225d187f60e8da072cdbf2de95d7c8418c46199001120729c88"
+    },
+    "recovery_success_comparison": {
+      "name": "recovery_success_comparison.png",
+      "path": "artifacts/plots/recovery_success_comparison.png",
+      "format": "png",
+      "size_bytes": 158089,
+      "sha256": "ce6cd208fba034f8dfe6c4ba6ff1dc4e5a69bd1ebd04094ab0b25eda09bbd00a"
+    },
+    "recovery_cost_comparison": {
+      "name": "recovery_cost_comparison.png",
+      "path": "artifacts/plots/recovery_cost_comparison.png",
+      "format": "png",
+      "size_bytes": 184497,
+      "sha256": "0168b446d5858c5ee03c708bb4005aab6718a8bb00e87592e229e166db875279"
+    },
+    "recovery_time_comparison": {
+      "name": "recovery_time_comparison.png",
+      "path": "artifacts/plots/recovery_time_comparison.png",
+      "format": "png",
+      "size_bytes": 162435,
+      "sha256": "cd60a500dd116ce4af918d2b84943edf2b9c8fa79977fdef012268f083865fc1"
+    },
+    "recovery_net_value_comparison": {
+      "name": "recovery_net_value_comparison.png",
+      "path": "artifacts/plots/recovery_net_value_comparison.png",
+      "format": "png",
+      "size_bytes": 176600,
+      "sha256": "ca1eb07218e39a6527714c6f41e8413005a43bb64021b7a5cf6839800ebc35ac"
+    },
+    "recovery_cumulative_reward": {
+      "name": "recovery_cumulative_reward.png",
+      "path": "artifacts/plots/recovery_cumulative_reward.png",
+      "format": "png",
+      "size_bytes": 262375,
+      "sha256": "d32145022fe42c5163af36561911ff3ce37169bd7dd17519601f4b68b2eda956"
+    },
+    "recovery_cumulative_regret": {
+      "name": "recovery_cumulative_regret.png",
+      "path": "artifacts/plots/recovery_cumulative_regret.png",
+      "format": "png",
+      "size_bytes": 233857,
+      "sha256": "aaa2130bfd3a46eeaa2651ed9bd529ee2af206c5aa3e03c3fc6b92b0f9c789a5"
+    },
+    "recovery_learning_curve": {
+      "name": "recovery_learning_curve.png",
+      "path": "artifacts/plots/recovery_learning_curve.png",
+      "format": "png",
+      "size_bytes": 340204,
+      "sha256": "2954fc9303b23686a5071a44629b5bee91b36b916fe84ec1daa5850f7c79cf5c"
+    },
+    "recovery_cause_performance": {
+      "name": "recovery_cause_performance.png",
+      "path": "artifacts/plots/recovery_cause_performance.png",
+      "format": "png",
+      "size_bytes": 225974,
+      "sha256": "429d6a2819e24d8af3eeec152fd341fb74e1bc447b0429f9614a224f398e9f63"
+    },
+    "recovery_action_distribution": {
+      "name": "recovery_action_distribution.png",
+      "path": "artifacts/plots/recovery_action_distribution.png",
+      "format": "png",
+      "size_bytes": 240903,
+      "sha256": "37077aa2e6052bbce16c0f3f7bc110f9f5aed6cc7272ad30eb440f02418ffb44"
+    },
+    "recovery_context_performance": {
+      "name": "recovery_context_performance.png",
+      "path": "artifacts/plots/recovery_context_performance.png",
+      "format": "png",
+      "size_bytes": 380724,
+      "sha256": "31fae34ff409700c2d55f25c47d6f53fea8f305dbe45d6e7f1487e64220a6e75"
+    },
+    "recovery_robustness_analysis": {
+      "name": "recovery_robustness_analysis.png",
+      "path": "artifacts/plots/recovery_robustness_analysis.png",
+      "format": "png",
+      "size_bytes": 248559,
+      "sha256": "bea6abe8126634cc6f9665ea1b66d4ce2fa0bca334cd88dbb920af0ea20bb2e0"
+    },
+    "stage_03_verification_results": {
+      "name": "recovery_stage_03_verification_results.png",
+      "path": "artifacts/plots/recovery_stage_03_verification_results.png",
+      "format": "png",
+      "size_bytes": 64122,
+      "sha256": "69e7fb6eec85c1d9ffffe7a826971ec99de65227921aac463ec92eaade3fec47"
+    },
+    "stage_04_verification_results": {
+      "name": "recovery_stage_04_verification_results.png",
+      "path": "artifacts/plots/recovery_stage_04_verification_results.png",
+      "format": "png",
+      "size_bytes": 64709,
+      "sha256": "d617e0aa6d93eaefb6eef4c4e0ee97ab6a159b137d3e38cf7a59a4c1823ab170"
+    }
+  },
+  "recovery_metadata": {
+    "posterior_state": {
+      "name": "recovery_posterior_state.json",
+      "path": "artifacts/metadata/recovery_posterior_state.json",
+      "format": "json",
+      "size_bytes": 1773660,
+      "sha256": "eccfccdead511816ece0a139054a6415ffb373f0dbbbbdb20cc6fefb231fcca0"
+    },
+    "example_decision": {
+      "name": "recovery_example_decision.json",
+      "path": "artifacts/metadata/recovery_example_decision.json",
+      "format": "json",
+      "size_bytes": 14661,
+      "sha256": "7dd1a81a38dc987f6958f2ea3bdcb11dc20b7dec71f9fe33a8d119d3689b9ebb"
+    },
+    "reload_test_inputs": {
+      "name": "recovery_reload_test_inputs.json",
+      "path": "artifacts/metadata/recovery_reload_test_inputs.json",
+      "format": "json",
+      "size_bytes": 31305,
+      "sha256": "f5e1610e987684917cd10a360f9d195b4d514c3f43134ca2f418ec7efd81f177"
+    },
+    "decision_examples": {
+      "name": "recovery_decision_examples.json",
+      "path": "artifacts/metadata/recovery_decision_examples.json",
+      "format": "json",
+      "size_bytes": 9311,
+      "sha256": "160515405d898a96397b2c2b3c76c76427a9cdbea0e315dda9e1fc8fc5951220"
+    },
+    "action_mapping": {
+      "name": "recovery_action_mapping.json",
+      "path": "artifacts/metadata/recovery_action_mapping.json",
+      "format": "json",
+      "size_bytes": 2920,
+      "sha256": "a7ff40218e749e2e677ba485f72447a1377de4c2076d92908ca3d146a575f143"
+    },
+    "context_config": {
+      "name": "recovery_context_config.json",
+      "path": "artifacts/metadata/recovery_context_config.json",
+      "format": "json",
+      "size_bytes": 579,
+      "sha256": "6088ac9800f29c009b1153bc55253c03c5c636d31c85f497457306062c1560f9"
+    },
+    "policy_config": {
+      "name": "recovery_policy_config.json",
+      "path": "artifacts/metadata/recovery_policy_config.json",
+      "format": "json",
+      "size_bytes": 1109,
+      "sha256": "3405b033f144c695575326d861078d380a704106b63796ab8432021f95c84fe8"
+    },
+    "safety_policy": {
+      "name": "recovery_safety_policy.json",
+      "path": "artifacts/metadata/recovery_safety_policy.json",
+      "format": "json",
+      "size_bytes": 382,
+      "sha256": "c1541d9cefcd6c9fab707358ff6d9506ab5165c56a30285cd74ae70f213b3a46"
+    },
+    "simulation_config": {
+      "name": "recovery_simulation_config.json",
+      "path": "artifacts/metadata/recovery_simulation_config.json",
+      "format": "json",
+      "size_bytes": 6631,
+      "sha256": "15ce47287ed75836228b77aa8088b12391480c2d0f82c6ad2f8de99d40f464a6"
+    },
+    "integration_contract": {
+      "name": "recovery_integration_contract.json",
+      "path": "artifacts/metadata/recovery_integration_contract.json",
+      "format": "json",
+      "size_bytes": 1628,
+      "sha256": "f48b4e6bca784bc9e6010a44a0bfde755677167d302909d1f0087923c84dd40d"
+    },
+    "recovery_metadata": {
+      "name": "recovery_metadata.json",
+      "path": "artifacts/metadata/recovery_metadata.json",
+      "format": "json",
+      "size_bytes": 25253,
+      "sha256": "5a8c4c407226da463055f2b6313ab2c08a3a3d71196632511bfb393961f999c9"
+    },
+    "independent_verification": {
+      "name": "recovery_independent_verification.json",
+      "path": "artifacts/metadata/recovery_independent_verification.json",
+      "format": "json",
+      "size_bytes": 248,
+      "sha256": "dc1a823ef366a65dd24b0695c87d0d58d7bdd06b8b561083e43ad5b0f3b5d213"
+    }
+  },
+  "model_dependencies": {
+    "dependency_001": {
+      "name": "shap_explanation_pipeline.pkl",
+      "path": "artifacts/models/shap_explanation_pipeline.pkl",
+      "format": "pkl",
+      "size_bytes": 6746819,
+      "sha256": "b7ed8579067e5beedbd70a6d2bf865e5efe883c99357108853f02caf252fc433"
+    },
+    "dependency_002": {
+      "name": "shap_test_values.npz",
+      "path": "artifacts/models/shap_test_values.npz",
+      "format": "npz",
+      "size_bytes": 2062002,
+      "sha256": "03279dceac355064751b4c484b26ec0133a81c0d67722c7c0e2fdcbcf4a59ce4"
+    },
+    "dependency_003": {
+      "name": "shap_shifted_values.npz",
+      "path": "artifacts/models/shap_shifted_values.npz",
+      "format": "npz",
+      "size_bytes": 2036217,
+      "sha256": "52041968ad85d29ae33bfba4707b7ba2bed9eaf952d76ff454039cf7516b3946"
+    },
+    "dependency_004": {
+      "name": "shap_library_versions.csv",
+      "path": "artifacts/metrics/shap_library_versions.csv",
+      "format": "csv",
+      "size_bytes": 178,
+      "sha256": "91fc3eb1ac6c7795a3cd6e4e04bb1dd4f9392c274845e13e9c67179e2ae0326a"
+    },
+    "dependency_005": {
+      "name": "shap_configuration.csv",
+      "path": "artifacts/metrics/shap_configuration.csv",
+      "format": "csv",
+      "size_bytes": 297,
+      "sha256": "d3e159849e5b84636a0aa2948ee508699f6226748d79d255eff9ed13ab5d72ad"
+    },
+    "dependency_006": {
+      "name": "shap_dataset_summary.csv",
+      "path": "artifacts/metrics/shap_dataset_summary.csv",
+      "format": "csv",
+      "size_bytes": 167,
+      "sha256": "281b767f658df68f6df0986e600935f48045132e7a65d8be3b93f9edc10b80c1"
+    },
+    "dependency_007": {
+      "name": "shap_sample_class_distribution.csv",
+      "path": "artifacts/metrics/shap_sample_class_distribution.csv",
+      "format": "csv",
+      "size_bytes": 278,
+      "sha256": "2d5641603ecc5bae5b130d7058bfe094e5cbcfe8f9f8bf19e48310c6a7289efd"
+    },
+    "dependency_008": {
+      "name": "shap_compatibility_preview.csv",
+      "path": "artifacts/metrics/shap_compatibility_preview.csv",
+      "format": "csv",
+      "size_bytes": 1651,
+      "sha256": "15d5f871da694a5963b5d8810c8e73d5268de29b72601e4e9981f1d69c848155"
+    },
+    "dependency_009": {
+      "name": "shap_stage_01_verification.csv",
+      "path": "artifacts/metrics/shap_stage_01_verification.csv",
+      "format": "csv",
+      "size_bytes": 1208,
+      "sha256": "b815a7586cd74f10a6bee6ff060adec45c3ce07b73b17ef65127b7d650d6e738"
+    },
+    "dependency_010": {
+      "name": "shap_stage_01_summary.csv",
+      "path": "artifacts/metrics/shap_stage_01_summary.csv",
+      "format": "csv",
+      "size_bytes": 666,
+      "sha256": "862da94d58679937d164ba13a6ac99728c04f6c93610cc3cff85cdc50aec3aa1"
+    },
+    "dependency_011": {
+      "name": "shap_value_summary.csv",
+      "path": "artifacts/metrics/shap_value_summary.csv",
+      "format": "csv",
+      "size_bytes": 413,
+      "sha256": "e734e19852200dc21cc952cc52a3a547ca165d30532f8f994ca0b0c23a2dab61"
+    },
+    "dependency_012": {
+      "name": "shap_prediction_summary.csv",
+      "path": "artifacts/metrics/shap_prediction_summary.csv",
+      "format": "csv",
+      "size_bytes": 172684,
+      "sha256": "f93d031e7c16000706409dd85cdbf43a33b2da80564353d1a70d97bfeec938e8"
+    },
+    "dependency_013": {
+      "name": "shap_global_feature_importance.csv",
+      "path": "artifacts/metrics/shap_global_feature_importance.csv",
+      "format": "csv",
+      "size_bytes": 6363,
+      "sha256": "c04e65da4bbf3f3240ae262dd8ac2eb95659b3fe8fee4e0f21c051578dee667c"
+    },
+    "dependency_014": {
+      "name": "shap_importance_concentration.csv",
+      "path": "artifacts/metrics/shap_importance_concentration.csv",
+      "format": "csv",
+      "size_bytes": 156,
+      "sha256": "d3421b9c71cadd533e320f80530c7632785119eafe0f4096177c82622b8b4bf8"
+    },
+    "dependency_015": {
+      "name": "shap_beeswarm_summary.csv",
+      "path": "artifacts/metrics/shap_beeswarm_summary.csv",
+      "format": "csv",
+      "size_bytes": 664,
+      "sha256": "64d52503d947b31fb4534074a497d8f0cd3185a27416532030249e178f525fbf"
+    },
+    "dependency_016": {
+      "name": "shap_classwise_feature_importance.csv",
+      "path": "artifacts/metrics/shap_classwise_feature_importance.csv",
+      "format": "csv",
+      "size_bytes": 24580,
+      "sha256": "40cc24bef1c753864fe4f49f667fdc7d82396c4943f943597906a7656231065a"
+    },
+    "dependency_017": {
+      "name": "shap_classwise_top_features.csv",
+      "path": "artifacts/metrics/shap_classwise_top_features.csv",
+      "format": "csv",
+      "size_bytes": 3005,
+      "sha256": "f813eb2d3d04f3ae30e7ee0691d859fc2c7bbe5f7ddfb39d86fd9f9703c6268e"
+    },
+    "dependency_018": {
+      "name": "shap_classwise_summary.csv",
+      "path": "artifacts/metrics/shap_classwise_summary.csv",
+      "format": "csv",
+      "size_bytes": 634,
+      "sha256": "9ab706b4e1c13a15fbfe5493ffbd58ec6a8920cf354a335549b60ef41fb66503"
+    },
+    "dependency_019": {
+      "name": "shap_classwise_importance_matrix.csv",
+      "path": "artifacts/metrics/shap_classwise_importance_matrix.csv",
+      "format": "csv",
+      "size_bytes": 6728,
+      "sha256": "e6ce698afc4ae6071da42e04159ac668138f30b678a5997108f63132437df13c"
+    },
+    "dependency_020": {
+      "name": "shap_feature_mapping.csv",
+      "path": "artifacts/metrics/shap_feature_mapping.csv",
+      "format": "csv",
+      "size_bytes": 2317,
+      "sha256": "229d04c1f1d0c6e90db7fdae999ee656e7273242cb9dd6b2d7862e463012edd6"
+    },
+    "dependency_021": {
+      "name": "shap_engineered_feature_importance.csv",
+      "path": "artifacts/metrics/shap_engineered_feature_importance.csv",
+      "format": "csv",
+      "size_bytes": 1042,
+      "sha256": "e32b1059f9e8fb5da989e2e3243f0a87998902707ae891024c725557edd02e2f"
+    },
+    "dependency_022": {
+      "name": "shap_original_feature_importance.csv",
+      "path": "artifacts/metrics/shap_original_feature_importance.csv",
+      "format": "csv",
+      "size_bytes": 836,
+      "sha256": "8ec59862dd8e9a86046b902610f7fedc338ecbc278cdd3892bee8e9d84131406"
+    },
+    "dependency_023": {
+      "name": "shap_original_classwise_importance.csv",
+      "path": "artifacts/metrics/shap_original_classwise_importance.csv",
+      "format": "csv",
+      "size_bytes": 2075,
+      "sha256": "24289d9787c8edd3778101d759145e93a83ce36c524a9a1f27fca5baca0a3cc3"
+    },
+    "dependency_024": {
+      "name": "shap_dependence_analysis.csv",
+      "path": "artifacts/metrics/shap_dependence_analysis.csv",
+      "format": "csv",
+      "size_bytes": 5086,
+      "sha256": "d1a60ef56afa3d233ffdce47f3adcc5fc3ccb0d50a373fdfda93f81c495718f6"
+    },
+    "dependency_025": {
+      "name": "shap_dependence_plot_summary.csv",
+      "path": "artifacts/metrics/shap_dependence_plot_summary.csv",
+      "format": "csv",
+      "size_bytes": 336,
+      "sha256": "fa5ccb81e181098461ec533e1ab72e78c4abacaed94840c1d6977ac4aafa2325"
+    },
+    "dependency_026": {
+      "name": "shap_categorical_dependence.csv",
+      "path": "artifacts/metrics/shap_categorical_dependence.csv",
+      "format": "csv",
+      "size_bytes": 19608,
+      "sha256": "b704eb2c25b589b32765d635fa44f5293f131fe2e21e58834cc757170bfe08a3"
+    },
+    "dependency_027": {
+      "name": "shap_contribution_direction.csv",
+      "path": "artifacts/metrics/shap_contribution_direction.csv",
+      "format": "csv",
+      "size_bytes": 21058,
+      "sha256": "ca81ea9a71e99979ea25ae369fe3fab648bdd83f29c941b81a0b8ade809c00af"
+    },
+    "dependency_028": {
+      "name": "shap_signed_contribution_matrix.csv",
+      "path": "artifacts/metrics/shap_signed_contribution_matrix.csv",
+      "format": "csv",
+      "size_bytes": 2214,
+      "sha256": "7fecb5cc2fe40ec793b355002ee06ef2c93e1318772f24ba95d9b7728f0466c3"
+    },
+    "dependency_029": {
+      "name": "shap_predicted_class_direction.csv",
+      "path": "artifacts/metrics/shap_predicted_class_direction.csv",
+      "format": "csv",
+      "size_bytes": 1150,
+      "sha256": "378df3d668192c6bf191b05f307b3c3f76052236b5ad1abca07947214178aa96"
+    },
+    "dependency_030": {
+      "name": "shap_additivity_verification.csv",
+      "path": "artifacts/metrics/shap_additivity_verification.csv",
+      "format": "csv",
+      "size_bytes": 324,
+      "sha256": "e768c9d9b384d106b9d68f6a7c45649dc4d6c3d95d8af1bf6eb4f8d1bb5600e2"
+    },
+    "dependency_031": {
+      "name": "shap_stage_02_verification.csv",
+      "path": "artifacts/metrics/shap_stage_02_verification.csv",
+      "format": "csv",
+      "size_bytes": 1733,
+      "sha256": "2c9779998273f6a5d11dbbf73834e4acca6a9eb1eebeab04d66c8e2185643262"
+    },
+    "dependency_032": {
+      "name": "shap_stage_02_summary.csv",
+      "path": "artifacts/metrics/shap_stage_02_summary.csv",
+      "format": "csv",
+      "size_bytes": 587,
+      "sha256": "a1805d488aae6c76d18535799775cba1375957bff2800b36b92e9b9c88608436"
+    },
+    "dependency_033": {
+      "name": "shap_representative_cases.csv",
+      "path": "artifacts/metrics/shap_representative_cases.csv",
+      "format": "csv",
+      "size_bytes": 2777,
+      "sha256": "2251ec33c1cb5c9a86e7639af4ff65aa120ff24f4212142b40ad9c9b3c966ade"
+    },
+    "dependency_034": {
+      "name": "shap_case_selection_coverage.csv",
+      "path": "artifacts/metrics/shap_case_selection_coverage.csv",
+      "format": "csv",
+      "size_bytes": 502,
+      "sha256": "6fc56ad8ded20a0d7a6df12748043cb8d46995df1cf6622d9761dd6eacb48246"
+    },
+    "dependency_035": {
+      "name": "shap_local_records.csv",
+      "path": "artifacts/metrics/shap_local_records.csv",
+      "format": "csv",
+      "size_bytes": 2217,
+      "sha256": "f8d13114f075929f321c6b340204adee9d14180b97962f721242afe003a50713"
+    },
+    "dependency_036": {
+      "name": "shap_local_explanation_summary.csv",
+      "path": "artifacts/metrics/shap_local_explanation_summary.csv",
+      "format": "csv",
+      "size_bytes": 2259,
+      "sha256": "ac6ff63b11bfc4d0ad513a3222d3c4397b266f8890fbdfd30c0b4f3fc6a4e133"
+    },
+    "dependency_037": {
+      "name": "shap_local_feature_contributions.csv",
+      "path": "artifacts/metrics/shap_local_feature_contributions.csv",
+      "format": "csv",
+      "size_bytes": 13629,
+      "sha256": "2e01981127eb600538e5dad1a47d1bcb0cdf7b0f545e824abb0bf4179e5baa51"
+    },
+    "dependency_038": {
+      "name": "shap_local_top_features.csv",
+      "path": "artifacts/metrics/shap_local_top_features.csv",
+      "format": "csv",
+      "size_bytes": 5205,
+      "sha256": "fcd9e85f5c7c63c860c142587a4937cc2a1c868d067c7f64f19e9a0f7be75298"
+    },
+    "dependency_039": {
+      "name": "shap_local_visualizations.csv",
+      "path": "artifacts/metrics/shap_local_visualizations.csv",
+      "format": "csv",
+      "size_bytes": 893,
+      "sha256": "e9721f0ebad9d23ea53096d37e0f0bc77c321b02bc9871cb92a7676dee9ab79b"
+    },
+    "dependency_040": {
+      "name": "shap_correctness_summary.csv",
+      "path": "artifacts/metrics/shap_correctness_summary.csv",
+      "format": "csv",
+      "size_bytes": 240,
+      "sha256": "ba8a3c6e678596c7f2049c5048d831f7a4444f1f2857220e020c51eedc67a92e"
+    },
+    "dependency_041": {
+      "name": "shap_correctness_importance.csv",
+      "path": "artifacts/metrics/shap_correctness_importance.csv",
+      "format": "csv",
+      "size_bytes": 1976,
+      "sha256": "3473938f888564d9638c9fc56bcc11c12ec9b9504761141f8e7ded85e4ca136c"
+    },
+    "dependency_042": {
+      "name": "shap_correctness_comparison.csv",
+      "path": "artifacts/metrics/shap_correctness_comparison.csv",
+      "format": "csv",
+      "size_bytes": 1096,
+      "sha256": "b2ca667909ccc7ccf636a108c475f474740afbce56ef078ed06fb68d1efe158d"
+    },
+    "dependency_043": {
+      "name": "shap_misclassification_pairs.csv",
+      "path": "artifacts/metrics/shap_misclassification_pairs.csv",
+      "format": "csv",
+      "size_bytes": 1966,
+      "sha256": "dae5f33132e2475a1f1dbefc6017b753267f48297696fc0dc9c2561cea146063"
+    },
+    "dependency_044": {
+      "name": "shap_confidence_explanation_summary.csv",
+      "path": "artifacts/metrics/shap_confidence_explanation_summary.csv",
+      "format": "csv",
+      "size_bytes": 436,
+      "sha256": "02adac4b5f7d913e870ead82ded223e391ff562856ac5bae6c6ed6cf6ebf3a8c"
+    },
+    "dependency_045": {
+      "name": "shap_confidence_feature_importance.csv",
+      "path": "artifacts/metrics/shap_confidence_feature_importance.csv",
+      "format": "csv",
+      "size_bytes": 1680,
+      "sha256": "0d6d5caec4543f2ff1ef94a2664c9fc35b7e647448e8cd1e1c8d759af77835e8"
+    },
+    "dependency_046": {
+      "name": "shap_confidence_importance_matrix.csv",
+      "path": "artifacts/metrics/shap_confidence_importance_matrix.csv",
+      "format": "csv",
+      "size_bytes": 802,
+      "sha256": "b60eef9601c9f53a2eb059e8590a0d8eabbd6bc75dfb23d930bfcb5f8cd73046"
+    },
+    "dependency_047": {
+      "name": "shap_attribution_stability.csv",
+      "path": "artifacts/metrics/shap_attribution_stability.csv",
+      "format": "csv",
+      "size_bytes": 2241,
+      "sha256": "887572418c8063d1d985886924376d3bbf92c255d37a352639b2601156560203"
+    },
+    "dependency_048": {
+      "name": "shap_classwise_stability.csv",
+      "path": "artifacts/metrics/shap_classwise_stability.csv",
+      "format": "csv",
+      "size_bytes": 8646,
+      "sha256": "70b19239f33fedc6a95218914c8e5f197e4030fbeff31df750694ff08ac38590"
+    },
+    "dependency_049": {
+      "name": "shap_scenario_attribution.csv",
+      "path": "artifacts/metrics/shap_scenario_attribution.csv",
+      "format": "csv",
+      "size_bytes": 4093,
+      "sha256": "19b4987c612ee1b03ffd2560ac4c6872660d6dd007ff12165032098978245a13"
+    },
+    "dependency_050": {
+      "name": "shap_stability_summary.csv",
+      "path": "artifacts/metrics/shap_stability_summary.csv",
+      "format": "csv",
+      "size_bytes": 320,
+      "sha256": "76b45515d880e69e4a179c0b402438eab40d2918d608a566677c95e81fa2ca5c"
+    },
+    "dependency_051": {
+      "name": "shap_explanation_tests.csv",
+      "path": "artifacts/metrics/shap_explanation_tests.csv",
+      "format": "csv",
+      "size_bytes": 2981,
+      "sha256": "9a0c4c2e6c38cd1d06f088feaeba5d86160764d9cb16e2a9d04e0076cafcb623"
+    },
+    "dependency_052": {
+      "name": "shap_explanation_latency.csv",
+      "path": "artifacts/metrics/shap_explanation_latency.csv",
+      "format": "csv",
+      "size_bytes": 2615,
+      "sha256": "2b08b4f47065ffc6af4054f691327717bc992bb31d4f914daae6f61407847233"
+    },
+    "dependency_053": {
+      "name": "shap_explanation_performance.csv",
+      "path": "artifacts/metrics/shap_explanation_performance.csv",
+      "format": "csv",
+      "size_bytes": 333,
+      "sha256": "cd66495df4b393b033d3d69762f800b5ae0eead31c73be5a0a7846dcf4ea6d54"
+    },
+    "dependency_054": {
+      "name": "shap_explanation_dependency_integrity.csv",
+      "path": "artifacts/metrics/shap_explanation_dependency_integrity.csv",
+      "format": "csv",
+      "size_bytes": 4959,
+      "sha256": "cc262802b8f932cc454e07a3764cf9f632fad44e4ac77fd1646d56c43efc40f0"
+    },
+    "dependency_055": {
+      "name": "shap_stage_03_verification.csv",
+      "path": "artifacts/metrics/shap_stage_03_verification.csv",
+      "format": "csv",
+      "size_bytes": 1429,
+      "sha256": "ecc18aea247a92245a0da18815de32c5e6df5acbe9aee7adcb728cb035fab1b9"
+    },
+    "dependency_056": {
+      "name": "shap_stage_03_summary.csv",
+      "path": "artifacts/metrics/shap_stage_03_summary.csv",
+      "format": "csv",
+      "size_bytes": 518,
+      "sha256": "9fc3804622e15f757fb304a96110699736132b1f4c298696c5c353d4048c8c83"
+    },
+    "dependency_057": {
+      "name": "shap_consolidated_summary.csv",
+      "path": "artifacts/metrics/shap_consolidated_summary.csv",
+      "format": "csv",
+      "size_bytes": 859,
+      "sha256": "91eb31ecf45d9241cd183f522be0b20559736ad7f30d0f5b2637bc477de34efa"
+    },
+    "dependency_058": {
+      "name": "shap_artifact_storage.csv",
+      "path": "artifacts/metrics/shap_artifact_storage.csv",
+      "format": "csv",
+      "size_bytes": 530,
+      "sha256": "b9ce4538846d8d780935c5f6e4884af9980d61d902f5ee5815fec3185f557a83"
+    },
+    "dependency_059": {
+      "name": "shap_visualization_storage.csv",
+      "path": "artifacts/metrics/shap_visualization_storage.csv",
+      "format": "csv",
+      "size_bytes": 3885,
+      "sha256": "571ff7eca99b346f0140bdfaa87a4cf705c1e2c9a5c02ecf182bafb7c3b2e209"
+    },
+    "dependency_060": {
+      "name": "shap_artifact_integrity.csv",
+      "path": "artifacts/metrics/shap_artifact_integrity.csv",
+      "format": "csv",
+      "size_bytes": 13041,
+      "sha256": "1b8e18c827f60ffab4eeb250d495dfd04f1e34c25fd825a3730deb0c4c3f757c"
+    },
+    "dependency_061": {
+      "name": "shap_artifact_integrity_summary.csv",
+      "path": "artifacts/metrics/shap_artifact_integrity_summary.csv",
+      "format": "csv",
+      "size_bytes": 170,
+      "sha256": "7007830386230487b1eb6a5b67684620345c4a31404f7270f3ec160ed09d5b9d"
+    },
+    "dependency_062": {
+      "name": "shap_reload_verification.csv",
+      "path": "artifacts/metrics/shap_reload_verification.csv",
+      "format": "csv",
+      "size_bytes": 822,
+      "sha256": "5c5f5333994f0c6be1aea91e7e916e90849f6d691f986f2da501c56edb412c4c"
+    },
+    "dependency_063": {
+      "name": "shap_reload_predictions.csv",
+      "path": "artifacts/metrics/shap_reload_predictions.csv",
+      "format": "csv",
+      "size_bytes": 1020,
+      "sha256": "1d3db3802a2fcb6a5a5a924867966e9b4b5ff76ab32ae5495e9fa76249547a7a"
+    },
+    "dependency_064": {
+      "name": "notebook_05_verification.csv",
+      "path": "artifacts/metrics/notebook_05_verification.csv",
+      "format": "csv",
+      "size_bytes": 1726,
+      "sha256": "685db38826d3795bc35df1c185c450bd3eb97cbf0ff51d909ae7899631c8826c"
+    },
+    "dependency_065": {
+      "name": "shap_global_importance.png",
+      "path": "artifacts/plots/shap_global_importance.png",
+      "format": "png",
+      "size_bytes": 171869,
+      "sha256": "4b8e3e6fe32983cb424bc4c8a4b361e0d5038ba8e761275dc1da2ac1caba021c"
+    },
+    "dependency_066": {
+      "name": "shap_cumulative_importance.png",
+      "path": "artifacts/plots/shap_cumulative_importance.png",
+      "format": "png",
+      "size_bytes": 99662,
+      "sha256": "cf546a7a7d567d8f5bad23a6f20cd438896c48f0c3b18d19188944e032349909"
+    },
+    "dependency_067": {
+      "name": "shap_multiclass_summary.png",
+      "path": "artifacts/plots/shap_multiclass_summary.png",
+      "format": "png",
+      "size_bytes": 227324,
+      "sha256": "ccc68ea06f816d922bd4af925c4eb506c9ed378d234191fae6fabd92eb0117a9"
+    },
+    "dependency_068": {
+      "name": "shap_beeswarm_auth_timeout.png",
+      "path": "artifacts/plots/shap_beeswarm_auth_timeout.png",
+      "format": "png",
+      "size_bytes": 229783,
+      "sha256": "66259961f0db22e2808acab76b28d1fb854cf40a96867dbb1bd138a2966dd5f9"
+    },
+    "dependency_069": {
+      "name": "shap_beeswarm_bank_downtime.png",
+      "path": "artifacts/plots/shap_beeswarm_bank_downtime.png",
+      "format": "png",
+      "size_bytes": 233347,
+      "sha256": "f533b78e30b0f4e0478c3a28e653650a6b0406d83a40262a96cdf046c863a1ce"
+    },
+    "dependency_070": {
+      "name": "shap_beeswarm_insufficient_funds.png",
+      "path": "artifacts/plots/shap_beeswarm_insufficient_funds.png",
+      "format": "png",
+      "size_bytes": 231177,
+      "sha256": "58b4d19758fcff5fc3517485bdf8c8934225fd9f41330836863945a29df9f75d"
+    },
+    "dependency_071": {
+      "name": "shap_beeswarm_merchant_error.png",
+      "path": "artifacts/plots/shap_beeswarm_merchant_error.png",
+      "format": "png",
+      "size_bytes": 240324,
+      "sha256": "8d17e66e954d7890398c547de5d40fd37877eab95605d66b6b2ed0dff80504c8"
+    },
+    "dependency_072": {
+      "name": "shap_beeswarm_network_transient.png",
+      "path": "artifacts/plots/shap_beeswarm_network_transient.png",
+      "format": "png",
+      "size_bytes": 233101,
+      "sha256": "e7837281ac64614ac765496e0bb788ddeae97e751a7b6c03e38ded718d856fbb"
+    },
+    "dependency_073": {
+      "name": "shap_beeswarm_permanent_decline.png",
+      "path": "artifacts/plots/shap_beeswarm_permanent_decline.png",
+      "format": "png",
+      "size_bytes": 236398,
+      "sha256": "45c546c62f10d81cfe7cabdbccda19fe0b9d2f271cd019d3325fc1c5e2172089"
+    },
+    "dependency_074": {
+      "name": "shap_beeswarm_wrong_credentials.png",
+      "path": "artifacts/plots/shap_beeswarm_wrong_credentials.png",
+      "format": "png",
+      "size_bytes": 246668,
+      "sha256": "b0dd94894ec40dac7d32bd33a71bef6a5d2d180b30bd52cd231ed7c8e499b358"
+    },
+    "dependency_075": {
+      "name": "shap_classwise_importance_heatmap.png",
+      "path": "artifacts/plots/shap_classwise_importance_heatmap.png",
+      "format": "png",
+      "size_bytes": 494305,
+      "sha256": "176f2ca964e45b7e63c96791847bd8dbdf458528a6fef81141f5cf676243c5df"
+    },
+    "dependency_076": {
+      "name": "shap_classwise_top_features.png",
+      "path": "artifacts/plots/shap_classwise_top_features.png",
+      "format": "png",
+      "size_bytes": 409155,
+      "sha256": "474c76b7b498b867978cd5851421cb972630883c3130c2cc621927009634ba56"
+    },
+    "dependency_077": {
+      "name": "shap_original_feature_importance.png",
+      "path": "artifacts/plots/shap_original_feature_importance.png",
+      "format": "png",
+      "size_bytes": 136705,
+      "sha256": "3677fd50994355857fd340ca7691f00a58bde872b8a7865146c4ead4aeda54b3"
+    },
+    "dependency_078": {
+      "name": "shap_original_classwise_importance.png",
+      "path": "artifacts/plots/shap_original_classwise_importance.png",
+      "format": "png",
+      "size_bytes": 390933,
+      "sha256": "549a98ed262c199e4f9471082c0a7c9441f3cc97da03b7efb00bfbd8146e031d"
+    },
+    "dependency_079": {
+      "name": "shap_dependence_customer_success_rate_30d.png",
+      "path": "artifacts/plots/shap_dependence_customer_success_rate_30d.png",
+      "format": "png",
+      "size_bytes": 305020,
+      "sha256": "2a09ff773a0d9a8102b6d138e7fcc8f4b1bca48a59c483511c9c7d6392d3c781"
+    },
+    "dependency_080": {
+      "name": "shap_dependence_customer_failure_count_7d.png",
+      "path": "artifacts/plots/shap_dependence_customer_failure_count_7d.png",
+      "format": "png",
+      "size_bytes": 158865,
+      "sha256": "35071c68f44714fd1437e8d9c0a5cd3f06ed99c4c3f352db2f7fdb3c4a024c01"
+    },
+    "dependency_081": {
+      "name": "shap_dependence_bank_success_rate_1h.png",
+      "path": "artifacts/plots/shap_dependence_bank_success_rate_1h.png",
+      "format": "png",
+      "size_bytes": 183168,
+      "sha256": "b101516da4b5e14d49957e448c6791de479d5e3cb601b05a8512ca22fe1a779a"
+    },
+    "dependency_082": {
+      "name": "shap_dependence_hour_of_day.png",
+      "path": "artifacts/plots/shap_dependence_hour_of_day.png",
+      "format": "png",
+      "size_bytes": 201933,
+      "sha256": "879f6dfda6823a7997500e0fa18de6be82f05790f186c4001835a93232c13a4e"
+    },
+    "dependency_083": {
+      "name": "shap_categorical_dependence_error_reason.png",
+      "path": "artifacts/plots/shap_categorical_dependence_error_reason.png",
+      "format": "png",
+      "size_bytes": 131840,
+      "sha256": "1408b1ccd368d8a928c7398645f06b6ce797c99fc7b4defa8a252b97f0b07195"
+    },
+    "dependency_084": {
+      "name": "shap_categorical_dependence_error_step.png",
+      "path": "artifacts/plots/shap_categorical_dependence_error_step.png",
+      "format": "png",
+      "size_bytes": 85343,
+      "sha256": "319f5a872182f51a48dbce0c5f8f6a0acce533a97ebe2adf8c8364054bf238f4"
+    },
+    "dependency_085": {
+      "name": "shap_signed_contribution_heatmap.png",
+      "path": "artifacts/plots/shap_signed_contribution_heatmap.png",
+      "format": "png",
+      "size_bytes": 379173,
+      "sha256": "5979cfd09c6bb6814cc44b31d114aa1ad961e851f56ec449af99f9163665fac8"
+    },
+    "dependency_086": {
+      "name": "shap_contribution_distribution.png",
+      "path": "artifacts/plots/shap_contribution_distribution.png",
+      "format": "png",
+      "size_bytes": 142585,
+      "sha256": "41f6c80e9f2ebc1ad3e56c369441269f5f36908e27501a2cec1da3ab0dfe9af3"
+    },
+    "dependency_087": {
+      "name": "shap_contribution_direction.png",
+      "path": "artifacts/plots/shap_contribution_direction.png",
+      "format": "png",
+      "size_bytes": 166605,
+      "sha256": "c17ad22c52a1b9bed6605045d1d3cb7ff0597b24c1035aa02ab92e8a82ccf3dc"
+    },
+    "dependency_088": {
+      "name": "shap_waterfall_record_3970.png",
+      "path": "artifacts/plots/shap_waterfall_record_3970.png",
+      "format": "png",
+      "size_bytes": 158336,
+      "sha256": "5065c64d20f23869982578eefc7ed1905d227ee5be048ca6d74a28120ce66b1d"
+    },
+    "dependency_089": {
+      "name": "shap_waterfall_record_4621.png",
+      "path": "artifacts/plots/shap_waterfall_record_4621.png",
+      "format": "png",
+      "size_bytes": 170945,
+      "sha256": "7d58b83e9b21ef49544406876a957bef7914380a46391129f8412d08d705224c"
+    },
+    "dependency_090": {
+      "name": "shap_waterfall_record_167.png",
+      "path": "artifacts/plots/shap_waterfall_record_167.png",
+      "format": "png",
+      "size_bytes": 163329,
+      "sha256": "aa82181360688c7fd3c9a735e2f8dbf26accb7ad6761da4cecdcbcc5f1820562"
+    },
+    "dependency_091": {
+      "name": "shap_waterfall_record_3868.png",
+      "path": "artifacts/plots/shap_waterfall_record_3868.png",
+      "format": "png",
+      "size_bytes": 166441,
+      "sha256": "be36463b00ddb5eb33a53912ba35f645a547cfb7eb21e0e9a27c39b751992bd5"
+    },
+    "dependency_092": {
+      "name": "shap_waterfall_record_3938.png",
+      "path": "artifacts/plots/shap_waterfall_record_3938.png",
+      "format": "png",
+      "size_bytes": 165556,
+      "sha256": "69152c7f8d87ad56138cd1496fb2d03ebe26789a949d1339d8469fcd96856fbc"
+    },
+    "dependency_093": {
+      "name": "shap_waterfall_record_277.png",
+      "path": "artifacts/plots/shap_waterfall_record_277.png",
+      "format": "png",
+      "size_bytes": 169534,
+      "sha256": "d794bcea655555b5755bfa29769b6177860f52a263f6034cfd22a64f437f5f36"
+    },
+    "dependency_094": {
+      "name": "shap_waterfall_record_3406.png",
+      "path": "artifacts/plots/shap_waterfall_record_3406.png",
+      "format": "png",
+      "size_bytes": 165284,
+      "sha256": "05616f5a1ad43536b671da30e321455588419c8776360fdfdadf469c6ad5e269"
+    },
+    "dependency_095": {
+      "name": "shap_waterfall_record_2088.png",
+      "path": "artifacts/plots/shap_waterfall_record_2088.png",
+      "format": "png",
+      "size_bytes": 167056,
+      "sha256": "497029db0fc63e52c3e430643b35b886ad68006e323f4d5a0afee0ebfcea28d9"
+    },
+    "dependency_096": {
+      "name": "shap_waterfall_record_5610.png",
+      "path": "artifacts/plots/shap_waterfall_record_5610.png",
+      "format": "png",
+      "size_bytes": 161890,
+      "sha256": "b7ca5e46003a0de0dd61c865cbc6ad7e763917e2bcafe46e6d81f2557e909a15"
+    },
+    "dependency_097": {
+      "name": "shap_waterfall_record_2304.png",
+      "path": "artifacts/plots/shap_waterfall_record_2304.png",
+      "format": "png",
+      "size_bytes": 156798,
+      "sha256": "f30140e7739965e176c6a431fad5c55760c7c9ccbcdc3aa2554aac44121cdc55"
+    },
+    "dependency_098": {
+      "name": "shap_force_record_3970.png",
+      "path": "artifacts/plots/shap_force_record_3970.png",
+      "format": "png",
+      "size_bytes": 172519,
+      "sha256": "4769a278a2505db50624f9038b869891ebe99725e546afbe78afe5ee2dc1eeb9"
+    },
+    "dependency_099": {
+      "name": "shap_force_record_4621.png",
+      "path": "artifacts/plots/shap_force_record_4621.png",
+      "format": "png",
+      "size_bytes": 171884,
+      "sha256": "56d645623510706abfb7d82afefea4d1f95d01aa40ba04a481759fcf479ac7ba"
+    },
+    "dependency_100": {
+      "name": "shap_force_record_167.png",
+      "path": "artifacts/plots/shap_force_record_167.png",
+      "format": "png",
+      "size_bytes": 193621,
+      "sha256": "1216acbdd93e9a7328f0c20cb55a92d9a30f58d5d5e53b8e06a010d666f83d04"
+    },
+    "dependency_101": {
+      "name": "shap_force_record_3868.png",
+      "path": "artifacts/plots/shap_force_record_3868.png",
+      "format": "png",
+      "size_bytes": 140549,
+      "sha256": "96254847944e67c87ac3f7db5ada95e833e71300841855a915025930b654edb4"
+    },
+    "dependency_102": {
+      "name": "shap_correctness_feature_importance.png",
+      "path": "artifacts/plots/shap_correctness_feature_importance.png",
+      "format": "png",
+      "size_bytes": 147810,
+      "sha256": "86380f42ed6a75fb5d127d42486b64574833dd2fe3c37e3b018ab75a137d10dc"
+    },
+    "dependency_103": {
+      "name": "shap_correctness_confidence_distribution.png",
+      "path": "artifacts/plots/shap_correctness_confidence_distribution.png",
+      "format": "png",
+      "size_bytes": 57689,
+      "sha256": "9633acc3e58e592a612c0baa13ca7296082bfe8b722632af1d55b23ebeff34b0"
+    },
+    "dependency_104": {
+      "name": "shap_confidence_feature_importance.png",
+      "path": "artifacts/plots/shap_confidence_feature_importance.png",
+      "format": "png",
+      "size_bytes": 187208,
+      "sha256": "8c7956c624cff71245c745cb8db63bcc68c4ff40702c57602a41d14d78b45286"
+    },
+    "dependency_105": {
+      "name": "shap_confidence_explanation_concentration.png",
+      "path": "artifacts/plots/shap_confidence_explanation_concentration.png",
+      "format": "png",
+      "size_bytes": 57712,
+      "sha256": "331807baa2088aac47c8e6b516c18b14b183fdd57536b2348f8e65acc1dccca5"
+    },
+    "dependency_106": {
+      "name": "shap_attribution_stability.png",
+      "path": "artifacts/plots/shap_attribution_stability.png",
+      "format": "png",
+      "size_bytes": 158232,
+      "sha256": "a53b9af238addf11f1946ecc9464b16eb7a501a4bf3a6540b0017e0091f00726"
+    },
+    "dependency_107": {
+      "name": "shap_classwise_attribution_shift.png",
+      "path": "artifacts/plots/shap_classwise_attribution_shift.png",
+      "format": "png",
+      "size_bytes": 333380,
+      "sha256": "ed04a9ca02a561e39fa719facbffb8e790716ba9c181dd8de105e61d2d728900"
+    },
+    "dependency_108": {
+      "name": "shap_scenario_attribution.png",
+      "path": "artifacts/plots/shap_scenario_attribution.png",
+      "format": "png",
+      "size_bytes": 277157,
+      "sha256": "a38c44487227405f47c517c0ae8f7b51d902d6396ee80356158f6f4aae14dfa3"
+    },
+    "dependency_109": {
+      "name": "shap_explanation_latency.png",
+      "path": "artifacts/plots/shap_explanation_latency.png",
+      "format": "png",
+      "size_bytes": 72804,
+      "sha256": "42f7bef817aa5f5fecc47051f8fca252561cae32c35b43b8a16e615b2a30a9bb"
+    },
+    "dependency_110": {
+      "name": "shap_feature_mapping.json",
+      "path": "artifacts/metadata/shap_feature_mapping.json",
+      "format": "json",
+      "size_bytes": 5055,
+      "sha256": "a480f0820279c716fbfe9558d0dc6608f2a0dd4b50feb9776f014939068c13d1"
+    },
+    "dependency_111": {
+      "name": "shap_local_explanation_payloads.json",
+      "path": "artifacts/metadata/shap_local_explanation_payloads.json",
+      "format": "json",
+      "size_bytes": 123839,
+      "sha256": "e66a54426fd406fccb0b7e42a8de9464880e7d7e295d86d51090185911c27f29"
+    },
+    "dependency_112": {
+      "name": "shap_example_explanation.json",
+      "path": "artifacts/metadata/shap_example_explanation.json",
+      "format": "json",
+      "size_bytes": 11637,
+      "sha256": "2b31fc7cbb6277400b94422f0985582e8a4c43fc309ee0be32905696d1e143bd"
+    },
+    "dependency_113": {
+      "name": "shap_reload_test_inputs.json",
+      "path": "artifacts/metadata/shap_reload_test_inputs.json",
+      "format": "json",
+      "size_bytes": 135427,
+      "sha256": "138efdefd9d9fece816e84440f52ecd82d1f7fd8bcc057b5a627f62bfa94c962"
+    },
+    "dependency_114": {
+      "name": "shap_explainability_config.json",
+      "path": "artifacts/metadata/shap_explainability_config.json",
+      "format": "json",
+      "size_bytes": 6875,
+      "sha256": "241ccbaafcca7cea74f09e70e08f062a44cac44d92e7483c86c42e8aa46f015d"
+    },
+    "dependency_115": {
+      "name": "shap_explainability_metadata.json",
+      "path": "artifacts/metadata/shap_explainability_metadata.json",
+      "format": "json",
+      "size_bytes": 5500,
+      "sha256": "7726a4ec33ada14544a95bce3a84ba0a6cc1a4337f705e0c16aa9737b33f6036"
+    },
+    "dependency_116": {
+      "name": "selected_model.joblib",
+      "path": "artifacts/models/selected_model.joblib",
+      "format": "joblib",
+      "size_bytes": 364387,
+      "sha256": "345772b2ea30a244fb7479cbf1905c2a842ed1d566d98f64b35b05aed689df67"
+    },
+    "dependency_117": {
+      "name": "preprocessor.joblib",
+      "path": "artifacts/preprocessors/preprocessor.joblib",
+      "format": "joblib",
+      "size_bytes": 2183,
+      "sha256": "2076045077bf0c6acba0fdfe016ef7db2437f180b840e0c8ed565dc073207010"
+    },
+    "dependency_118": {
+      "name": "label_encoder.joblib",
+      "path": "artifacts/preprocessors/label_encoder.joblib",
+      "format": "joblib",
+      "size_bytes": 422,
+      "sha256": "239f14d9198b058cca72256822ed3e1ed519d4b813ec4f6b86e2b9d3e75c9941"
+    },
+    "dependency_119": {
+      "name": "selected_calibrator.pkl",
+      "path": "artifacts/calibration/selected_calibrator.pkl",
+      "format": "pkl",
+      "size_bytes": 7307,
+      "sha256": "29ceff40e5c21e449e5051c09e0f8217d46e158d356ebd19cd79b0eed6efe247"
+    },
+    "dependency_120": {
+      "name": "calibration_config.json",
+      "path": "artifacts/calibration/calibration_config.json",
+      "format": "json",
+      "size_bytes": 1226,
+      "sha256": "72ce602e64c173b2b2809f6a4693c11517c9acd7490e401c183fb5c791797269"
+    },
+    "dependency_121": {
+      "name": "confidence_policy.json",
+      "path": "artifacts/calibration/confidence_policy.json",
+      "format": "json",
+      "size_bytes": 3600,
+      "sha256": "ececa227ca3f2251944b5806af8d136637f8dd63fe3ffd11af4ef185503b4966"
+    },
+    "dependency_122": {
+      "name": "feature_metadata.json",
+      "path": "artifacts/metadata/feature_metadata.json",
+      "format": "json",
+      "size_bytes": 4929,
+      "sha256": "4d1b38afa3e44c421c0e2ded10a2580c2a3ef1466dda61508ef25d24882d8ee0"
+    },
+    "dependency_123": {
+      "name": "label_mapping.json",
+      "path": "artifacts/metadata/label_mapping.json",
+      "format": "json",
+      "size_bytes": 786,
+      "sha256": "7d346d065b692164327f31f3c7f8912fb9f87cdcd3dc57b0314a683b20028090"
+    },
+    "dependency_124": {
+      "name": "split_metadata.json",
+      "path": "artifacts/metadata/split_metadata.json",
+      "format": "json",
+      "size_bytes": 1401,
+      "sha256": "167c010f1c70c559123c79307652ffdc8c4d72071f9f3731e3b792c794469c5f"
+    },
+    "dependency_125": {
+      "name": "selected_model_metadata.json",
+      "path": "artifacts/metadata/selected_model_metadata.json",
+      "format": "json",
+      "size_bytes": 3311,
+      "sha256": "1283e138176477986acc7e2788f5473a6ffa778a2378bb44f87aade1ed1fdc3c"
+    },
+    "dependency_126": {
+      "name": "model_selection_metadata.json",
+      "path": "artifacts/metadata/model_selection_metadata.json",
+      "format": "json",
+      "size_bytes": 6928,
+      "sha256": "47119f8936b894383596a8d18c5f110d344c06ee4f6aed92a779be4d1d471905"
+    },
+    "dependency_127": {
+      "name": "model_training_config.json",
+      "path": "artifacts/metadata/model_training_config.json",
+      "format": "json",
+      "size_bytes": 7360,
+      "sha256": "156c60a5bf37e8c043b620d3ea8154183c917e2f19645c06bf18f1d6bc4333c3"
+    },
+    "dependency_128": {
+      "name": "calibration_metadata.json",
+      "path": "artifacts/metadata/calibration_metadata.json",
+      "format": "json",
+      "size_bytes": 4750,
+      "sha256": "7f9993e05c599f391d604ea8c49acc0fee582a0de1001c3f5acd70a384e3464a"
+    },
+    "dependency_129": {
+      "name": "calibration_artifact_manifest.json",
+      "path": "artifacts/metadata/calibration_artifact_manifest.json",
+      "format": "json",
+      "size_bytes": 19592,
+      "sha256": "0049dae75c22cad68de9e9b2416b4e35164214a7195e9e872c4eb8b77852659f"
+    },
+    "dependency_130": {
+      "name": "evaluation_config.json",
+      "path": "artifacts/metadata/evaluation_config.json",
+      "format": "json",
+      "size_bytes": 5036,
+      "sha256": "db250751d2496e217a83160e058466767cdb9c8d109f4b9dfec39c28670d2e3f"
+    },
+    "dependency_131": {
+      "name": "evaluation_metadata.json",
+      "path": "artifacts/metadata/evaluation_metadata.json",
+      "format": "json",
+      "size_bytes": 5354,
+      "sha256": "be6b1311a767568a82f13e589bac150039b52305014d7b62e204b9c3f7939ed1"
+    },
+    "dependency_132": {
+      "name": "evaluation_artifact_manifest.json",
+      "path": "artifacts/metadata/evaluation_artifact_manifest.json",
+      "format": "json",
+      "size_bytes": 20020,
+      "sha256": "c6c3887e60b2b73fb77380547aee6a37d091e49cb4c79d00f800321d876a99c9"
+    },
+    "dependency_133": {
+      "name": "notebook_03_summary.json",
+      "path": "artifacts/metadata/notebook_03_summary.json",
+      "format": "json",
+      "size_bytes": 1910,
+      "sha256": "7dfc62b323d0ba1b226d16fa0a94d1a2e6216acdfa5886e22b1e376e47bcac77"
+    },
+    "dependency_134": {
+      "name": "notebook_06_summary.json",
+      "path": "artifacts/metadata/notebook_06_summary.json",
+      "format": "json",
+      "size_bytes": 2587,
+      "sha256": "7d6ad004b21a5405a4936c8be0126d257ab233c1eb0839003dd21a2dd1aaf738"
+    },
+    "dependency_135": {
+      "name": "notebook_04_summary.json",
+      "path": "artifacts/metadata/notebook_04_summary.json",
+      "format": "json",
+      "size_bytes": 1773,
+      "sha256": "ba40323524688664842568d920862ac5dfb93e6c7b412802b85e1ffe84c1f618"
+    },
+    "dependency_136": {
+      "name": "X_train.csv",
+      "path": "data/processed/X_train.csv",
+      "format": "csv",
+      "size_bytes": 3886457,
+      "sha256": "9ed57ca5ed5d9633536f89a654f9a559ef0a4548855fcc858c32d3b5007c9d1d"
+    },
+    "dependency_137": {
+      "name": "y_train.csv",
+      "path": "data/processed/y_train.csv",
+      "format": "csv",
+      "size_bytes": 22411,
+      "sha256": "bcf37e3297882c9c22657fdf8491b74dbec2b3fa1cf73c4d56479d9cb99d1f41"
+    },
+    "dependency_138": {
+      "name": "shap_artifact_manifest.json",
+      "path": "artifacts/metadata/shap_artifact_manifest.json",
+      "format": "json",
+      "size_bytes": 40311,
+      "sha256": "22365f9ce2d031c1b901c39fab9d20b389c9b332057e9921112846d52307e7d3"
+    },
+    "dependency_139": {
+      "name": "notebook_05_summary.json",
+      "path": "artifacts/metadata/notebook_05_summary.json",
+      "format": "json",
+      "size_bytes": 1724,
+      "sha256": "6bd0c2f98c95ccb4b152e510a682e77f80ae84547c26fa0fa00dd11fac0dfa53"
+    }
+  }
+}

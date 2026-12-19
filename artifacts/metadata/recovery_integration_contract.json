@@ -1,0 +1,64 @@
+{
+  "pipeline_entrypoint": "diagnose_and_recommend_recovery",
+  "policy_entrypoint": "make_recovery_decision",
+  "feedback_entrypoint": "update_feedback",
+  "input": {
+    "payment_features": [
+      "error_source",
+      "error_step",
+      "error_reason",
+      "payment_method",
+      "amount_bucket",
+      "hour_of_day",
+      "day_of_week",
+      "bank_success_rate_1h",
+      "bank_failure_count_1h",
+      "method_success_rate_1h",
+      "customer_success_rate_30d",
+      "customer_failure_count_7d",
+      "is_month_end",
+      "is_maintenance_window"
+    ],
+    "operational_context": [
+      "payment_status",
+      "amount",
+      "attempt_number",
+      "previous_attempt_resolved",
+      "retry_authorized",
+      "gateway_retry_allowed",
+      "customer_contact_allowed",
+      "bank_available"
+    ]
+  },
+  "output": [
+    "decision_id",
+    "policy_version",
+    "model_version",
+    "decision_status",
+    "selected_action",
+    "selection_method",
+    "eligible_actions",
+    "context_key",
+    "diagnosis",
+    "learning_allowed",
+    "feedback_expected",
+    "simulation_only",
+    "execution_authorized"
+  ],
+  "feedback_fields": [
+    "decision_id",
+    "recovery_success",
+    "recovered_amount",
+    "recovery_cost",
+    "recovery_time_minutes"
+  ],
+  "state_requirements": {
+    "separate_simulation_and_gateway_states": true,
+    "persistent_feedback_storage_required": true,
+    "transactional_updates_required": true,
+    "concurrent_update_protection_required": true
+  },
+  "payment_execution_implemented": false,
+  "gateway_integration_implemented": false,
+  "deployment_status": "NOT_APPROVED"
+}

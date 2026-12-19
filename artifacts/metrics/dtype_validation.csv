@@ -1,0 +1,21 @@
+Column,Expected Type,Actual Type,Status
+error_source,Categorical,object,PASSED
+error_step,Categorical,object,PASSED
+error_reason,Categorical,object,PASSED
+payment_method,Categorical,object,PASSED
+amount_bucket,Categorical,object,PASSED
+hour_of_day,Numerical,int64,PASSED
+day_of_week,Numerical,int64,PASSED
+bank_success_rate_1h,Numerical,float64,PASSED
+bank_failure_count_1h,Numerical,int64,PASSED
+method_success_rate_1h,Numerical,float64,PASSED
+customer_success_rate_30d,Numerical,float64,PASSED
+customer_failure_count_7d,Numerical,int64,PASSED
+customer_recovery_response,Numerical,float64,PASSED
+is_month_end,Boolean,bool,PASSED
+is_salary_window,Boolean,bool,PASSED
+is_maintenance_window,Boolean,bool,PASSED
+bank_is_in_downtime,Boolean,bool,PASSED
+true_cause,Categorical Target,object,PASSED
+scenario,Categorical Metadata,object,PASSED
+seed,Integer Metadata,int64,PASSED

@@ -1,0 +1,4 @@
+Feature Group,Transformer,Input Features
+Categorical,OneHotEncoder,5
+Numerical,StandardScaler,11
+Boolean,FunctionTransformer,2

@@ -1,0 +1,13 @@
+Property,Value
+Explanation Records,1000
+Processed Features,44
+Target Classes,7
+SHAP Value Shape,"(1000, 44, 7)"
+Base Value Shape,"(1000, 7)"
+Total SHAP Contributions,308000
+SHAP Output Space,Raw Class Margin
+Maximum Additivity Error,6.776472986302906e-06
+Mean Additivity Error,8.400497927852278e-07
+Explanation Time (Seconds),129.548967295
+Mean Time per Record (ms),129.548967295
+Calibration Prediction Changes,6

@@ -1,0 +1,11 @@
+Scenario,Diagnosis Status,Next Step,Fallback Reason,Status
+Missing required feature,INVALID_INPUT,MANUAL_REVIEW,Missing features: ['error_source'],PASSED
+Missing feature value,INVALID_INPUT,MANUAL_REVIEW,Missing feature values,PASSED
+Invalid hour,INVALID_INPUT,MANUAL_REVIEW,Invalid hour_of_day,PASSED
+Invalid day,INVALID_INPUT,MANUAL_REVIEW,Invalid day_of_week,PASSED
+Unknown category,INVALID_INPUT,MANUAL_REVIEW,Unknown category in error_source,PASSED
+Invalid numerical value,INVALID_INPUT,MANUAL_REVIEW,Invalid numerical values,PASSED
+Invalid success rate,INVALID_INPUT,MANUAL_REVIEW,Invalid success rate: bank_success_rate_1h,PASSED
+Invalid boolean value,INVALID_INPUT,MANUAL_REVIEW,Invalid boolean value: is_month_end,PASSED
+Empty input,INVALID_INPUT,MANUAL_REVIEW,Payment input is empty,PASSED
+Invalid input type,INVALID_INPUT,MANUAL_REVIEW,Input must be a dictionary or DataFrame,PASSED

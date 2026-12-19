@@ -1,0 +1,14 @@
+Verification,Status
+Complete record coverage,PASSED
+Unique record assignments,PASSED
+No record overlap,PASSED
+No seed group overlap,PASSED
+Complete seed group coverage,PASSED
+Fitting seed group count,PASSED
+Assessment seed group count,PASSED
+Fitting target class coverage,PASSED
+Assessment target class coverage,PASSED
+Fitting record alignment,PASSED
+Assessment record alignment,PASSED
+Processed feature consistency,PASSED
+Training and validation group separation,PASSED

@@ -1,0 +1,13 @@
+Metric,Model,Score
+accuracy,Baseline,0.8283333333333334
+precision_macro,Baseline,0.8300566504041431
+recall_macro,Baseline,0.8129132828436275
+f1_macro,Baseline,0.8204090549852543
+f1_weighted,Baseline,0.8275835850618908
+balanced_accuracy,Baseline,0.8129132828436275
+accuracy,Optimized,0.8366666666666667
+precision_macro,Optimized,0.839596960534493
+recall_macro,Optimized,0.8203865192308424
+f1_macro,Optimized,0.8287068762499151
+f1_weighted,Optimized,0.8359711463125555
+balanced_accuracy,Optimized,0.8203865192308424

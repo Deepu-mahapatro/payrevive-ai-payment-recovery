@@ -1,0 +1,12 @@
+Library,Version
+Python,3.13.18
+NumPy,2.4.6
+Pandas,2.2.3
+SciPy,1.16.3
+Scikit-learn,1.6.1
+XGBoost,3.4.1
+SHAP,0.54.1
+Matplotlib,3.10.0
+Seaborn,0.13.2
+Joblib,1.6.0
+Cloudpickle,3.1.2

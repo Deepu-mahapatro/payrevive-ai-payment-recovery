@@ -1,0 +1,4 @@
+Method,Approach,Fitting Records,Assessment Records
+Sigmoid,One-vs-rest logistic calibration,1600,800
+Isotonic,One-vs-rest monotonic calibration,1600,800
+Temperature Scaling,Single temperature parameter,1600,800

@@ -1,0 +1,35 @@
+Verification,Status
+Selected model fitted,PASSED
+Preprocessor fitted,PASSED
+Label encoder fitted,PASSED
+Model feature count,PASSED
+Model class count,PASSED
+Model class order,PASSED
+Label encoder class order,PASSED
+Processed feature order,PASSED
+Preprocessor output feature order,PASSED
+Classifier feature compatibility,PASSED
+Prediction record count,PASSED
+Prediction label validity,PASSED
+Probability dimensions,PASSED
+Probability finite values,PASSED
+Probability value range,PASSED
+Probability row sums,PASSED
+Prediction probability agreement,PASSED
+Decoded label validity,PASSED
+Label encoding consistency,PASSED
+Reprocessed feature dimensions,PASSED
+Reprocessed feature values,PASSED
+Reprocessed prediction consistency,PASSED
+Reprocessed probability consistency,PASSED
+Single-record feature dimensions,PASSED
+Single-record probability dimensions,PASSED
+Single-record prediction consistency,PASSED
+Single-record probability consistency,PASSED
+Batch prediction dimensions,PASSED
+Batch probability dimensions,PASSED
+Batch prediction consistency,PASSED
+Batch probability consistency,PASSED
+Repeated prediction consistency,PASSED
+Repeated probability consistency,PASSED
+Evaluation metric consistency,PASSED

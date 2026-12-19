@@ -1,0 +1,22 @@
+Property,Value
+Stage,Environment Setup and SHAP Preparation
+Selected Model,Optimized XGBoost
+Model Family,XGBoost
+SHAP Explainer,TreeExplainer
+SHAP Output Space,Raw Class Margin
+Background Records,100
+Test Explanation Records,1000
+Shifted Explanation Records,1000
+Processed Features,44
+Target Classes,7
+Compatibility Records,10
+SHAP Value Shape,"(10, 44, 7)"
+SHAP Base Value Shape,"(10, 7)"
+Maximum Additivity Error,3.5198146868253843e-06
+Mean Additivity Error,8.95424824573102e-07
+Explainer Initialization Seconds,0.6857189300000073
+Compatibility Explanation Seconds,1.6950780949999853
+Verification Checks,31
+Passed Checks,31
+Failed Checks,0
+Stage Status,COMPLETED

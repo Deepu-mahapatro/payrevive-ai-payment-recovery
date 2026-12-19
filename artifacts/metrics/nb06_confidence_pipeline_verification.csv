@@ -1,0 +1,29 @@
+Verification,Status
+Selected Model fitted,PASSED
+Preprocessor fitted,PASSED
+Label Encoder fitted,PASSED
+Input feature ordering,PASSED
+Processed feature ordering,PASSED
+Label encoder class ordering,PASSED
+Classifier class ordering,PASSED
+Processed feature dimensions,PASSED
+Processed feature validity,PASSED
+Original probability consistency,PASSED
+Final probability consistency,PASSED
+Final prediction consistency,PASSED
+Final confidence consistency,PASSED
+Entropy consistency,PASSED
+Probability margin consistency,PASSED
+Confidence level consistency,PASSED
+Decoded prediction consistency,PASSED
+Diagnosis status consistency,PASSED
+Routing consistency,PASSED
+Recovery policy safety,PASSED
+Automatic retry safety,PASSED
+Manual review safety,PASSED
+Invalid confidence fallback,PASSED
+High entropy safeguard,PASSED
+Small probability margin safeguard,PASSED
+invalid_input_fallback,PASSED
+inference_failure_fallback,PASSED
+Complete assessment records,PASSED

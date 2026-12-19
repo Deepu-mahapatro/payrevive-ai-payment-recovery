@@ -1,0 +1,18 @@
+Property,Value
+Total Recovery Decisions,20000
+Unique Payments,5998
+Successful Recovery Decisions,5830
+Failed Recovery Decisions,14170
+Historical Decision Success Rate,0.2915
+Unique Failure Causes,7
+Unique Payment Methods,4
+Observed Recovery Actions,8
+Mean Payment Amount,2087.472236
+Mean Recorded Diagnosis Confidence,0.76404339
+Total Recorded Recovered Amount,12222476.530000001
+Total Recovery Cost,103164.5
+Mean Recovery Cost,5.158225
+Mean Successful Recovery Time (Minutes),708.6811320754717
+Mean Binary Reward,0.2915
+Earliest Decision,2025-12-31 18:58:25+00:00
+Latest Decision,2026-03-01 18:29:14+00:00

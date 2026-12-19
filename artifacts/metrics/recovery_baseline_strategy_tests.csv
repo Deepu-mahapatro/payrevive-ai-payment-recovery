@@ -1,0 +1,5 @@
+Strategy,Selected Action,Confidence Level,Learning Allowed,Safety Violation
+DO_NOTHING,NO_ACTION,HIGH,False,False
+NAIVE_RETRY,IMMEDIATE_RETRY,HIGH,False,False
+RULE_BASED,IMMEDIATE_RETRY,HIGH,False,False
+ENHANCED_THOMPSON_SAMPLING,NOTIFY_CUSTOMER,HIGH,True,False

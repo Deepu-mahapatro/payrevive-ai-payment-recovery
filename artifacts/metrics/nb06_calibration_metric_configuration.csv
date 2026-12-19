@@ -1,0 +1,9 @@
+Metric,Purpose,Preferred Direction
+Accuracy,Classification correctness,Higher
+Macro F1,Class-balanced performance,Higher
+Log Loss,Probability prediction loss,Lower
+Brier Score,Squared probability error,Lower
+ECE,Weighted calibration gap,Lower
+MCE,Maximum bin calibration gap,Lower
+Mean Confidence,Average prediction confidence,Context
+Confidence Gap,Confidence minus accuracy,Near zero

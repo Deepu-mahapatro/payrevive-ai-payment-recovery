@@ -1,0 +1,9 @@
+Category,PASSED,FAILED,Total
+Calibration,6,0,6
+Compatibility,7,0,7
+Configuration,3,0,3
+analysis_plots,16,0,16
+analysis_reports,59,0,59
+calibration_artifacts,3,0,3
+calibration_metadata,1,0,1
+model_dependencies,11,0,11

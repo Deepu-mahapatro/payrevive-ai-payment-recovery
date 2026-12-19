@@ -1,0 +1,3 @@
+confidence_level,diagnosis_status,next_step,Records
+HIGH,ACCEPTED,RECOVERY_POLICY_EVALUATION,499
+LOW,UNCERTAIN,MANUAL_REVIEW,301

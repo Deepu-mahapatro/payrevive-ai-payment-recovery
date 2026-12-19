@@ -1,0 +1,83 @@
+{
+  "notebook": "07_recovery_benchmark.ipynb",
+  "status": "COMPLETED",
+  "completed_at": "2026-11-27T17:48:36.509674+00:00",
+  "model_version": "1.0.0",
+  "policy_version": "1.0.0",
+  "artifact_version": "1.0.0",
+  "algorithm": "CONTEXT_AWARE_ENHANCED_THOMPSON_SAMPLING",
+  "stages": {
+    "stage_01": "COMPLETED",
+    "stage_02": "COMPLETED",
+    "stage_03": "COMPLETED",
+    "stage_04": "COMPLETED"
+  },
+  "total_sections": 32,
+  "completed_sections": 32,
+  "recovery_actions": 8,
+  "learnable_actions": 6,
+  "failure_causes": 7,
+  "benchmark_strategies": 4,
+  "benchmark_repetitions": 10,
+  "benchmark_records": 72000,
+  "best_simulated_strategy": "RULE_BASED",
+  "thompson_simulated_recovery_rate": 45.83333333333333,
+  "artifact_counts": {
+    "binary_artifacts": 4,
+    "reports": 85,
+    "visualizations": 28,
+    "metadata_documents": 12,
+    "manifest_entries": 268
+  },
+  "verification_checks": 188,
+  "passed_checks": 188,
+  "failed_checks": 0,
+  "failed_safety_checks": 0,
+  "technical_verification_status": "VERIFIED",
+  "artifact_integrity_status": "VERIFIED",
+  "reload_status": "VERIFIED",
+  "independent_process_reload_verified": true,
+  "benchmark_reproducibility_verified": true,
+  "artifact_manifest": "artifacts/metadata/recovery_artifact_manifest.json",
+  "artifact_manifest_sha256": "34c1bc00a3af51bade375cf2957fcbf1585c337bbb55ff9594b5453c53629985",
+  "previous_notebook_statuses": [
+    {
+      "Notebook": "01",
+      "Summary Exists": false,
+      "Status": "NOT_VERIFIED"
+    },
+    {
+      "Notebook": "02",
+      "Summary Exists": true,
+      "Status": "COMPLETED"
+    },
+    {
+      "Notebook": "03",
+      "Summary Exists": true,
+      "Status": "COMPLETED"
+    },
+    {
+      "Notebook": "04",
+      "Summary Exists": true,
+      "Status": "COMPLETED"
+    },
+    {
+      "Notebook": "05",
+      "Summary Exists": true,
+      "Status": "COMPLETED"
+    },
+    {
+      "Notebook": "06",
+      "Summary Exists": true,
+      "Status": "COMPLETED"
+    }
+  ],
+  "all_previous_notebook_summaries_verified": false,
+  "simulation_only": true,
+  "automatic_payment_retry_allowed": false,
+  "actual_payment_execution_authorized": false,
+  "synthetic_state_deployment_allowed": false,
+  "application_integration_status": "READY_FOR_CONTROLLED_INTEGRATION",
+  "deployment_status": "NOT_APPROVED",
+  "next_phase": "FRONTEND_AND_APPLICATION_INTEGRATION_PREPARATION"
+}

@@ -1,0 +1,32 @@
+Verification,Status
+Project directory available,PASSED
+Required dependencies available,PASSED
+Model dependency checksums valid,PASSED
+Evaluation manifest verified,PASSED
+Notebook 03 completed,PASSED
+Notebook 06 completed,PASSED
+Notebook 04 completed,PASSED
+Seven target classes,PASSED
+Correct class ordering,PASSED
+Fourteen raw features,PASSED
+Eighteen engineered features,PASSED
+Forty-four processed features,PASSED
+Training background prepared,PASSED
+Test explanation sample prepared,PASSED
+Shifted explanation sample prepared,PASSED
+All classes represented in background,PASSED
+All classes represented in test sample,PASSED
+All classes represented in shifted sample,PASSED
+SHAP explainer initialized,PASSED
+Multiclass SHAP dimensions valid,PASSED
+SHAP base value dimensions valid,PASSED
+SHAP values are finite,PASSED
+SHAP additivity verified,PASSED
+Model score and probability ordering verified,PASSED
+Original probabilities valid,PASSED
+Calibrated probabilities valid,PASSED
+Original probabilities match Notebook 04,PASSED
+Calibrated probabilities match Notebook 04,PASSED
+Unsupported records receive LOW confidence,PASSED
+Automatic payment retries disabled,PASSED
+Existing dependencies unchanged,PASSED

@@ -1,0 +1,3 @@
+Model,CV Macro F1,Validation Macro F1
+Baseline Logistic Regression,0.807224307461724,0.8211748128917964
+Optimized Logistic Regression,0.8097047106181992,0.8219479199993442

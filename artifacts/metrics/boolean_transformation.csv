@@ -1,0 +1,3 @@
+Feature,Original Type,Transformed Type,True Count,False Count
+is_month_end,bool,int8,9487,1713
+is_maintenance_window,bool,int8,1093,10107

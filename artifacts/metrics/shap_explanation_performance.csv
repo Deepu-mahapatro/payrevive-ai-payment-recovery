@@ -1,0 +1,10 @@
+Property,Value
+Benchmark Records,30.0
+Successful Explanations,30.0
+Minimum Latency (ms),123.42121500000758
+Mean Latency (ms),134.0213405333619
+Median Latency (ms),131.85185400004684
+P95 Latency (ms),147.563693949985
+P99 Latency (ms),151.44920700999137
+Maximum Latency (ms),152.5167639999836
+Standard Deviation (ms),7.126070273916982

@@ -1,0 +1,22 @@
+Feature,Unique Values,Constant,Status
+error_source,4,False,VARIABLE
+error_step,4,False,VARIABLE
+error_reason,14,False,VARIABLE
+payment_method,4,False,VARIABLE
+amount_bucket,5,False,VARIABLE
+hour_of_day,24,False,VARIABLE
+day_of_week,7,False,VARIABLE
+bank_success_rate_1h,47,False,VARIABLE
+bank_failure_count_1h,15,False,VARIABLE
+method_success_rate_1h,227,False,VARIABLE
+customer_success_rate_30d,13990,False,VARIABLE
+customer_failure_count_7d,12,False,VARIABLE
+customer_recovery_response,15,False,VARIABLE
+is_month_end,2,False,VARIABLE
+is_salary_window,1,True,REVIEW
+is_maintenance_window,2,False,VARIABLE
+bank_is_in_downtime,2,False,VARIABLE
+hour_sin,22,False,VARIABLE
+hour_cos,22,False,VARIABLE
+day_sin,7,False,VARIABLE
+day_cos,7,False,VARIABLE

@@ -1,0 +1,5 @@
+Category,Status,Artifacts
+evaluation_metadata,PASSED,2
+evaluation_plots,PASSED,20
+evaluation_reports,PASSED,48
+model_dependencies,PASSED,5

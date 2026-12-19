@@ -1,0 +1,6 @@
+Feature,Training Categories,Categories
+error_source,4,"['business', 'customer', 'gateway', 'razorpay']"
+error_step,4,"['payment_authentication', 'payment_authorization', 'payment_initiation', 'payment_processing']"
+error_reason,14,"['authentication_failed', 'bank_not_enabled', 'card_blocked', 'gateway_technical_error', 'insufficient_funds', 'invalid_card', 'limit_exceeded', 'mandate_expired', 'network_error', 'other', 'payment_cancelled', 'payment_failed', 'timeout', 'upi_psp_error']"
+payment_method,4,"['card', 'netbanking', 'upi', 'wallet']"
+amount_bucket,5,"['large', 'medium', 'micro', 'premium', 'small']"

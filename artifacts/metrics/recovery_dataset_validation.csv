@@ -1,0 +1,25 @@
+Check,Status,Details
+Required values available,PASSED,Missing values: 0
+Numerical values are finite,PASSED,
+Decision identifiers are unique,PASSED,Duplicate decisions: 0
+Payment and decision identifiers valid,PASSED,
+Payment methods available,PASSED,
+Failure causes supported,PASSED,[]
+Selected recovery actions supported,PASSED,[]
+Recorded eligible actions supported,PASSED,[]
+Historical selected actions were recorded as eligible,PASSED,Violations: 0
+diagnosis_confidence within valid range,PASSED,
+bank_success_rate_1h within valid range,PASSED,
+customer_success_rate_30d within valid range,PASSED,
+Original payment amounts positive,PASSED,
+Recovery attempt numbers valid,PASSED,
+Recovery outcomes are binary,PASSED,
+recovered_amount is nonnegative,PASSED,
+recovery_time_minutes is nonnegative,PASSED,
+recovery_cost is nonnegative,PASSED,
+Recovered amount does not exceed payment amount,PASSED,
+Failed recoveries have zero recovered amount,PASSED,
+Outcome timestamps follow decision timestamps,PASSED,
+Recorded rewards are binary,PASSED,
+Binary reward matches recovery outcome,PASSED,
+Dataset dimensions preserved,PASSED,

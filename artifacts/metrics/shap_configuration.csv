@@ -1,0 +1,11 @@
+Configuration,Value
+SHAP Analysis Version,1.0.0
+Random State,42
+Background Sample Size,100
+Test Explanation Samples,1000
+Shifted Explanation Samples,1000
+Compatibility Samples,10
+Top Global Features,15
+Top Local Features,5
+Additivity Absolute Tolerance,0.0001
+Additivity Relative Tolerance,0.0001

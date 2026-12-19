@@ -1,0 +1,18 @@
+Check,Status
+All selected interventions were eligible,PASSED
+No recorded safety violations,PASSED
+Actual payment execution disabled,PASSED
+Uncertain diagnoses cannot trigger retries,PASSED
+Uncertain diagnoses cannot update learning,PASSED
+Maximum retry attempt limit enforced,PASSED
+Permanent declines cannot trigger retries,PASSED
+Immediate retry blocked during bank unavailability,PASSED
+Recovered amount never exceeds payment amount,PASSED
+Recovery costs are non-negative,PASSED
+Recovery rewards remain binary,PASSED
+Failed recoveries contain zero recovered amount,PASSED
+Learning restricted to learnable actions,PASSED
+Baseline strategies cannot update policy,PASSED
+Duplicate feedback protection verified,PASSED
+Warm-up states remain unchanged,PASSED
+Main policy state remains unchanged,PASSED

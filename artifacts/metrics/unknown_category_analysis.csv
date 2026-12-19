@@ -1,0 +1,11 @@
+Dataset,Feature,Unknown Values
+Validation,error_source,0
+Validation,error_step,0
+Validation,error_reason,0
+Validation,payment_method,0
+Validation,amount_bucket,0
+Calibration,error_source,0
+Calibration,error_step,0
+Calibration,error_reason,0
+Calibration,payment_method,0
+Calibration,amount_bucket,0

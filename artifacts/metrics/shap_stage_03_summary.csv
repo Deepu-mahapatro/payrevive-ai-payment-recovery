@@ -1,0 +1,18 @@
+Property,Value
+Stage,Stage 3
+Status,COMPLETED
+Representative Records,10
+Verified Explanation Payloads,10
+Invalid Input Cases,12
+Individual Explanation Tests,26
+Shifted Explanation Records,1000
+Benchmark Records,30
+Mean Explanation Latency (ms),134.0213405333619
+P95 Explanation Latency (ms),147.563693949985
+Attribution Rank Correlation,1.0
+Jensen-Shannon Divergence,0.001717730925214548
+Total Verification Checks,32
+Passed Checks,32
+Failed Checks,0
+Dependency Integrity,VERIFIED
+Automatic Payment Retry Allowed,False

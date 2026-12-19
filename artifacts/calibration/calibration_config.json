@@ -1,0 +1,39 @@
+{
+    "created_at": "2026-11-26T15:33:13.790977+00:00",
+    "calibration_version": "1.0.0",
+    "model_version": "1.0.0",
+    "selected_method": "Sigmoid",
+    "number_of_classes": 7,
+    "class_names": [
+        "AUTH_TIMEOUT",
+        "BANK_DOWNTIME",
+        "INSUFFICIENT_FUNDS",
+        "MERCHANT_ERROR",
+        "NETWORK_TRANSIENT",
+        "PERMANENT_DECLINE",
+        "WRONG_CREDENTIALS"
+    ],
+    "class_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "input_type": "multiclass_probabilities",
+    "output_type": "multiclass_probabilities",
+    "assessment_records": 800,
+    "assessment_seed_groups": [
+        105,
+        110
+    ],
+    "calibrator_path": "artifacts/calibration/selected_calibrator.pkl",
+    "model_sha256": "345772b2ea30a244fb7479cbf1905c2a842ed1d566d98f64b35b05aed689df67",
+    "preprocessor_sha256": "2076045077bf0c6acba0fdfe016ef7db2437f180b840e0c8ed565dc073207010",
+    "label_encoder_sha256": "239f14d9198b058cca72256822ed3e1ed519d4b813ec4f6b86e2b9d3e75c9941",
+    "calibrator_sha256": "29ceff40e5c21e449e5051c09e0f8217d46e158d356ebd19cd79b0eed6efe247",
+    "independent_evaluation_status": "PENDING",
+    "deployment_status": "NOT_APPROVED"
+}

@@ -1,0 +1,53 @@
+Dataset,Verification,Status
+Training,Dataset Not Empty,PASSED
+Training,Feature Count,PASSED
+Training,Feature Names and Order,PASSED
+Training,Unique Feature Names,PASSED
+Training,Unique Row Index,PASSED
+Training,Matching Record Count,PASSED
+Training,Matching Row Index,PASSED
+Training,No Missing Features,PASSED
+Training,Finite Numerical Values,PASSED
+Training,Numerical Data Types,PASSED
+Training,No Missing Targets,PASSED
+Training,Integer Target Labels,PASSED
+Training,Valid Target Classes,PASSED
+Training,Valid Categorical Encoding,PASSED
+Training,Valid Boolean Encoding,PASSED
+Validation,Dataset Not Empty,PASSED
+Validation,Feature Count,PASSED
+Validation,Feature Names and Order,PASSED
+Validation,Unique Feature Names,PASSED
+Validation,Unique Row Index,PASSED
+Validation,Matching Record Count,PASSED
+Validation,Matching Row Index,PASSED
+Validation,No Missing Features,PASSED
+Validation,Finite Numerical Values,PASSED
+Validation,Numerical Data Types,PASSED
+Validation,No Missing Targets,PASSED
+Validation,Integer Target Labels,PASSED
+Validation,Valid Target Classes,PASSED
+Validation,Valid Categorical Encoding,PASSED
+Validation,Valid Boolean Encoding,PASSED
+Calibration,Dataset Not Empty,PASSED
+Calibration,Feature Count,PASSED
+Calibration,Feature Names and Order,PASSED
+Calibration,Unique Feature Names,PASSED
+Calibration,Unique Row Index,PASSED
+Calibration,Matching Record Count,PASSED
+Calibration,Matching Row Index,PASSED
+Calibration,No Missing Features,PASSED
+Calibration,Finite Numerical Values,PASSED
+Calibration,Numerical Data Types,PASSED
+Calibration,No Missing Targets,PASSED
+Calibration,Integer Target Labels,PASSED
+Calibration,Valid Target Classes,PASSED
+Calibration,Valid Categorical Encoding,PASSED
+Calibration,Valid Boolean Encoding,PASSED
+Global,Training and Validation Row Separation,PASSED
+Global,Training and Calibration Row Separation,PASSED
+Global,Validation and Calibration Row Separation,PASSED
+Global,Training and Validation Seed Separation,PASSED
+Global,Training and Calibration Seed Separation,PASSED
+Global,Validation and Calibration Seed Separation,PASSED
+Global,Complete Dataset Coverage,PASSED

@@ -1,0 +1,12 @@
+Parameter,Value
+Minimum Candidate Threshold,0.2
+Maximum Candidate Threshold,0.95
+Candidate Thresholds,16.0
+Target Accepted Accuracy,0.95
+Minimum Accepted Coverage,0.2
+Minimum Accepted Records,100.0
+Minimum Accepted Records Per Group,30.0
+Target Medium Accuracy,0.8
+Minimum Medium Coverage,0.2
+Maximum Acceptable Entropy,0.5
+Minimum Acceptable Margin,0.2

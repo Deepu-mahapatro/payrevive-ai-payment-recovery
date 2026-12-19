@@ -1,0 +1,178 @@
+{
+  "created_at": "2026-11-27T17:14:13.370106+00:00",
+  "explainability_version": "1.0.0",
+  "model_version": "1.0.0",
+  "model_type": "XGBoost",
+  "global_explainability_completed": true,
+  "local_explainability_completed": true,
+  "shifted_explainability_completed": true,
+  "confidence_explanation_completed": true,
+  "independent_test_explanations": 1000,
+  "shifted_explanations": 1000,
+  "local_explanations": 10,
+  "local_feature_contributions": 140,
+  "global_feature_importance": [
+    {
+      "Rank": 1,
+      "Feature": "error_reason",
+      "Mean Absolute SHAP": 1.2311354150354086,
+      "Importance Percentage": 26.929158977486356
+    },
+    {
+      "Rank": 2,
+      "Feature": "error_step",
+      "Mean Absolute SHAP": 0.8759705573374288,
+      "Importance Percentage": 19.16048398092626
+    },
+    {
+      "Rank": 3,
+      "Feature": "customer_success_rate_30d",
+      "Mean Absolute SHAP": 0.69508668281686,
+      "Importance Percentage": 15.203932529363968
+    },
+    {
+      "Rank": 4,
+      "Feature": "customer_failure_count_7d",
+      "Mean Absolute SHAP": 0.4868877449466266,
+      "Importance Percentage": 10.649906848370891
+    },
+    {
+      "Rank": 5,
+      "Feature": "error_source",
+      "Mean Absolute SHAP": 0.4807968441452621,
+      "Importance Percentage": 10.516677933019345
+    },
+    {
+      "Rank": 6,
+      "Feature": "bank_success_rate_1h",
+      "Mean Absolute SHAP": 0.2112886877734807,
+      "Importance Percentage": 4.6216091209047825
+    },
+    {
+      "Rank": 7,
+      "Feature": "payment_method",
+      "Mean Absolute SHAP": 0.19859369674629906,
+      "Importance Percentage": 4.343926075308288
+    },
+    {
+      "Rank": 8,
+      "Feature": "hour_of_day",
+      "Mean Absolute SHAP": 0.18703820783221622,
+      "Importance Percentage": 4.09116785372714
+    },
+    {
+      "Rank": 9,
+      "Feature": "amount_bucket",
+      "Mean Absolute SHAP": 0.08815320474290529,
+      "Importance Percentage": 1.9282132866174801
+    },
+    {
+      "Rank": 10,
+      "Feature": "method_success_rate_1h",
+      "Mean Absolute SHAP": 0.06208756028221336,
+      "Importance Percentage": 1.358068138520655
+    },
+    {
+      "Rank": 11,
+      "Feature": "day_of_week",
+      "Mean Absolute SHAP": 0.04833012503571512,
+      "Importance Percentage": 1.05714578964584
+    },
+    {
+      "Rank": 12,
+      "Feature": "is_month_end",
+      "Mean Absolute SHAP": 0.005957785084280353,
+      "Importance Percentage": 0.13031721752855938
+    },
+    {
+      "Rank": 13,
+      "Feature": "bank_failure_count_1h",
+      "Mean Absolute SHAP": 0.0004293906788488068,
+      "Importance Percentage": 0.009392248580419354
+    },
+    {
+      "Rank": 14,
+      "Feature": "is_maintenance_window",
+      "Mean Absolute SHAP": 0.0,
+      "Importance Percentage": 0.0
+    }
+  ],
+  "confidence_analysis": [
+    {
+      "Confidence Level": "HIGH",
+      "Records": 647,
+      "Coverage": 0.647,
+      "Correct Predictions": 619,
+      "Accuracy": 0.9567233384853169,
+      "Mean Confidence": 0.9437597426940727,
+      "Mean Entropy": 0.11446548067280722,
+      "Mean Probability Margin": 0.901373391349076,
+      "Mean Top Three SHAP Concentration": 0.7943546536967346,
+      "Status": "AVAILABLE"
+    },
+    {
+      "Confidence Level": "MEDIUM",
+      "Records": 0,
+      "Coverage": 0.0,
+      "Correct Predictions": 0,
+      "Accuracy": null,
+      "Mean Confidence": null,
+      "Mean Entropy": null,
+      "Mean Probability Margin": null,
+      "Mean Top Three SHAP Concentration": null,
+      "Status": "NO_RECORDS"
+    },
+    {
+      "Confidence Level": "LOW",
+      "Records": 353,
+      "Coverage": 0.353,
+      "Correct Predictions": 227,
+      "Accuracy": 0.6430594900849859,
+      "Mean Confidence": 0.6294518899831427,
+      "Mean Entropy": 0.44448193908964795,
+      "Mean Probability Margin": 0.3523773007721521,
+      "Mean Top Three SHAP Concentration": 0.7404542145120754,
+      "Status": "AVAILABLE"
+    }
+  ],
+  "attribution_stability": {
+    "rank_correlation": 1.0,
+    "jensen_shannon_distance": 0.041445517552740826,
+    "jensen_shannon_divergence": 0.001717730925214548
+  },
+  "performance": {
+    "benchmark_records": 30,
+    "mean_latency_ms": 134.0213405333619,
+    "median_latency_ms": 131.85185400004684,
+    "p95_latency_ms": 147.563693949985,
+    "p99_latency_ms": 151.44920700999137,
+    "benchmark_environment": "GOOGLE_COLAB_NOTEBOOK"
+  },
+  "stage_03_verification": {
+    "status": "COMPLETED",
+    "total_checks": 32,
+    "passed_checks": 32,
+    "failed_checks": 0
+  },
+  "artifact_counts_at_metadata_creation": {
+    "binary_artifacts": 3,
+    "analysis_reports": 56,
+    "visualizations": 45,
+    "metadata_files": 6
+  },
+  "model_retrained": false,
+  "calibration_refitted": false,
+  "confidence_thresholds_modified": false,
+  "recovery_policy_completed": false,
+  "automatic_payment_retry_allowed": false,
+  "deployment_status": "NOT_APPROVED",
+  "limitations": [
+    "SHAP explains model behavior rather than causal relationships.",
+    "SHAP contributions explain original model class scores rather than calibrated probabilities.",
+    "Attribution stability does not independently establish model robustness.",
+    "Synthetic dataset results do not establish real-world payment recovery effectiveness.",
+    "Colab latency measurements do not establish production service latency.",
+    "Serialized Python artifacts require compatible libraries and must only be loaded from trusted sources."
+  ],
+  "next_notebook": "07_recovery_benchmark.ipynb"
+}

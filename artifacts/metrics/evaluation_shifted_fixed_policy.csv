@@ -1,0 +1,3 @@
+Confidence Level,Threshold,Status,Total Records,Accepted Records,Rejected Records,Correct Accepted,Incorrect Accepted,Accepted Accuracy,Coverage,Risk
+HIGH,0.8,TARGETS_NOT_MET,6000,3535,2465,2966,569,0.839038189533239,0.5891666666666666,0.16096181046676097
+MEDIUM,,DISABLED,6000,0,6000,0,0,,0.0,

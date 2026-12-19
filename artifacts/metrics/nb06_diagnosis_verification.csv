@@ -1,0 +1,30 @@
+Test,Status
+Complete assessment diagnosis,PASSED
+Valid diagnosis causes,PASSED
+Probability normalization,PASSED
+Probability consistency,PASSED
+Prediction consistency,PASSED
+Confidence consistency,PASSED
+Entropy consistency,PASSED
+Probability margin consistency,PASSED
+Confidence level consistency,PASSED
+Automatic payment retries disabled,PASSED
+Recovery policy routing consistency,PASSED
+Manual review routing consistency,PASSED
+Single-record prediction consistency,PASSED
+Single-record probability consistency,PASSED
+Missing required feature,PASSED
+Missing feature value,PASSED
+Invalid hour,PASSED
+Invalid day,PASSED
+Unknown category,PASSED
+Invalid numerical value,PASSED
+Invalid success rate,PASSED
+Invalid boolean value,PASSED
+Empty input,PASSED
+Invalid input type,PASSED
+Invalid confidence fallback,PASSED
+High entropy blocks high confidence,PASSED
+Small margin blocks high confidence,PASSED
+Inference failure fallback,PASSED
+Diagnosis JSON serialization,PASSED

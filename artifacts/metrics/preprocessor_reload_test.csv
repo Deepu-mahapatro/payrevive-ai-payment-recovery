@@ -1,0 +1,16 @@
+Test,Status
+Preprocessor Object Type,PASSED
+Label Encoder Object Type,PASSED
+Input Feature Names,PASSED
+Transformed Feature Names,PASSED
+Training Transformation,PASSED
+Validation Transformation,PASSED
+Calibration Transformation,PASSED
+Label Class Mapping,PASSED
+Training Target Encoding,PASSED
+Validation Target Encoding,PASSED
+Calibration Target Encoding,PASSED
+Target Decoding,PASSED
+Single Record Transformation,PASSED
+Unknown Category Handling,PASSED
+Raw Feature Preparation,PASSED

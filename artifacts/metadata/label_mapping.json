@@ -1,0 +1,31 @@
+{
+    "target_column": "true_cause",
+    "number_of_classes": 7,
+    "classes": [
+        "AUTH_TIMEOUT",
+        "BANK_DOWNTIME",
+        "INSUFFICIENT_FUNDS",
+        "MERCHANT_ERROR",
+        "NETWORK_TRANSIENT",
+        "PERMANENT_DECLINE",
+        "WRONG_CREDENTIALS"
+    ],
+    "label_mapping": {
+        "AUTH_TIMEOUT": 0,
+        "BANK_DOWNTIME": 1,
+        "INSUFFICIENT_FUNDS": 2,
+        "MERCHANT_ERROR": 3,
+        "NETWORK_TRANSIENT": 4,
+        "PERMANENT_DECLINE": 5,
+        "WRONG_CREDENTIALS": 6
+    },
+    "inverse_label_mapping": {
+        "0": "AUTH_TIMEOUT",
+        "1": "BANK_DOWNTIME",
+        "2": "INSUFFICIENT_FUNDS",
+        "3": "MERCHANT_ERROR",
+        "4": "NETWORK_TRANSIENT",
+        "5": "PERMANENT_DECLINE",
+        "6": "WRONG_CREDENTIALS"
+    }
+}

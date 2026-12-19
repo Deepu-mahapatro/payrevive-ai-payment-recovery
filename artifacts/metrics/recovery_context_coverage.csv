@@ -1,0 +1,9 @@
+Property,Value
+Context Dimensions,6.0
+Supported Payment Methods,4.0
+Warm-Up Unique Contexts,417.0
+Evaluation Unique Contexts,314.0
+Unseen Evaluation Contexts,24.0
+Unseen Evaluation Records,83.0
+Low Amount Threshold,651.87
+High Amount Threshold,1832.58

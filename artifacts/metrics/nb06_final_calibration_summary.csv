@@ -1,0 +1,13 @@
+Property,Value
+Selected Classifier,Optimized XGBoost
+Selected Calibration Method,Sigmoid
+Primary Metric,Log Loss
+Assessment Log Loss,0.4348442613571181
+Assessment Brier Score,0.24634505577569002
+Assessment ECE,0.027980668931742975
+Assessment Accuracy,0.8125
+Assessment Macro F1,0.8039621197048511
+Calibration Status,CALIBRATED
+Confidence Threshold Status,PENDING
+Independent Evaluation,PENDING
+Deployment Status,NOT_APPROVED

@@ -1,0 +1,19 @@
+Column,Data Type,Missing Values
+payment_id,object,0
+decision_id,object,0
+payment_method,object,0
+amount,float64,0
+predicted_cause,object,0
+diagnosis_confidence,float64,0
+bank_success_rate_1h,float64,0
+customer_success_rate_30d,float64,0
+eligible_actions,object,0
+selected_action,object,0
+attempt_number,int64,0
+decision_timestamp,"datetime64[ns, UTC]",0
+outcome_timestamp,"datetime64[ns, UTC]",0
+recovery_success,int64,0
+recovered_amount,float64,0
+recovery_time_minutes,int64,0
+recovery_cost,float64,0
+reward,int64,0

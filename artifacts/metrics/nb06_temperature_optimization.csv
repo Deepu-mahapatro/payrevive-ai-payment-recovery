@@ -1,0 +1,8 @@
+Property,Value
+Optimal Temperature,0.9525357558849106
+Original Fitting Log Loss,0.4590755444251509
+Optimized Fitting Log Loss,0.4584565389703695
+Optimization Evaluations,15
+Optimization Time (Seconds),0.04950509499997224
+Prediction Preservation,PASSED
+Optimization Status,SUCCESS

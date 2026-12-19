@@ -1,0 +1,2 @@
+Model,Training Records,Input Features,Target Classes,Training Time (Seconds),CV Time (Seconds),Iterations,Convergence Warnings,Status
+Baseline Logistic Regression,11200,44,7,1.6067698099998324,10.421064363000141,91,0,TRAINED

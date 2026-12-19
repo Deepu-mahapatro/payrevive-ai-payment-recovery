@@ -1,0 +1,10 @@
+Property,Value
+Prior Alpha,1.0
+Prior Beta,1.0
+Prior Mean,0.5
+Prior Variance,0.08333333333333333
+95% Credible Interval Lower,0.025
+95% Credible Interval Upper,0.975
+Initial Contexts,0
+Initial Learning Updates,0
+Historical Posterior Initialization,False

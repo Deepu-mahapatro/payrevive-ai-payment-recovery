@@ -1,0 +1,73 @@
+{
+    "model_version": "2.0.0",
+    "feature_version": "2.0.0",
+    "selected_model": "logistic_regression",
+    "calibration_method": "sigmoid",
+    "raw_features": [
+        "error_source",
+        "error_step",
+        "error_reason",
+        "payment_method",
+        "amount_rupees",
+        "hour_of_day",
+        "day_of_week",
+        "is_month_end",
+        "bank_success_rate_1h",
+        "bank_failure_count_1h",
+        "method_success_rate_1h",
+        "customer_success_rate_30d",
+        "customer_failure_count_7d",
+        "bank_history_count_1h",
+        "method_history_count_1h",
+        "customer_history_count_30d",
+        "customer_history_count_7d",
+        "bank_history_available",
+        "method_history_available",
+        "customer_history_available_30d",
+        "customer_history_available_7d"
+    ],
+    "classes": [
+        "AUTH_TIMEOUT",
+        "BANK_DOWNTIME",
+        "INSUFFICIENT_FUNDS",
+        "MERCHANT_ERROR",
+        "NETWORK_TRANSIENT",
+        "PERMANENT_DECLINE",
+        "WRONG_CREDENTIALS"
+    ],
+    "supported_categories": {
+        "error_source": [
+            "bank",
+            "customer",
+            "gateway",
+            "merchant"
+        ],
+        "error_step": [
+            "payment_authentication",
+            "payment_authorization",
+            "payment_initiation",
+            "payment_processing"
+        ],
+        "error_reason": [
+            "authentication_failed",
+            "bank_server_unavailable",
+            "insufficient_funds",
+            "invalid_request",
+            "network_error",
+            "payment_declined",
+            "payment_failed"
+        ],
+        "payment_method": [
+            "card",
+            "netbanking",
+            "upi",
+            "wallet"
+        ]
+    },
+    "python_version": "3.13.18",
+    "sklearn_version": "1.6.1",
+    "data_origin": "synthetic",
+    "real_world_validation": false,
+    "automatic_recovery_approved": false,
+    "deployment_status": "experimental"
+}

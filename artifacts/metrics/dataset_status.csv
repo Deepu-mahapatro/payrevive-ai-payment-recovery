@@ -1,0 +1,6 @@
+Dataset,Filename,Status,Size (MB)
+raw,payment_transactions.csv,AVAILABLE,4.269
+train,payrevive_train.csv,AVAILABLE,2.369
+test,payrevive_test.csv,AVAILABLE,0.888
+shifted,shifted_payments.csv,AVAILABLE,0.939
+recovery,recovery_outcomes.csv,AVAILABLE,3.724

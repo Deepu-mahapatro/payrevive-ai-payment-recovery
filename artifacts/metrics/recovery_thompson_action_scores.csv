@@ -1,0 +1,4 @@
+action,alpha,beta,sampled_probability,posterior_mean,observations,mean_observed_cost
+NOTIFY_CUSTOMER,1.0,1.0,0.8968029669142108,0.5,0,
+IMMEDIATE_RETRY,1.0,1.0,0.6611679233762598,0.5,0,
+DELAYED_RETRY,1.0,1.0,0.22145847498048798,0.5,0,

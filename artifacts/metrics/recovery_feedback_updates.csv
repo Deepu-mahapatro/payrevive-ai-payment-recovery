@@ -1,0 +1,5 @@
+Feedback,Alpha,Beta,Observations,Reward
+Initial Prior,1.0,1.0,0,
+Successful Recovery,2.0,1.0,1,1.0
+Unsuccessful Recovery,2.0,2.0,2,0.0
+Duplicate Feedback,2.0,2.0,2,

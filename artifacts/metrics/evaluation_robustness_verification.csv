@@ -1,0 +1,23 @@
+Verification,Status
+Original shifted probabilities valid,PASSED
+Calibrated shifted probabilities valid,PASSED
+Calibrated prediction consistency,PASSED
+All shifted records evaluated,PASSED
+All shifted diagnosis records generated,PASSED
+Valid normalized entropy,PASSED
+Valid probability margins,PASSED
+Recovery eligibility restricted to HIGH,PASSED
+Automatic payment retries disabled,PASSED
+Unsupported inputs routed to fallback,PASSED
+Manual review routing consistency,PASSED
+Scenario record totals,PASSED
+Seed group record totals,PASSED
+Drift report completeness,PASSED
+Local pipeline probability consistency,PASSED
+Local pipeline confidence consistency,PASSED
+Selected Model unchanged,PASSED
+Preprocessor unchanged,PASSED
+Label Encoder unchanged,PASSED
+Calibrator unchanged,PASSED
+Confidence policy unchanged,PASSED
+Inference benchmark measurements valid,PASSED

@@ -1,0 +1,983 @@
+{
+  "created_at": "2026-11-27T17:14:13.370106+00:00",
+  "explainability_version": "1.0.0",
+  "model_version": "1.0.0",
+  "checksum_algorithm": "SHA256",
+  "explainability_artifacts": {
+    "explanation_pipeline": {
+      "path": "artifacts/models/shap_explanation_pipeline.pkl",
+      "file_name": "shap_explanation_pipeline.pkl",
+      "format": ".pkl",
+      "size_bytes": 6746819,
+      "sha256": "b7ed8579067e5beedbd70a6d2bf865e5efe883c99357108853f02caf252fc433"
+    },
+    "test_shap_values": {
+      "path": "artifacts/models/shap_test_values.npz",
+      "file_name": "shap_test_values.npz",
+      "format": ".npz",
+      "size_bytes": 2062002,
+      "sha256": "03279dceac355064751b4c484b26ec0133a81c0d67722c7c0e2fdcbcf4a59ce4"
+    },
+    "shifted_shap_values": {
+      "path": "artifacts/models/shap_shifted_values.npz",
+      "file_name": "shap_shifted_values.npz",
+      "format": ".npz",
+      "size_bytes": 2036217,
+      "sha256": "52041968ad85d29ae33bfba4707b7ba2bed9eaf952d76ff454039cf7516b3946"
+    }
+  },
+  "analysis_reports": {
+    "library_versions": {
+      "path": "artifacts/metrics/shap_library_versions.csv",
+      "file_name": "shap_library_versions.csv",
+      "format": ".csv",
+      "size_bytes": 178,
+      "sha256": "91fc3eb1ac6c7795a3cd6e4e04bb1dd4f9392c274845e13e9c67179e2ae0326a"
+    },
+    "configuration": {
+      "path": "artifacts/metrics/shap_configuration.csv",
+      "file_name": "shap_configuration.csv",
+      "format": ".csv",
+      "size_bytes": 297,
+      "sha256": "d3e159849e5b84636a0aa2948ee508699f6226748d79d255eff9ed13ab5d72ad"
+    },
+    "dataset_summary": {
+      "path": "artifacts/metrics/shap_dataset_summary.csv",
+      "file_name": "shap_dataset_summary.csv",
+      "format": ".csv",
+      "size_bytes": 167,
+      "sha256": "281b767f658df68f6df0986e600935f48045132e7a65d8be3b93f9edc10b80c1"
+    },
+    "sample_class_distribution": {
+      "path": "artifacts/metrics/shap_sample_class_distribution.csv",
+      "file_name": "shap_sample_class_distribution.csv",
+      "format": ".csv",
+      "size_bytes": 278,
+      "sha256": "2d5641603ecc5bae5b130d7058bfe094e5cbcfe8f9f8bf19e48310c6a7289efd"
+    },
+    "compatibility_preview": {
+      "path": "artifacts/metrics/shap_compatibility_preview.csv",
+      "file_name": "shap_compatibility_preview.csv",
+      "format": ".csv",
+      "size_bytes": 1651,
+      "sha256": "15d5f871da694a5963b5d8810c8e73d5268de29b72601e4e9981f1d69c848155"
+    },
+    "stage_01_verification": {
+      "path": "artifacts/metrics/shap_stage_01_verification.csv",
+      "file_name": "shap_stage_01_verification.csv",
+      "format": ".csv",
+      "size_bytes": 1208,
+      "sha256": "b815a7586cd74f10a6bee6ff060adec45c3ce07b73b17ef65127b7d650d6e738"
+    },
+    "stage_01_summary": {
+      "path": "artifacts/metrics/shap_stage_01_summary.csv",
+      "file_name": "shap_stage_01_summary.csv",
+      "format": ".csv",
+      "size_bytes": 666,
+      "sha256": "862da94d58679937d164ba13a6ac99728c04f6c93610cc3cff85cdc50aec3aa1"
+    },
+    "value_summary": {
+      "path": "artifacts/metrics/shap_value_summary.csv",
+      "file_name": "shap_value_summary.csv",
+      "format": ".csv",
+      "size_bytes": 413,
+      "sha256": "e734e19852200dc21cc952cc52a3a547ca165d30532f8f994ca0b0c23a2dab61"
+    },
+    "prediction_summary": {
+      "path": "artifacts/metrics/shap_prediction_summary.csv",
+      "file_name": "shap_prediction_summary.csv",
+      "format": ".csv",
+      "size_bytes": 172684,
+      "sha256": "f93d031e7c16000706409dd85cdbf43a33b2da80564353d1a70d97bfeec938e8"
+    },
+    "global_feature_importance": {
+      "path": "artifacts/metrics/shap_global_feature_importance.csv",
+      "file_name": "shap_global_feature_importance.csv",
+      "format": ".csv",
+      "size_bytes": 6363,
+      "sha256": "c04e65da4bbf3f3240ae262dd8ac2eb95659b3fe8fee4e0f21c051578dee667c"
+    },
+    "importance_concentration": {
+      "path": "artifacts/metrics/shap_importance_concentration.csv",
+      "file_name": "shap_importance_concentration.csv",
+      "format": ".csv",
+      "size_bytes": 156,
+      "sha256": "d3421b9c71cadd533e320f80530c7632785119eafe0f4096177c82622b8b4bf8"
+    },
+    "beeswarm_summary": {
+      "path": "artifacts/metrics/shap_beeswarm_summary.csv",
+      "file_name": "shap_beeswarm_summary.csv",
+      "format": ".csv",
+      "size_bytes": 664,
+      "sha256": "64d52503d947b31fb4534074a497d8f0cd3185a27416532030249e178f525fbf"
+    },
+    "classwise_feature_importance": {
+      "path": "artifacts/metrics/shap_classwise_feature_importance.csv",
+      "file_name": "shap_classwise_feature_importance.csv",
+      "format": ".csv",
+      "size_bytes": 24580,
+      "sha256": "40cc24bef1c753864fe4f49f667fdc7d82396c4943f943597906a7656231065a"
+    },
+    "classwise_top_features": {
+      "path": "artifacts/metrics/shap_classwise_top_features.csv",
+      "file_name": "shap_classwise_top_features.csv",
+      "format": ".csv",
+      "size_bytes": 3005,
+      "sha256": "f813eb2d3d04f3ae30e7ee0691d859fc2c7bbe5f7ddfb39d86fd9f9703c6268e"
+    },
+    "classwise_summary": {
+      "path": "artifacts/metrics/shap_classwise_summary.csv",
+      "file_name": "shap_classwise_summary.csv",
+      "format": ".csv",
+      "size_bytes": 634,
+      "sha256": "9ab706b4e1c13a15fbfe5493ffbd58ec6a8920cf354a335549b60ef41fb66503"
+    },
+    "classwise_importance_matrix": {
+      "path": "artifacts/metrics/shap_classwise_importance_matrix.csv",
+      "file_name": "shap_classwise_importance_matrix.csv",
+      "format": ".csv",
+      "size_bytes": 6728,
+      "sha256": "e6ce698afc4ae6071da42e04159ac668138f30b678a5997108f63132437df13c"
+    },
+    "feature_mapping": {
+      "path": "artifacts/metrics/shap_feature_mapping.csv",
+      "file_name": "shap_feature_mapping.csv",
+      "format": ".csv",
+      "size_bytes": 2317,
+      "sha256": "229d04c1f1d0c6e90db7fdae999ee656e7273242cb9dd6b2d7862e463012edd6"
+    },
+    "engineered_feature_importance": {
+      "path": "artifacts/metrics/shap_engineered_feature_importance.csv",
+      "file_name": "shap_engineered_feature_importance.csv",
+      "format": ".csv",
+      "size_bytes": 1042,
+      "sha256": "e32b1059f9e8fb5da989e2e3243f0a87998902707ae891024c725557edd02e2f"
+    },
+    "original_feature_importance": {
+      "path": "artifacts/metrics/shap_original_feature_importance.csv",
+      "file_name": "shap_original_feature_importance.csv",
+      "format": ".csv",
+      "size_bytes": 836,
+      "sha256": "8ec59862dd8e9a86046b902610f7fedc338ecbc278cdd3892bee8e9d84131406"
+    },
+    "original_classwise_importance": {
+      "path": "artifacts/metrics/shap_original_classwise_importance.csv",
+      "file_name": "shap_original_classwise_importance.csv",
+      "format": ".csv",
+      "size_bytes": 2075,
+      "sha256": "24289d9787c8edd3778101d759145e93a83ce36c524a9a1f27fca5baca0a3cc3"
+    },
+    "dependence_analysis": {
+      "path": "artifacts/metrics/shap_dependence_analysis.csv",
+      "file_name": "shap_dependence_analysis.csv",
+      "format": ".csv",
+      "size_bytes": 5086,
+      "sha256": "d1a60ef56afa3d233ffdce47f3adcc5fc3ccb0d50a373fdfda93f81c495718f6"
+    },
+    "dependence_plot_summary": {
+      "path": "artifacts/metrics/shap_dependence_plot_summary.csv",
+      "file_name": "shap_dependence_plot_summary.csv",
+      "format": ".csv",
+      "size_bytes": 336,
+      "sha256": "fa5ccb81e181098461ec533e1ab72e78c4abacaed94840c1d6977ac4aafa2325"
+    },
+    "categorical_dependence": {
+      "path": "artifacts/metrics/shap_categorical_dependence.csv",
+      "file_name": "shap_categorical_dependence.csv",
+      "format": ".csv",
+      "size_bytes": 19608,
+      "sha256": "b704eb2c25b589b32765d635fa44f5293f131fe2e21e58834cc757170bfe08a3"
+    },
+    "contribution_direction": {
+      "path": "artifacts/metrics/shap_contribution_direction.csv",
+      "file_name": "shap_contribution_direction.csv",
+      "format": ".csv",
+      "size_bytes": 21058,
+      "sha256": "ca81ea9a71e99979ea25ae369fe3fab648bdd83f29c941b81a0b8ade809c00af"
+    },
+    "signed_contribution_matrix": {
+      "path": "artifacts/metrics/shap_signed_contribution_matrix.csv",
+      "file_name": "shap_signed_contribution_matrix.csv",
+      "format": ".csv",
+      "size_bytes": 2214,
+      "sha256": "7fecb5cc2fe40ec793b355002ee06ef2c93e1318772f24ba95d9b7728f0466c3"
+    },
+    "predicted_class_direction": {
+      "path": "artifacts/metrics/shap_predicted_class_direction.csv",
+      "file_name": "shap_predicted_class_direction.csv",
+      "format": ".csv",
+      "size_bytes": 1150,
+      "sha256": "378df3d668192c6bf191b05f307b3c3f76052236b5ad1abca07947214178aa96"
+    },
+    "additivity_verification": {
+      "path": "artifacts/metrics/shap_additivity_verification.csv",
+      "file_name": "shap_additivity_verification.csv",
+      "format": ".csv",
+      "size_bytes": 324,
+      "sha256": "e768c9d9b384d106b9d68f6a7c45649dc4d6c3d95d8af1bf6eb4f8d1bb5600e2"
+    },
+    "stage_02_verification": {
+      "path": "artifacts/metrics/shap_stage_02_verification.csv",
+      "file_name": "shap_stage_02_verification.csv",
+      "format": ".csv",
+      "size_bytes": 1733,
+      "sha256": "2c9779998273f6a5d11dbbf73834e4acca6a9eb1eebeab04d66c8e2185643262"
+    },
+    "stage_02_summary": {
+      "path": "artifacts/metrics/shap_stage_02_summary.csv",
+      "file_name": "shap_stage_02_summary.csv",
+      "format": ".csv",
+      "size_bytes": 587,
+      "sha256": "a1805d488aae6c76d18535799775cba1375957bff2800b36b92e9b9c88608436"
+    },
+    "representative_cases": {
+      "path": "artifacts/metrics/shap_representative_cases.csv",
+      "file_name": "shap_representative_cases.csv",
+      "format": ".csv",
+      "size_bytes": 2777,
+      "sha256": "2251ec33c1cb5c9a86e7639af4ff65aa120ff24f4212142b40ad9c9b3c966ade"
+    },
+    "case_selection_coverage": {
+      "path": "artifacts/metrics/shap_case_selection_coverage.csv",
+      "file_name": "shap_case_selection_coverage.csv",
+      "format": ".csv",
+      "size_bytes": 502,
+      "sha256": "6fc56ad8ded20a0d7a6df12748043cb8d46995df1cf6622d9761dd6eacb48246"
+    },
+    "local_records": {
+      "path": "artifacts/metrics/shap_local_records.csv",
+      "file_name": "shap_local_records.csv",
+      "format": ".csv",
+      "size_bytes": 2217,
+      "sha256": "f8d13114f075929f321c6b340204adee9d14180b97962f721242afe003a50713"
+    },
+    "local_explanation_summary": {
+      "path": "artifacts/metrics/shap_local_explanation_summary.csv",
+      "file_name": "shap_local_explanation_summary.csv",
+      "format": ".csv",
+      "size_bytes": 2259,
+      "sha256": "ac6ff63b11bfc4d0ad513a3222d3c4397b266f8890fbdfd30c0b4f3fc6a4e133"
+    },
+    "local_feature_contributions": {
+      "path": "artifacts/metrics/shap_local_feature_contributions.csv",
+      "file_name": "shap_local_feature_contributions.csv",
+      "format": ".csv",
+      "size_bytes": 13629,
+      "sha256": "2e01981127eb600538e5dad1a47d1bcb0cdf7b0f545e824abb0bf4179e5baa51"
+    },
+    "local_top_features": {
+      "path": "artifacts/metrics/shap_local_top_features.csv",
+      "file_name": "shap_local_top_features.csv",
+      "format": ".csv",
+      "size_bytes": 5205,
+      "sha256": "fcd9e85f5c7c63c860c142587a4937cc2a1c868d067c7f64f19e9a0f7be75298"
+    },
+    "local_visualizations": {
+      "path": "artifacts/metrics/shap_local_visualizations.csv",
+      "file_name": "shap_local_visualizations.csv",
+      "format": ".csv",
+      "size_bytes": 893,
+      "sha256": "e9721f0ebad9d23ea53096d37e0f0bc77c321b02bc9871cb92a7676dee9ab79b"
+    },
+    "correctness_summary": {
+      "path": "artifacts/metrics/shap_correctness_summary.csv",
+      "file_name": "shap_correctness_summary.csv",
+      "format": ".csv",
+      "size_bytes": 240,
+      "sha256": "ba8a3c6e678596c7f2049c5048d831f7a4444f1f2857220e020c51eedc67a92e"
+    },
+    "correctness_importance": {
+      "path": "artifacts/metrics/shap_correctness_importance.csv",
+      "file_name": "shap_correctness_importance.csv",
+      "format": ".csv",
+      "size_bytes": 1976,
+      "sha256": "3473938f888564d9638c9fc56bcc11c12ec9b9504761141f8e7ded85e4ca136c"
+    },
+    "correctness_comparison": {
+      "path": "artifacts/metrics/shap_correctness_comparison.csv",
+      "file_name": "shap_correctness_comparison.csv",
+      "format": ".csv",
+      "size_bytes": 1096,
+      "sha256": "b2ca667909ccc7ccf636a108c475f474740afbce56ef078ed06fb68d1efe158d"
+    },
+    "misclassification_pairs": {
+      "path": "artifacts/metrics/shap_misclassification_pairs.csv",
+      "file_name": "shap_misclassification_pairs.csv",
+      "format": ".csv",
+      "size_bytes": 1966,
+      "sha256": "dae5f33132e2475a1f1dbefc6017b753267f48297696fc0dc9c2561cea146063"
+    },
+    "confidence_explanation_summary": {
+      "path": "artifacts/metrics/shap_confidence_explanation_summary.csv",
+      "file_name": "shap_confidence_explanation_summary.csv",
+      "format": ".csv",
+      "size_bytes": 436,
+      "sha256": "02adac4b5f7d913e870ead82ded223e391ff562856ac5bae6c6ed6cf6ebf3a8c"
+    },
+    "confidence_feature_importance": {
+      "path": "artifacts/metrics/shap_confidence_feature_importance.csv",
+      "file_name": "shap_confidence_feature_importance.csv",
+      "format": ".csv",
+      "size_bytes": 1680,
+      "sha256": "0d6d5caec4543f2ff1ef94a2664c9fc35b7e647448e8cd1e1c8d759af77835e8"
+    },
+    "confidence_importance_matrix": {
+      "path": "artifacts/metrics/shap_confidence_importance_matrix.csv",
+      "file_name": "shap_confidence_importance_matrix.csv",
+      "format": ".csv",
+      "size_bytes": 802,
+      "sha256": "b60eef9601c9f53a2eb059e8590a0d8eabbd6bc75dfb23d930bfcb5f8cd73046"
+    },
+    "attribution_stability": {
+      "path": "artifacts/metrics/shap_attribution_stability.csv",
+      "file_name": "shap_attribution_stability.csv",
+      "format": ".csv",
+      "size_bytes": 2241,
+      "sha256": "887572418c8063d1d985886924376d3bbf92c255d37a352639b2601156560203"
+    },
+    "classwise_stability": {
+      "path": "artifacts/metrics/shap_classwise_stability.csv",
+      "file_name": "shap_classwise_stability.csv",
+      "format": ".csv",
+      "size_bytes": 8646,
+      "sha256": "70b19239f33fedc6a95218914c8e5f197e4030fbeff31df750694ff08ac38590"
+    },
+    "scenario_attribution": {
+      "path": "artifacts/metrics/shap_scenario_attribution.csv",
+      "file_name": "shap_scenario_attribution.csv",
+      "format": ".csv",
+      "size_bytes": 4093,
+      "sha256": "19b4987c612ee1b03ffd2560ac4c6872660d6dd007ff12165032098978245a13"
+    },
+    "stability_summary": {
+      "path": "artifacts/metrics/shap_stability_summary.csv",
+      "file_name": "shap_stability_summary.csv",
+      "format": ".csv",
+      "size_bytes": 320,
+      "sha256": "76b45515d880e69e4a179c0b402438eab40d2918d608a566677c95e81fa2ca5c"
+    },
+    "explanation_tests": {
+      "path": "artifacts/metrics/shap_explanation_tests.csv",
+      "file_name": "shap_explanation_tests.csv",
+      "format": ".csv",
+      "size_bytes": 2981,
+      "sha256": "9a0c4c2e6c38cd1d06f088feaeba5d86160764d9cb16e2a9d04e0076cafcb623"
+    },
+    "explanation_latency": {
+      "path": "artifacts/metrics/shap_explanation_latency.csv",
+      "file_name": "shap_explanation_latency.csv",
+      "format": ".csv",
+      "size_bytes": 2615,
+      "sha256": "2b08b4f47065ffc6af4054f691327717bc992bb31d4f914daae6f61407847233"
+    },
+    "explanation_performance": {
+      "path": "artifacts/metrics/shap_explanation_performance.csv",
+      "file_name": "shap_explanation_performance.csv",
+      "format": ".csv",
+      "size_bytes": 333,
+      "sha256": "cd66495df4b393b033d3d69762f800b5ae0eead31c73be5a0a7846dcf4ea6d54"
+    },
+    "explanation_dependency_integrity": {
+      "path": "artifacts/metrics/shap_explanation_dependency_integrity.csv",
+      "file_name": "shap_explanation_dependency_integrity.csv",
+      "format": ".csv",
+      "size_bytes": 4959,
+      "sha256": "cc262802b8f932cc454e07a3764cf9f632fad44e4ac77fd1646d56c43efc40f0"
+    },
+    "stage_03_verification": {
+      "path": "artifacts/metrics/shap_stage_03_verification.csv",
+      "file_name": "shap_stage_03_verification.csv",
+      "format": ".csv",
+      "size_bytes": 1429,
+      "sha256": "ecc18aea247a92245a0da18815de32c5e6df5acbe9aee7adcb728cb035fab1b9"
+    },
+    "stage_03_summary": {
+      "path": "artifacts/metrics/shap_stage_03_summary.csv",
+      "file_name": "shap_stage_03_summary.csv",
+      "format": ".csv",
+      "size_bytes": 518,
+      "sha256": "9fc3804622e15f757fb304a96110699736132b1f4c298696c5c353d4048c8c83"
+    },
+    "consolidated_summary": {
+      "path": "artifacts/metrics/shap_consolidated_summary.csv",
+      "file_name": "shap_consolidated_summary.csv",
+      "format": ".csv",
+      "size_bytes": 859,
+      "sha256": "91eb31ecf45d9241cd183f522be0b20559736ad7f30d0f5b2637bc477de34efa"
+    },
+    "artifact_storage": {
+      "path": "artifacts/metrics/shap_artifact_storage.csv",
+      "file_name": "shap_artifact_storage.csv",
+      "format": ".csv",
+      "size_bytes": 530,
+      "sha256": "b9ce4538846d8d780935c5f6e4884af9980d61d902f5ee5815fec3185f557a83"
+    },
+    "visualization_storage": {
+      "path": "artifacts/metrics/shap_visualization_storage.csv",
+      "file_name": "shap_visualization_storage.csv",
+      "format": ".csv",
+      "size_bytes": 3885,
+      "sha256": "571ff7eca99b346f0140bdfaa87a4cf705c1e2c9a5c02ecf182bafb7c3b2e209"
+    },
+    "artifact_integrity": {
+      "path": "artifacts/metrics/shap_artifact_integrity.csv",
+      "file_name": "shap_artifact_integrity.csv",
+      "format": ".csv",
+      "size_bytes": 13041,
+      "sha256": "1b8e18c827f60ffab4eeb250d495dfd04f1e34c25fd825a3730deb0c4c3f757c"
+    },
+    "artifact_integrity_summary": {
+      "path": "artifacts/metrics/shap_artifact_integrity_summary.csv",
+      "file_name": "shap_artifact_integrity_summary.csv",
+      "format": ".csv",
+      "size_bytes": 170,
+      "sha256": "7007830386230487b1eb6a5b67684620345c4a31404f7270f3ec160ed09d5b9d"
+    },
+    "reload_verification": {
+      "path": "artifacts/metrics/shap_reload_verification.csv",
+      "file_name": "shap_reload_verification.csv",
+      "format": ".csv",
+      "size_bytes": 822,
+      "sha256": "5c5f5333994f0c6be1aea91e7e916e90849f6d691f986f2da501c56edb412c4c"
+    },
+    "reload_predictions": {
+      "path": "artifacts/metrics/shap_reload_predictions.csv",
+      "file_name": "shap_reload_predictions.csv",
+      "format": ".csv",
+      "size_bytes": 1020,
+      "sha256": "1d3db3802a2fcb6a5a5a924867966e9b4b5ff76ab32ae5495e9fa76249547a7a"
+    },
+    "notebook_05_verification": {
+      "path": "artifacts/metrics/notebook_05_verification.csv",
+      "file_name": "notebook_05_verification.csv",
+      "format": ".csv",
+      "size_bytes": 1726,
+      "sha256": "685db38826d3795bc35df1c185c450bd3eb97cbf0ff51d909ae7899631c8826c"
+    }
+  },
+  "visualizations": {
+    "global_importance": {
+      "path": "artifacts/plots/shap_global_importance.png",
+      "file_name": "shap_global_importance.png",
+      "format": ".png",
+      "size_bytes": 171869,
+      "sha256": "4b8e3e6fe32983cb424bc4c8a4b361e0d5038ba8e761275dc1da2ac1caba021c"
+    },
+    "cumulative_importance": {
+      "path": "artifacts/plots/shap_cumulative_importance.png",
+      "file_name": "shap_cumulative_importance.png",
+      "format": ".png",
+      "size_bytes": 99662,
+      "sha256": "cf546a7a7d567d8f5bad23a6f20cd438896c48f0c3b18d19188944e032349909"
+    },
+    "multiclass_summary": {
+      "path": "artifacts/plots/shap_multiclass_summary.png",
+      "file_name": "shap_multiclass_summary.png",
+      "format": ".png",
+      "size_bytes": 227324,
+      "sha256": "ccc68ea06f816d922bd4af925c4eb506c9ed378d234191fae6fabd92eb0117a9"
+    },
+    "beeswarm_auth_timeout": {
+      "path": "artifacts/plots/shap_beeswarm_auth_timeout.png",
+      "file_name": "shap_beeswarm_auth_timeout.png",
+      "format": ".png",
+      "size_bytes": 229783,
+      "sha256": "66259961f0db22e2808acab76b28d1fb854cf40a96867dbb1bd138a2966dd5f9"
+    },
+    "beeswarm_bank_downtime": {
+      "path": "artifacts/plots/shap_beeswarm_bank_downtime.png",
+      "file_name": "shap_beeswarm_bank_downtime.png",
+      "format": ".png",
+      "size_bytes": 233347,
+      "sha256": "f533b78e30b0f4e0478c3a28e653650a6b0406d83a40262a96cdf046c863a1ce"
+    },
+    "beeswarm_insufficient_funds": {
+      "path": "artifacts/plots/shap_beeswarm_insufficient_funds.png",
+      "file_name": "shap_beeswarm_insufficient_funds.png",
+      "format": ".png",
+      "size_bytes": 231177,
+      "sha256": "58b4d19758fcff5fc3517485bdf8c8934225fd9f41330836863945a29df9f75d"
+    },
+    "beeswarm_merchant_error": {
+      "path": "artifacts/plots/shap_beeswarm_merchant_error.png",
+      "file_name": "shap_beeswarm_merchant_error.png",
+      "format": ".png",
+      "size_bytes": 240324,
+      "sha256": "8d17e66e954d7890398c547de5d40fd37877eab95605d66b6b2ed0dff80504c8"
+    },
+    "beeswarm_network_transient": {
+      "path": "artifacts/plots/shap_beeswarm_network_transient.png",
+      "file_name": "shap_beeswarm_network_transient.png",
+      "format": ".png",
+      "size_bytes": 233101,
+      "sha256": "e7837281ac64614ac765496e0bb788ddeae97e751a7b6c03e38ded718d856fbb"
+    },
+    "beeswarm_permanent_decline": {
+      "path": "artifacts/plots/shap_beeswarm_permanent_decline.png",
+      "file_name": "shap_beeswarm_permanent_decline.png",
+      "format": ".png",
+      "size_bytes": 236398,
+      "sha256": "45c546c62f10d81cfe7cabdbccda19fe0b9d2f271cd019d3325fc1c5e2172089"
+    },
+    "beeswarm_wrong_credentials": {
+      "path": "artifacts/plots/shap_beeswarm_wrong_credentials.png",
+      "file_name": "shap_beeswarm_wrong_credentials.png",
+      "format": ".png",
+      "size_bytes": 246668,
+      "sha256": "b0dd94894ec40dac7d32bd33a71bef6a5d2d180b30bd52cd231ed7c8e499b358"
+    },
+    "classwise_importance_heatmap": {
+      "path": "artifacts/plots/shap_classwise_importance_heatmap.png",
+      "file_name": "shap_classwise_importance_heatmap.png",
+      "format": ".png",
+      "size_bytes": 494305,
+      "sha256": "176f2ca964e45b7e63c96791847bd8dbdf458528a6fef81141f5cf676243c5df"
+    },
+    "classwise_top_features": {
+      "path": "artifacts/plots/shap_classwise_top_features.png",
+      "file_name": "shap_classwise_top_features.png",
+      "format": ".png",
+      "size_bytes": 409155,
+      "sha256": "474c76b7b498b867978cd5851421cb972630883c3130c2cc621927009634ba56"
+    },
+    "original_feature_importance": {
+      "path": "artifacts/plots/shap_original_feature_importance.png",
+      "file_name": "shap_original_feature_importance.png",
+      "format": ".png",
+      "size_bytes": 136705,
+      "sha256": "3677fd50994355857fd340ca7691f00a58bde872b8a7865146c4ead4aeda54b3"
+    },
+    "original_classwise_importance": {
+      "path": "artifacts/plots/shap_original_classwise_importance.png",
+      "file_name": "shap_original_classwise_importance.png",
+      "format": ".png",
+      "size_bytes": 390933,
+      "sha256": "549a98ed262c199e4f9471082c0a7c9441f3cc97da03b7efb00bfbd8146e031d"
+    },
+    "dependence_customer_success_rate_30d": {
+      "path": "artifacts/plots/shap_dependence_customer_success_rate_30d.png",
+      "file_name": "shap_dependence_customer_success_rate_30d.png",
+      "format": ".png",
+      "size_bytes": 305020,
+      "sha256": "2a09ff773a0d9a8102b6d138e7fcc8f4b1bca48a59c483511c9c7d6392d3c781"
+    },
+    "dependence_customer_failure_count_7d": {
+      "path": "artifacts/plots/shap_dependence_customer_failure_count_7d.png",
+      "file_name": "shap_dependence_customer_failure_count_7d.png",
+      "format": ".png",
+      "size_bytes": 158865,
+      "sha256": "35071c68f44714fd1437e8d9c0a5cd3f06ed99c4c3f352db2f7fdb3c4a024c01"
+    },
+    "dependence_bank_success_rate_1h": {
+      "path": "artifacts/plots/shap_dependence_bank_success_rate_1h.png",
+      "file_name": "shap_dependence_bank_success_rate_1h.png",
+      "format": ".png",
+      "size_bytes": 183168,
+      "sha256": "b101516da4b5e14d49957e448c6791de479d5e3cb601b05a8512ca22fe1a779a"
+    },
+    "dependence_hour_of_day": {
+      "path": "artifacts/plots/shap_dependence_hour_of_day.png",
+      "file_name": "shap_dependence_hour_of_day.png",
+      "format": ".png",
+      "size_bytes": 201933,
+      "sha256": "879f6dfda6823a7997500e0fa18de6be82f05790f186c4001835a93232c13a4e"
+    },
+    "categorical_dependence_error_reason": {
+      "path": "artifacts/plots/shap_categorical_dependence_error_reason.png",
+      "file_name": "shap_categorical_dependence_error_reason.png",
+      "format": ".png",
+      "size_bytes": 131840,
+      "sha256": "1408b1ccd368d8a928c7398645f06b6ce797c99fc7b4defa8a252b97f0b07195"
+    },
+    "categorical_dependence_error_step": {
+      "path": "artifacts/plots/shap_categorical_dependence_error_step.png",
+      "file_name": "shap_categorical_dependence_error_step.png",
+      "format": ".png",
+      "size_bytes": 85343,
+      "sha256": "319f5a872182f51a48dbce0c5f8f6a0acce533a97ebe2adf8c8364054bf238f4"
+    },
+    "signed_contribution_heatmap": {
+      "path": "artifacts/plots/shap_signed_contribution_heatmap.png",
+      "file_name": "shap_signed_contribution_heatmap.png",
+      "format": ".png",
+      "size_bytes": 379173,
+      "sha256": "5979cfd09c6bb6814cc44b31d114aa1ad961e851f56ec449af99f9163665fac8"
+    },
+    "contribution_distribution": {
+      "path": "artifacts/plots/shap_contribution_distribution.png",
+      "file_name": "shap_contribution_distribution.png",
+      "format": ".png",
+      "size_bytes": 142585,
+      "sha256": "41f6c80e9f2ebc1ad3e56c369441269f5f36908e27501a2cec1da3ab0dfe9af3"
+    },
+    "contribution_direction": {
+      "path": "artifacts/plots/shap_contribution_direction.png",
+      "file_name": "shap_contribution_direction.png",
+      "format": ".png",
+      "size_bytes": 166605,
+      "sha256": "c17ad22c52a1b9bed6605045d1d3cb7ff0597b24c1035aa02ab92e8a82ccf3dc"
+    },
+    "waterfall_record_3970": {
+      "path": "artifacts/plots/shap_waterfall_record_3970.png",
+      "file_name": "shap_waterfall_record_3970.png",
+      "format": ".png",
+      "size_bytes": 158336,
+      "sha256": "5065c64d20f23869982578eefc7ed1905d227ee5be048ca6d74a28120ce66b1d"
+    },
+    "waterfall_record_4621": {
+      "path": "artifacts/plots/shap_waterfall_record_4621.png",
+      "file_name": "shap_waterfall_record_4621.png",
+      "format": ".png",
+      "size_bytes": 170945,
+      "sha256": "7d58b83e9b21ef49544406876a957bef7914380a46391129f8412d08d705224c"
+    },
+    "waterfall_record_167": {
+      "path": "artifacts/plots/shap_waterfall_record_167.png",
+      "file_name": "shap_waterfall_record_167.png",
+      "format": ".png",
+      "size_bytes": 163329,
+      "sha256": "aa82181360688c7fd3c9a735e2f8dbf26accb7ad6761da4cecdcbcc5f1820562"
+    },
+    "waterfall_record_3868": {
+      "path": "artifacts/plots/shap_waterfall_record_3868.png",
+      "file_name": "shap_waterfall_record_3868.png",
+      "format": ".png",
+      "size_bytes": 166441,
+      "sha256": "be36463b00ddb5eb33a53912ba35f645a547cfb7eb21e0e9a27c39b751992bd5"
+    },
+    "waterfall_record_3938": {
+      "path": "artifacts/plots/shap_waterfall_record_3938.png",
+      "file_name": "shap_waterfall_record_3938.png",
+      "format": ".png",
+      "size_bytes": 165556,
+      "sha256": "69152c7f8d87ad56138cd1496fb2d03ebe26789a949d1339d8469fcd96856fbc"
+    },
+    "waterfall_record_277": {
+      "path": "artifacts/plots/shap_waterfall_record_277.png",
+      "file_name": "shap_waterfall_record_277.png",
+      "format": ".png",
+      "size_bytes": 169534,
+      "sha256": "d794bcea655555b5755bfa29769b6177860f52a263f6034cfd22a64f437f5f36"
+    },
+    "waterfall_record_3406": {
+      "path": "artifacts/plots/shap_waterfall_record_3406.png",
+      "file_name": "shap_waterfall_record_3406.png",
+      "format": ".png",
+      "size_bytes": 165284,
+      "sha256": "05616f5a1ad43536b671da30e321455588419c8776360fdfdadf469c6ad5e269"
+    },
+    "waterfall_record_2088": {
+      "path": "artifacts/plots/shap_waterfall_record_2088.png",
+      "file_name": "shap_waterfall_record_2088.png",
+      "format": ".png",
+      "size_bytes": 167056,
+      "sha256": "497029db0fc63e52c3e430643b35b886ad68006e323f4d5a0afee0ebfcea28d9"
+    },
+    "waterfall_record_5610": {
+      "path": "artifacts/plots/shap_waterfall_record_5610.png",
+      "file_name": "shap_waterfall_record_5610.png",
+      "format": ".png",
+      "size_bytes": 161890,
+      "sha256": "b7ca5e46003a0de0dd61c865cbc6ad7e763917e2bcafe46e6d81f2557e909a15"
+    },
+    "waterfall_record_2304": {
+      "path": "artifacts/plots/shap_waterfall_record_2304.png",
+      "file_name": "shap_waterfall_record_2304.png",
+      "format": ".png",
+      "size_bytes": 156798,
+      "sha256": "f30140e7739965e176c6a431fad5c55760c7c9ccbcdc3aa2554aac44121cdc55"
+    },
+    "force_record_3970": {
+      "path": "artifacts/plots/shap_force_record_3970.png",
+      "file_name": "shap_force_record_3970.png",
+      "format": ".png",
+      "size_bytes": 172519,
+      "sha256": "4769a278a2505db50624f9038b869891ebe99725e546afbe78afe5ee2dc1eeb9"
+    },
+    "force_record_4621": {
+      "path": "artifacts/plots/shap_force_record_4621.png",
+      "file_name": "shap_force_record_4621.png",
+      "format": ".png",
+      "size_bytes": 171884,
+      "sha256": "56d645623510706abfb7d82afefea4d1f95d01aa40ba04a481759fcf479ac7ba"
+    },
+    "force_record_167": {
+      "path": "artifacts/plots/shap_force_record_167.png",
+      "file_name": "shap_force_record_167.png",
+      "format": ".png",
+      "size_bytes": 193621,
+      "sha256": "1216acbdd93e9a7328f0c20cb55a92d9a30f58d5d5e53b8e06a010d666f83d04"
+    },
+    "force_record_3868": {
+      "path": "artifacts/plots/shap_force_record_3868.png",
+      "file_name": "shap_force_record_3868.png",
+      "format": ".png",
+      "size_bytes": 140549,
+      "sha256": "96254847944e67c87ac3f7db5ada95e833e71300841855a915025930b654edb4"
+    },
+    "correctness_feature_importance": {
+      "path": "artifacts/plots/shap_correctness_feature_importance.png",
+      "file_name": "shap_correctness_feature_importance.png",
+      "format": ".png",
+      "size_bytes": 147810,
+      "sha256": "86380f42ed6a75fb5d127d42486b64574833dd2fe3c37e3b018ab75a137d10dc"
+    },
+    "correctness_confidence_distribution": {
+      "path": "artifacts/plots/shap_correctness_confidence_distribution.png",
+      "file_name": "shap_correctness_confidence_distribution.png",
+      "format": ".png",
+      "size_bytes": 57689,
+      "sha256": "9633acc3e58e592a612c0baa13ca7296082bfe8b722632af1d55b23ebeff34b0"
+    },
+    "confidence_feature_importance": {
+      "path": "artifacts/plots/shap_confidence_feature_importance.png",
+      "file_name": "shap_confidence_feature_importance.png",
+      "format": ".png",
+      "size_bytes": 187208,
+      "sha256": "8c7956c624cff71245c745cb8db63bcc68c4ff40702c57602a41d14d78b45286"
+    },
+    "confidence_explanation_concentration": {
+      "path": "artifacts/plots/shap_confidence_explanation_concentration.png",
+      "file_name": "shap_confidence_explanation_concentration.png",
+      "format": ".png",
+      "size_bytes": 57712,
+      "sha256": "331807baa2088aac47c8e6b516c18b14b183fdd57536b2348f8e65acc1dccca5"
+    },
+    "attribution_stability": {
+      "path": "artifacts/plots/shap_attribution_stability.png",
+      "file_name": "shap_attribution_stability.png",
+      "format": ".png",
+      "size_bytes": 158232,
+      "sha256": "a53b9af238addf11f1946ecc9464b16eb7a501a4bf3a6540b0017e0091f00726"
+    },
+    "classwise_attribution_shift": {
+      "path": "artifacts/plots/shap_classwise_attribution_shift.png",
+      "file_name": "shap_classwise_attribution_shift.png",
+      "format": ".png",
+      "size_bytes": 333380,
+      "sha256": "ed04a9ca02a561e39fa719facbffb8e790716ba9c181dd8de105e61d2d728900"
+    },
+    "scenario_attribution": {
+      "path": "artifacts/plots/shap_scenario_attribution.png",
+      "file_name": "shap_scenario_attribution.png",
+      "format": ".png",
+      "size_bytes": 277157,
+      "sha256": "a38c44487227405f47c517c0ae8f7b51d902d6396ee80356158f6f4aae14dfa3"
+    },
+    "explanation_latency": {
+      "path": "artifacts/plots/shap_explanation_latency.png",
+      "file_name": "shap_explanation_latency.png",
+      "format": ".png",
+      "size_bytes": 72804,
+      "sha256": "42f7bef817aa5f5fecc47051f8fca252561cae32c35b43b8a16e615b2a30a9bb"
+    }
+  },
+  "explainability_metadata": {
+    "feature_mapping": {
+      "path": "artifacts/metadata/shap_feature_mapping.json",
+      "file_name": "shap_feature_mapping.json",
+      "format": ".json",
+      "size_bytes": 5055,
+      "sha256": "a480f0820279c716fbfe9558d0dc6608f2a0dd4b50feb9776f014939068c13d1"
+    },
+    "local_explanation_payloads": {
+      "path": "artifacts/metadata/shap_local_explanation_payloads.json",
+      "file_name": "shap_local_explanation_payloads.json",
+      "format": ".json",
+      "size_bytes": 123839,
+      "sha256": "e66a54426fd406fccb0b7e42a8de9464880e7d7e295d86d51090185911c27f29"
+    },
+    "example_explanation": {
+      "path": "artifacts/metadata/shap_example_explanation.json",
+      "file_name": "shap_example_explanation.json",
+      "format": ".json",
+      "size_bytes": 11637,
+      "sha256": "2b31fc7cbb6277400b94422f0985582e8a4c43fc309ee0be32905696d1e143bd"
+    },
+    "reload_test_inputs": {
+      "path": "artifacts/metadata/shap_reload_test_inputs.json",
+      "file_name": "shap_reload_test_inputs.json",
+      "format": ".json",
+      "size_bytes": 135427,
+      "sha256": "138efdefd9d9fece816e84440f52ecd82d1f7fd8bcc057b5a627f62bfa94c962"
+    },
+    "explainability_configuration": {
+      "path": "artifacts/metadata/shap_explainability_config.json",
+      "file_name": "shap_explainability_config.json",
+      "format": ".json",
+      "size_bytes": 6875,
+      "sha256": "241ccbaafcca7cea74f09e70e08f062a44cac44d92e7483c86c42e8aa46f015d"
+    },
+    "explainability_metadata": {
+      "path": "artifacts/metadata/shap_explainability_metadata.json",
+      "file_name": "shap_explainability_metadata.json",
+      "format": ".json",
+      "size_bytes": 5500,
+      "sha256": "7726a4ec33ada14544a95bce3a84ba0a6cc1a4337f705e0c16aa9737b33f6036"
+    }
+  },
+  "model_dependencies": {
+    "dependency_001": {
+      "path": "artifacts/models/selected_model.joblib",
+      "file_name": "selected_model.joblib",
+      "format": ".joblib",
+      "size_bytes": 364387,
+      "sha256": "345772b2ea30a244fb7479cbf1905c2a842ed1d566d98f64b35b05aed689df67"
+    },
+    "dependency_002": {
+      "path": "artifacts/preprocessors/preprocessor.joblib",
+      "file_name": "preprocessor.joblib",
+      "format": ".joblib",
+      "size_bytes": 2183,
+      "sha256": "2076045077bf0c6acba0fdfe016ef7db2437f180b840e0c8ed565dc073207010"
+    },
+    "dependency_003": {
+      "path": "artifacts/preprocessors/label_encoder.joblib",
+      "file_name": "label_encoder.joblib",
+      "format": ".joblib",
+      "size_bytes": 422,
+      "sha256": "239f14d9198b058cca72256822ed3e1ed519d4b813ec4f6b86e2b9d3e75c9941"
+    },
+    "dependency_004": {
+      "path": "artifacts/calibration/selected_calibrator.pkl",
+      "file_name": "selected_calibrator.pkl",
+      "format": ".pkl",
+      "size_bytes": 7307,
+      "sha256": "29ceff40e5c21e449e5051c09e0f8217d46e158d356ebd19cd79b0eed6efe247"
+    },
+    "dependency_005": {
+      "path": "artifacts/calibration/calibration_config.json",
+      "file_name": "calibration_config.json",
+      "format": ".json",
+      "size_bytes": 1226,
+      "sha256": "72ce602e64c173b2b2809f6a4693c11517c9acd7490e401c183fb5c791797269"
+    },
+    "dependency_006": {
+      "path": "artifacts/calibration/confidence_policy.json",
+      "file_name": "confidence_policy.json",
+      "format": ".json",
+      "size_bytes": 3600,
+      "sha256": "ececa227ca3f2251944b5806af8d136637f8dd63fe3ffd11af4ef185503b4966"
+    },
+    "dependency_007": {
+      "path": "artifacts/metadata/feature_metadata.json",
+      "file_name": "feature_metadata.json",
+      "format": ".json",
+      "size_bytes": 4929,
+      "sha256": "4d1b38afa3e44c421c0e2ded10a2580c2a3ef1466dda61508ef25d24882d8ee0"
+    },
+    "dependency_008": {
+      "path": "artifacts/metadata/label_mapping.json",
+      "file_name": "label_mapping.json",
+      "format": ".json",
+      "size_bytes": 786,
+      "sha256": "7d346d065b692164327f31f3c7f8912fb9f87cdcd3dc57b0314a683b20028090"
+    },
+    "dependency_009": {
+      "path": "artifacts/metadata/split_metadata.json",
+      "file_name": "split_metadata.json",
+      "format": ".json",
+      "size_bytes": 1401,
+      "sha256": "167c010f1c70c559123c79307652ffdc8c4d72071f9f3731e3b792c794469c5f"
+    },
+    "dependency_010": {
+      "path": "artifacts/metadata/selected_model_metadata.json",
+      "file_name": "selected_model_metadata.json",
+      "format": ".json",
+      "size_bytes": 3311,
+      "sha256": "1283e138176477986acc7e2788f5473a6ffa778a2378bb44f87aade1ed1fdc3c"
+    },
+    "dependency_011": {
+      "path": "artifacts/metadata/model_selection_metadata.json",
+      "file_name": "model_selection_metadata.json",
+      "format": ".json",
+      "size_bytes": 6928,
+      "sha256": "47119f8936b894383596a8d18c5f110d344c06ee4f6aed92a779be4d1d471905"
+    },
+    "dependency_012": {
+      "path": "artifacts/metadata/model_training_config.json",
+      "file_name": "model_training_config.json",
+      "format": ".json",
+      "size_bytes": 7360,
+      "sha256": "156c60a5bf37e8c043b620d3ea8154183c917e2f19645c06bf18f1d6bc4333c3"
+    },
+    "dependency_013": {
+      "path": "artifacts/metadata/calibration_metadata.json",
+      "file_name": "calibration_metadata.json",
+      "format": ".json",
+      "size_bytes": 4750,
+      "sha256": "7f9993e05c599f391d604ea8c49acc0fee582a0de1001c3f5acd70a384e3464a"
+    },
+    "dependency_014": {
+      "path": "artifacts/metadata/calibration_artifact_manifest.json",
+      "file_name": "calibration_artifact_manifest.json",
+      "format": ".json",
+      "size_bytes": 19592,
+      "sha256": "0049dae75c22cad68de9e9b2416b4e35164214a7195e9e872c4eb8b77852659f"
+    },
+    "dependency_015": {
+      "path": "artifacts/metadata/evaluation_config.json",
+      "file_name": "evaluation_config.json",
+      "format": ".json",
+      "size_bytes": 5036,
+      "sha256": "db250751d2496e217a83160e058466767cdb9c8d109f4b9dfec39c28670d2e3f"
+    },
+    "dependency_016": {
+      "path": "artifacts/metadata/evaluation_metadata.json",
+      "file_name": "evaluation_metadata.json",
+      "format": ".json",
+      "size_bytes": 5354,
+      "sha256": "be6b1311a767568a82f13e589bac150039b52305014d7b62e204b9c3f7939ed1"
+    },
+    "dependency_017": {
+      "path": "artifacts/metadata/evaluation_artifact_manifest.json",
+      "file_name": "evaluation_artifact_manifest.json",
+      "format": ".json",
+      "size_bytes": 20020,
+      "sha256": "c6c3887e60b2b73fb77380547aee6a37d091e49cb4c79d00f800321d876a99c9"
+    },
+    "dependency_018": {
+      "path": "artifacts/metadata/notebook_03_summary.json",
+      "file_name": "notebook_03_summary.json",
+      "format": ".json",
+      "size_bytes": 1910,
+      "sha256": "7dfc62b323d0ba1b226d16fa0a94d1a2e6216acdfa5886e22b1e376e47bcac77"
+    },
+    "dependency_019": {
+      "path": "artifacts/metadata/notebook_06_summary.json",
+      "file_name": "notebook_06_summary.json",
+      "format": ".json",
+      "size_bytes": 2587,
+      "sha256": "7d6ad004b21a5405a4936c8be0126d257ab233c1eb0839003dd21a2dd1aaf738"
+    },
+    "dependency_020": {
+      "path": "artifacts/metadata/notebook_04_summary.json",
+      "file_name": "notebook_04_summary.json",
+      "format": ".json",
+      "size_bytes": 1773,
+      "sha256": "ba40323524688664842568d920862ac5dfb93e6c7b412802b85e1ffe84c1f618"
+    },
+    "dependency_021": {
+      "path": "data/processed/X_train.csv",
+      "file_name": "X_train.csv",
+      "format": ".csv",
+      "size_bytes": 3886457,
+      "sha256": "9ed57ca5ed5d9633536f89a654f9a559ef0a4548855fcc858c32d3b5007c9d1d"
+    },
+    "dependency_022": {
+      "path": "data/processed/y_train.csv",
+      "file_name": "y_train.csv",
+      "format": ".csv",
+      "size_bytes": 22411,
+      "sha256": "bcf37e3297882c9c22657fdf8491b74dbec2b3fa1cf73c4d56479d9cb99d1f41"
+    }
+  },
+  "finalized_at": "2026-11-27T17:16:48.384239+00:00",
+  "artifact_counts": {
+    "binary_artifacts": 3,
+    "analysis_reports": 61,
+    "visualizations": 45,
+    "metadata_files_in_manifest": 6,
+    "original_dependencies": 22
+  }
+}

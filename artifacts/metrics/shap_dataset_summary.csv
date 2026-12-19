@@ -1,0 +1,4 @@
+Dataset,Available Records,Selected Records,Processed Features,Target Classes
+Training Background,11200,100,44,7
+Independent Test,6000,1000,44,7
+Shifted,6000,1000,44,7

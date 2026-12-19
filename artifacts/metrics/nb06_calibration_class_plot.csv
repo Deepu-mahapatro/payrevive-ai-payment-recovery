@@ -1,0 +1,15 @@
+Failure Cause,Dataset,Percentage
+AUTH_TIMEOUT,Fitting Percentage,22.125
+BANK_DOWNTIME,Fitting Percentage,22.1875
+INSUFFICIENT_FUNDS,Fitting Percentage,19.875
+MERCHANT_ERROR,Fitting Percentage,4.375
+NETWORK_TRANSIENT,Fitting Percentage,13.8125
+PERMANENT_DECLINE,Fitting Percentage,10.6875
+WRONG_CREDENTIALS,Fitting Percentage,6.937500000000001
+AUTH_TIMEOUT,Assessment Percentage,19.0
+BANK_DOWNTIME,Assessment Percentage,19.5
+INSUFFICIENT_FUNDS,Assessment Percentage,23.625
+MERCHANT_ERROR,Assessment Percentage,5.625
+NETWORK_TRANSIENT,Assessment Percentage,13.25
+PERMANENT_DECLINE,Assessment Percentage,11.5
+WRONG_CREDENTIALS,Assessment Percentage,7.5

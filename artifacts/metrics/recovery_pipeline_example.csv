@@ -1,0 +1,11 @@
+Property,Value
+Decision ID,RECOVERY-EXAMPLE-001
+Decision Status,RECOVERY_RECOMMENDED
+Selected Action,REQUEST_REAUTHENTICATION
+Selection Method,CONTEXT_AWARE_ENHANCED_THOMPSON_SAMPLING
+Eligible Actions,"['NOTIFY_CUSTOMER', 'REQUEST_REAUTHENTICATION']"
+Posterior Mean,0.5
+Learning Allowed,True
+Execution Authorized,False
+Automatic Payment Retry Allowed,False
+Latency (ms),0.22105600010036142

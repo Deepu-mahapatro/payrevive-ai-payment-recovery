@@ -1,0 +1,6 @@
+Fold,Training Records,Validation Records,Training Groups,Validation Groups,Group Overlap,Training Classes,Validation Classes,Status
+1,8800,2400,22,6,0,7,7,PASSED
+2,8800,2400,22,6,0,7,7,PASSED
+3,8800,2400,22,6,0,7,7,PASSED
+4,9200,2000,23,5,0,7,7,PASSED
+5,9200,2000,23,5,0,7,7,PASSED

@@ -1,0 +1,22 @@
+Feature,Risk,Reason,Decision
+error_source,REVIEW,Must be observed gateway information,RETAIN PROVISIONALLY
+error_step,REVIEW,Must be observed gateway information,RETAIN PROVISIONALLY
+error_reason,REVIEW,Must be observed gateway information,RETAIN PROVISIONALLY
+payment_method,LOW,Expected to be available at prediction time,RETAIN PROVISIONALLY
+amount_bucket,LOW,Expected to be available at prediction time,RETAIN PROVISIONALLY
+hour_of_day,LOW,Expected to be available at prediction time,RETAIN PROVISIONALLY
+day_of_week,LOW,Expected to be available at prediction time,RETAIN PROVISIONALLY
+bank_success_rate_1h,REVIEW,Requires historical bank events,RETAIN PROVISIONALLY
+bank_failure_count_1h,REVIEW,Requires historical bank events,RETAIN PROVISIONALLY
+method_success_rate_1h,REVIEW,Requires historical payment events,RETAIN PROVISIONALLY
+customer_success_rate_30d,REVIEW,Requires historical customer events,RETAIN PROVISIONALLY
+customer_failure_count_7d,REVIEW,Requires historical customer events,RETAIN PROVISIONALLY
+customer_recovery_response,HIGH,May contain future recovery information,EXCLUDE
+is_month_end,LOW,Expected to be available at prediction time,RETAIN PROVISIONALLY
+is_salary_window,LOW,Expected to be available at prediction time,RETAIN PROVISIONALLY
+is_maintenance_window,REVIEW,Requires known maintenance information,RETAIN PROVISIONALLY
+bank_is_in_downtime,HIGH,May expose hidden simulator state,EXCLUDE
+hour_sin,LOW,Expected to be available at prediction time,RETAIN PROVISIONALLY
+hour_cos,LOW,Expected to be available at prediction time,RETAIN PROVISIONALLY
+day_sin,LOW,Expected to be available at prediction time,RETAIN PROVISIONALLY
+day_cos,LOW,Expected to be available at prediction time,RETAIN PROVISIONALLY

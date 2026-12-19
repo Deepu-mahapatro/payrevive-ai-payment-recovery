@@ -1,0 +1,2 @@
+Model,Training Records,Input Features,Target Classes,Boosting Rounds,Total Trees,Training Time (Seconds),CV Time (Seconds),Status
+Baseline XGBoost,11200,44,7,100,700,2.031541425999876,12.448569835999933,TRAINED

@@ -1,0 +1,2 @@
+Model,Candidate Configurations,CV Folds,Total CV Fits,Best CV Macro F1,Validation Macro F1,Tuning Time (Seconds),Refit Time (Seconds),Status
+Optimized Logistic Regression,10,5,50,0.8097047106181992,0.8219479199993442,29.11588429099993,1.6466255187988281,TRAINED

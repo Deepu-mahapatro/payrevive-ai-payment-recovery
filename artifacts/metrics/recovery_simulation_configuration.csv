@@ -1,0 +1,31 @@
+Property,Value
+simulation_version,1.0.0
+random_state,42
+dataset_path,data/recovery/recovery_outcomes.csv
+dataset_sha256,4224da5987e369ad526039c045bc545f4202e49e2b1366c8758288ad84231fff
+dataset_records,20000
+warmup_records,14047
+evaluation_records,5953
+warmup_proportion,0.7
+evaluation_proportion,0.3
+split_method,PAYMENT_GROUP_SHUFFLE_SPLIT
+temporal_generalization_verified,False
+payment_group_overlap,0
+decision_overlap,0
+context_features,"['predicted_cause', 'payment_method', 'amount', 'diagnosis_confidence', 'bank_success_rate_1h', 'customer_success_rate_30d', 'attempt_number']"
+prohibited_decision_features,"['eligible_actions', 'selected_action', 'outcome_timestamp', 'recovery_success', 'recovered_amount', 'recovery_time_minutes', 'recovery_cost', 'reward']"
+confidence_source,RECORDED_SYNTHETIC_CONFIDENCE_UNVERIFIED
+recorded_confidence_verified,False
+full_diagnosis_features_available,False
+missing_raw_diagnosis_features,"['amount_bucket', 'bank_failure_count_1h', 'customer_failure_count_7d', 'day_of_week', 'error_reason', 'error_source', 'error_step', 'hour_of_day', 'is_maintenance_window', 'is_month_end', 'method_success_rate_1h']"
+logged_action_propensity_available,False
+historical_posterior_initialization_allowed,False
+counterfactual_outcomes_available,False
+evaluation_mode,CONTROLLED_SIMULATION
+outcome_source,EXPLICIT_SIMULATOR_PENDING_STAGE_03
+benchmark_repetitions,10
+benchmark_seeds,"[42, 43, 44, 45, 46, 47, 48, 49, 50, 51]"
+common_random_numbers_required,True
+independent_policy_states_required,True
+evaluation_outcomes_used_for_initialization,False
+automatic_payment_retry_allowed,False

@@ -1,0 +1,5 @@
+index,Threshold,Policy,Accepted Records,Rejected Records,Correct Accepted,Incorrect Accepted,Accepted Accuracy,Coverage,Risk,Minimum Group Records,Worst Group Accuracy
+25,0.8,Confidence + Uncertainty,499,301,477,22,0.9559118236472945,0.62375,0.044088176352705455,247,0.951417004048583
+27,0.85,Confidence + Uncertainty,448,352,434,14,0.96875,0.56,0.03125,223,0.968609865470852
+29,0.9,Confidence + Uncertainty,376,424,369,7,0.9813829787234043,0.47,0.018617021276595702,183,0.9781420765027322
+31,0.95,Confidence + Uncertainty,293,507,291,2,0.9931740614334471,0.36625,0.0068259385665528916,140,0.9928571428571429

@@ -1,0 +1,37 @@
+Dataset,Feature,Feature Type,Primary Metric,Drift Score,KS Statistic,KS P-Value,Unknown Category Rate,Drift Level
+Independent Test,hour_of_day,Numerical,PSI,0.0033510668522586614,0.014773809523809522,0.35770475307020266,,LOW
+Independent Test,day_of_week,Numerical,PSI,0.003485756380051336,0.018017857142857086,0.1562742183095187,,LOW
+Independent Test,bank_success_rate_1h,Numerical,PSI,0.006227069017617342,0.014261904761904809,0.4009140986587384,,LOW
+Independent Test,bank_failure_count_1h,Numerical,PSI,0.0007586048303173972,0.00921428571428573,0.8913039182007174,,LOW
+Independent Test,method_success_rate_1h,Numerical,PSI,0.09230782287608251,0.047851190476190464,3.260263613058497e-08,,LOW
+Independent Test,customer_success_rate_30d,Numerical,PSI,0.001862493980686723,0.0097261904761905,0.849963776985727,,LOW
+Independent Test,customer_failure_count_7d,Numerical,PSI,0.001072410078372599,0.009101190476190402,0.8996049990013658,,LOW
+Independent Test,hour_sin,Numerical,PSI,0.003934930478384512,0.015047619047619087,0.3358752116246113,,LOW
+Independent Test,hour_cos,Numerical,PSI,0.00208863452852863,0.007744047619047623,0.9718304425475937,,LOW
+Independent Test,day_sin,Numerical,PSI,0.0034316307203472248,0.01801785714285714,0.15627421830951638,,LOW
+Independent Test,day_cos,Numerical,PSI,0.002288352397983951,0.016559523809523802,0.2317255429229581,,LOW
+Independent Test,error_source,Categorical,JS Divergence,0.00020681013974525807,,,0.0,LOW
+Independent Test,error_step,Categorical,JS Divergence,0.00016546176804072387,,,0.0,LOW
+Independent Test,error_reason,Categorical,JS Divergence,0.0013433824466883679,,,0.0,LOW
+Independent Test,payment_method,Categorical,JS Divergence,8.981409304427814e-05,,,0.0,LOW
+Independent Test,amount_bucket,Categorical,JS Divergence,9.300697213691917e-05,,,0.0,LOW
+Independent Test,is_month_end,Boolean,JS Divergence,0.00023554191393609697,,,0.0,LOW
+Independent Test,is_maintenance_window,Boolean,JS Divergence,1.7729127673029598e-05,,,0.0,LOW
+Shifted,hour_of_day,Numerical,PSI,0.04776756627015698,0.05920238095238095,2.4046074419582627e-12,,LOW
+Shifted,day_of_week,Numerical,PSI,0.0014267208318395695,0.010964285714285649,0.7311442079144173,,LOW
+Shifted,bank_success_rate_1h,Numerical,PSI,0.8246885151927633,0.36475595238095243,0.0,,HIGH
+Shifted,bank_failure_count_1h,Numerical,PSI,1.4739367983480558,0.5457916666666667,0.0,,HIGH
+Shifted,method_success_rate_1h,Numerical,PSI,0.8676174096779578,0.4200714285714286,0.0,,HIGH
+Shifted,customer_success_rate_30d,Numerical,PSI,0.12371886370900155,0.1252797619047619,6.57717959208791e-54,,MODERATE
+Shifted,customer_failure_count_7d,Numerical,PSI,0.039692963123267304,0.07101785714285713,1.4013574935456118e-17,,LOW
+Shifted,hour_sin,Numerical,PSI,0.03628726546746481,0.03925595238095242,1.144355361255173e-05,,LOW
+Shifted,hour_cos,Numerical,PSI,0.031653423845008896,0.04082738095238092,4.273259145794135e-06,,LOW
+Shifted,day_sin,Numerical,PSI,0.0014664151777229611,0.016833333333333367,0.2157721492445952,,LOW
+Shifted,day_cos,Numerical,PSI,0.0006543128060895925,0.00833333333333336,0.946883626544747,,LOW
+Shifted,error_source,Categorical,JS Divergence,0.002348985151159168,,,0.0,LOW
+Shifted,error_step,Categorical,JS Divergence,0.0009486152310387074,,,0.0,LOW
+Shifted,error_reason,Categorical,JS Divergence,0.0033477314287481044,,,0.0,LOW
+Shifted,payment_method,Categorical,JS Divergence,4.657432858254639e-05,,,0.0,LOW
+Shifted,amount_bucket,Categorical,JS Divergence,0.00022746368466030402,,,0.0,LOW
+Shifted,is_month_end,Boolean,JS Divergence,0.025884080378278187,,,0.0,LOW
+Shifted,is_maintenance_window,Boolean,JS Divergence,5.851445611364293e-05,,,0.0,LOW

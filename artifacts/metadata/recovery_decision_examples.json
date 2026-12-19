@@ -1,0 +1,273 @@
+{
+  "simulation_only": true,
+  "examples": [
+    {
+      "scenario": "HIGH_CONFIDENCE_NETWORK_FAILURE",
+      "payload": {
+        "decision_id": "RELOAD-TEST-001",
+        "policy_version": "1.0.0",
+        "model_version": "1.0.0",
+        "decision_status": "RECOVERY_RECOMMENDED",
+        "selected_action": "NOTIFY_CUSTOMER",
+        "selection_method": "CONTEXT_AWARE_ENHANCED_THOMPSON_SAMPLING",
+        "eligible_actions": [
+          "DELAYED_RETRY",
+          "IMMEDIATE_RETRY",
+          "NOTIFY_CUSTOMER"
+        ],
+        "excluded_actions": {},
+        "context": {
+          "failure_cause": "NETWORK_TRANSIENT",
+          "payment_method": "CARD",
+          "bank_reliability": "HIGH",
+          "customer_reliability": "MEDIUM",
+          "amount_bucket": "MEDIUM",
+          "attempt_bucket": "FIRST"
+        },
+        "context_key": "[\"NETWORK_TRANSIENT\",\"CARD\",\"HIGH\",\"MEDIUM\",\"MEDIUM\",\"FIRST\"]",
+        "sampled_probability": 0.8968029669142108,
+        "posterior_mean": 0.5,
+        "action_scores": [
+          {
+            "action": "NOTIFY_CUSTOMER",
+            "alpha": 1.0,
+            "beta": 1.0,
+            "sampled_probability": 0.8968029669142108,
+            "posterior_mean": 0.5,
+            "observations": 0,
+            "mean_observed_cost": null
+          },
+          {
+            "action": "IMMEDIATE_RETRY",
+            "alpha": 1.0,
+            "beta": 1.0,
+            "sampled_probability": 0.6611679233762598,
+            "posterior_mean": 0.5,
+            "observations": 0,
+            "mean_observed_cost": null
+          },
+          {
+            "action": "DELAYED_RETRY",
+            "alpha": 1.0,
+            "beta": 1.0,
+            "sampled_probability": 0.22145847498048798,
+            "posterior_mean": 0.5,
+            "observations": 0,
+            "mean_observed_cost": null
+          }
+        ],
+        "diagnosis": {
+          "predicted_cause": "NETWORK_TRANSIENT",
+          "confidence": 0.99,
+          "confidence_level": "HIGH",
+          "confidence_verified": true,
+          "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+          "diagnosis_status": "ACCEPTED",
+          "explanation_status": "AVAILABLE",
+          "recovery_policy_allowed": true,
+          "manual_review_required": false,
+          "automatic_payment_retry_allowed": false,
+          "simulation_only": true
+        },
+        "amount": 1000.0,
+        "minimum_delay_minutes": 0,
+        "reason": "Highest sampled probability among eligible actions",
+        "learning_allowed": true,
+        "feedback_expected": true,
+        "simulation_only": true,
+        "automatic_payment_retry_allowed": false,
+        "execution_authorized": false,
+        "latency_ms": 0.18131100000573497
+      }
+    },
+    {
+      "scenario": "LOW_CONFIDENCE_FAILURE",
+      "payload": {
+        "decision_id": "RELOAD-TEST-002",
+        "policy_version": "1.0.0",
+        "model_version": "1.0.0",
+        "decision_status": "MANUAL_REVIEW_REQUIRED",
+        "selected_action": "MANUAL_REVIEW",
+        "selection_method": "SAFETY_ROUTING",
+        "eligible_actions": [
+          "MANUAL_REVIEW"
+        ],
+        "excluded_actions": {},
+        "context": null,
+        "context_key": null,
+        "sampled_probability": null,
+        "posterior_mean": null,
+        "action_scores": [],
+        "diagnosis": {
+          "predicted_cause": "NETWORK_TRANSIENT",
+          "confidence": 0.4,
+          "confidence_level": "LOW",
+          "confidence_verified": true,
+          "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+          "diagnosis_status": "UNCERTAIN",
+          "explanation_status": "AVAILABLE",
+          "recovery_policy_allowed": false,
+          "manual_review_required": true,
+          "automatic_payment_retry_allowed": false,
+          "simulation_only": true
+        },
+        "amount": 1000.0,
+        "reason": "Diagnosis confidence is insufficient",
+        "learning_allowed": false,
+        "feedback_expected": false,
+        "simulation_only": true,
+        "automatic_payment_retry_allowed": false,
+        "execution_authorized": false,
+        "latency_ms": 0.017162999938591383
+      }
+    },
+    {
+      "scenario": "RETRY_NOT_AUTHORIZED",
+      "payload": {
+        "decision_id": "RELOAD-TEST-003",
+        "policy_version": "1.0.0",
+        "model_version": "1.0.0",
+        "decision_status": "RECOVERY_RECOMMENDED",
+        "selected_action": "NOTIFY_CUSTOMER",
+        "selection_method": "CONTEXT_AWARE_ENHANCED_THOMPSON_SAMPLING",
+        "eligible_actions": [
+          "NOTIFY_CUSTOMER"
+        ],
+        "excluded_actions": {
+          "IMMEDIATE_RETRY": [
+            "Retry authorization missing"
+          ],
+          "DELAYED_RETRY": [
+            "Retry authorization missing"
+          ]
+        },
+        "context": {
+          "failure_cause": "NETWORK_TRANSIENT",
+          "payment_method": "CARD",
+          "bank_reliability": "HIGH",
+          "customer_reliability": "MEDIUM",
+          "amount_bucket": "MEDIUM",
+          "attempt_bucket": "FIRST"
+        },
+        "context_key": "[\"NETWORK_TRANSIENT\",\"CARD\",\"HIGH\",\"MEDIUM\",\"MEDIUM\",\"FIRST\"]",
+        "sampled_probability": 0.22145847498048798,
+        "posterior_mean": 0.5,
+        "action_scores": [
+          {
+            "action": "NOTIFY_CUSTOMER",
+            "alpha": 1.0,
+            "beta": 1.0,
+            "sampled_probability": 0.22145847498048798,
+            "posterior_mean": 0.5,
+            "observations": 0,
+            "mean_observed_cost": null
+          }
+        ],
+        "diagnosis": {
+          "predicted_cause": "NETWORK_TRANSIENT",
+          "confidence": 0.99,
+          "confidence_level": "HIGH",
+          "confidence_verified": true,
+          "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+          "diagnosis_status": "ACCEPTED",
+          "explanation_status": "AVAILABLE",
+          "recovery_policy_allowed": true,
+          "manual_review_required": false,
+          "automatic_payment_retry_allowed": false,
+          "simulation_only": true
+        },
+        "amount": 1000.0,
+        "minimum_delay_minutes": 0,
+        "reason": "Highest sampled probability among eligible actions",
+        "learning_allowed": true,
+        "feedback_expected": true,
+        "simulation_only": true,
+        "automatic_payment_retry_allowed": false,
+        "execution_authorized": false,
+        "latency_ms": 0.07035299995550304
+      }
+    },
+    {
+      "scenario": "PERMANENT_DECLINE",
+      "payload": {
+        "decision_id": "RELOAD-TEST-004",
+        "policy_version": "1.0.0",
+        "model_version": "1.0.0",
+        "decision_status": "PERMANENT_FAILURE",
+        "selected_action": "STOP_RETRY",
+        "selection_method": "SAFETY_ROUTING",
+        "eligible_actions": [
+          "STOP_RETRY"
+        ],
+        "excluded_actions": {},
+        "context": null,
+        "context_key": null,
+        "sampled_probability": null,
+        "posterior_mean": null,
+        "action_scores": [],
+        "diagnosis": {
+          "predicted_cause": "PERMANENT_DECLINE",
+          "confidence": 0.99,
+          "confidence_level": "HIGH",
+          "confidence_verified": true,
+          "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+          "diagnosis_status": "ACCEPTED",
+          "explanation_status": "AVAILABLE",
+          "recovery_policy_allowed": true,
+          "manual_review_required": false,
+          "automatic_payment_retry_allowed": false,
+          "simulation_only": true
+        },
+        "amount": 1000.0,
+        "reason": "Permanent decline must not be retried",
+        "learning_allowed": false,
+        "feedback_expected": false,
+        "simulation_only": true,
+        "automatic_payment_retry_allowed": false,
+        "execution_authorized": false,
+        "latency_ms": 0.012158000117779011
+      }
+    },
+    {
+      "scenario": "ALREADY_RECOVERED_PAYMENT",
+      "payload": {
+        "decision_id": "RELOAD-TEST-005",
+        "policy_version": "1.0.0",
+        "model_version": "1.0.0",
+        "decision_status": "TERMINAL_PAYMENT",
+        "selected_action": "STOP_RETRY",
+        "selection_method": "SAFETY_ROUTING",
+        "eligible_actions": [
+          "STOP_RETRY"
+        ],
+        "excluded_actions": {},
+        "context": null,
+        "context_key": null,
+        "sampled_probability": null,
+        "posterior_mean": null,
+        "action_scores": [],
+        "diagnosis": {
+          "predicted_cause": "NETWORK_TRANSIENT",
+          "confidence": 0.99,
+          "confidence_level": "HIGH",
+          "confidence_verified": true,
+          "confidence_source": "SYNTHETIC_SIMULATION_FIXTURE",
+          "diagnosis_status": "ACCEPTED",
+          "explanation_status": "AVAILABLE",
+          "recovery_policy_allowed": true,
+          "manual_review_required": false,
+          "automatic_payment_retry_allowed": false,
+          "simulation_only": true
+        },
+        "amount": 1000.0,
+        "reason": "Payment is already in a terminal state",
+        "learning_allowed": false,
+        "feedback_expected": false,
+        "simulation_only": true,
+        "automatic_payment_retry_allowed": false,
+        "execution_authorized": false,
+        "latency_ms": 0.00939200003813312
+      }
+    }
+  ]
+}

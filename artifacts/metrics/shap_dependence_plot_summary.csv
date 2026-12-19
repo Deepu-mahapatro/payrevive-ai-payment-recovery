@@ -1,0 +1,5 @@
+Feature,Explained Class,Records,Plot Name
+customer_success_rate_30d,PERMANENT_DECLINE,1000,dependence_customer_success_rate_30d
+customer_failure_count_7d,AUTH_TIMEOUT,1000,dependence_customer_failure_count_7d
+bank_success_rate_1h,BANK_DOWNTIME,1000,dependence_bank_success_rate_1h
+hour_of_day,MERCHANT_ERROR,1000,dependence_hour_of_day

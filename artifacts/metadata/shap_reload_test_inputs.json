@@ -1,0 +1,3038 @@
+[
+  {
+    "sample_position": 674,
+    "payment_features": {
+      "error_source": "customer",
+      "error_step": "payment_authentication",
+      "error_reason": "authentication_failed",
+      "payment_method": "card",
+      "amount_bucket": "small",
+      "hour_of_day": 17,
+      "day_of_week": 0,
+      "bank_success_rate_1h": 0.8067,
+      "bank_failure_count_1h": 1,
+      "method_success_rate_1h": 0.7513,
+      "customer_success_rate_30d": 0.995,
+      "customer_failure_count_7d": 0,
+      "is_month_end": true,
+      "is_maintenance_window": false
+    },
+    "expected_payload": {
+      "model_version": "1.0.0",
+      "calibration_method": "Sigmoid",
+      "predicted_cause": "AUTH_TIMEOUT",
+      "original_predicted_cause": "AUTH_TIMEOUT",
+      "prediction_changed_by_calibration": false,
+      "confidence": 0.9992964605355804,
+      "confidence_level": "HIGH",
+      "normalized_entropy": 0.0034151821225533716,
+      "probability_margin": 0.9988988077040633,
+      "probabilities": {
+        "AUTH_TIMEOUT": 0.9992964605355804,
+        "BANK_DOWNTIME": 3.180031552854733e-05,
+        "INSUFFICIENT_FUNDS": 0.00016229639096064505,
+        "MERCHANT_ERROR": 5.686328216267459e-06,
+        "NETWORK_TRANSIENT": 0.00039765283151711983,
+        "PERMANENT_DECLINE": 1.5190403453604969e-05,
+        "WRONG_CREDENTIALS": 9.091319474333049e-05
+      },
+      "diagnosis_status": "ACCEPTED",
+      "explanation_status": "AVAILABLE",
+      "fallback_reason": null,
+      "next_step": "RECOVERY_POLICY_EVALUATION",
+      "recovery_policy_allowed": true,
+      "automatic_payment_retry_allowed": false,
+      "manual_review_required": false,
+      "explanation": {
+        "method": "SHAP",
+        "explained_class": "AUTH_TIMEOUT",
+        "output_space": "Raw Class Margin",
+        "baseline_score": -1.9707355957216866,
+        "original_model_score": 5.412515640258789,
+        "reconstructed_score": 5.412511815063776,
+        "additivity_error": 3.825195013185123e-06,
+        "top_features": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "authentication_failed",
+            "shap_value": 3.541419972523291,
+            "absolute_contribution": 3.541419972523291,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (authentication_failed) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_authentication",
+            "shap_value": 1.5311205845390212,
+            "absolute_contribution": 1.5311205845390212,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_authentication) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.995,
+            "shap_value": 1.0319251537474339,
+            "absolute_contribution": 1.0319251537474339,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.995) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 0.0,
+            "shap_value": 0.813216658493966,
+            "absolute_contribution": 0.813216658493966,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (0.0) increased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "card",
+            "shap_value": 0.23406713639793453,
+            "absolute_contribution": 0.23406713639793453,
+            "direction": "SUPPORTS",
+            "description": "Payment method (card) increased the explained model class score."
+          }
+        ],
+        "supporting_features": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "authentication_failed",
+            "shap_value": 3.541419972523291,
+            "absolute_contribution": 3.541419972523291,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (authentication_failed) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_authentication",
+            "shap_value": 1.5311205845390212,
+            "absolute_contribution": 1.5311205845390212,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_authentication) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.995,
+            "shap_value": 1.0319251537474339,
+            "absolute_contribution": 1.0319251537474339,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.995) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 0.0,
+            "shap_value": 0.813216658493966,
+            "absolute_contribution": 0.813216658493966,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (0.0) increased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "card",
+            "shap_value": 0.23406713639793453,
+            "absolute_contribution": 0.23406713639793453,
+            "direction": "SUPPORTS",
+            "description": "Payment method (card) increased the explained model class score."
+          }
+        ],
+        "opposing_features": [
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.8067,
+            "shap_value": -0.17723431961552705,
+            "absolute_contribution": 0.17723431961552705,
+            "direction": "OPPOSES",
+            "description": "Bank success rate during the last hour (0.8067) decreased the explained model class score."
+          },
+          {
+            "feature": "day_of_week",
+            "display_name": "Day of the week",
+            "feature_value": 0.0,
+            "shap_value": -0.017638639877550304,
+            "absolute_contribution": 0.017638639877550304,
+            "direction": "OPPOSES",
+            "description": "Day of the week (0.0) decreased the explained model class score."
+          }
+        ],
+        "all_feature_contributions": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "authentication_failed",
+            "shap_value": 3.541419972523291,
+            "absolute_contribution": 3.541419972523291,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (authentication_failed) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_authentication",
+            "shap_value": 1.5311205845390212,
+            "absolute_contribution": 1.5311205845390212,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_authentication) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.995,
+            "shap_value": 1.0319251537474339,
+            "absolute_contribution": 1.0319251537474339,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.995) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 0.0,
+            "shap_value": 0.813216658493966,
+            "absolute_contribution": 0.813216658493966,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (0.0) increased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "card",
+            "shap_value": 0.23406713639793453,
+            "absolute_contribution": 0.23406713639793453,
+            "direction": "SUPPORTS",
+            "description": "Payment method (card) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "customer",
+            "shap_value": 0.21331908811698666,
+            "absolute_contribution": 0.21331908811698666,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (customer) increased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.8067,
+            "shap_value": -0.17723431961552705,
+            "absolute_contribution": 0.17723431961552705,
+            "direction": "OPPOSES",
+            "description": "Bank success rate during the last hour (0.8067) decreased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 17.0,
+            "shap_value": 0.10291913478984498,
+            "absolute_contribution": 0.10291913478984498,
+            "direction": "SUPPORTS",
+            "description": "Payment hour (17.0) increased the explained model class score."
+          },
+          {
+            "feature": "method_success_rate_1h",
+            "display_name": "Payment method success rate",
+            "feature_value": 0.7513,
+            "shap_value": 0.09534392363275401,
+            "absolute_contribution": 0.09534392363275401,
+            "direction": "SUPPORTS",
+            "description": "Payment method success rate (0.7513) increased the explained model class score."
+          },
+          {
+            "feature": "day_of_week",
+            "display_name": "Day of the week",
+            "feature_value": 0.0,
+            "shap_value": -0.017638639877550304,
+            "absolute_contribution": 0.017638639877550304,
+            "direction": "OPPOSES",
+            "description": "Day of the week (0.0) decreased the explained model class score."
+          },
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "small",
+            "shap_value": 0.014788718037307262,
+            "absolute_contribution": 0.014788718037307262,
+            "direction": "SUPPORTS",
+            "description": "Payment amount category (small) increased the explained model class score."
+          },
+          {
+            "feature": "bank_failure_count_1h",
+            "display_name": "Bank failures during the last hour",
+            "feature_value": 1.0,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Bank failures during the last hour (1.0) had negligible contribution."
+          },
+          {
+            "feature": "is_month_end",
+            "display_name": "Month-end payment",
+            "feature_value": true,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Month-end payment (True) had negligible contribution."
+          },
+          {
+            "feature": "is_maintenance_window",
+            "display_name": "Scheduled maintenance window",
+            "feature_value": false,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Scheduled maintenance window (False) had negligible contribution."
+          }
+        ],
+        "summary": "The model predicts AUTH_TIMEOUT with calibrated confidence of 99.93%. The largest supporting contribution comes from Payment error reason. The largest opposing contribution comes from Bank success rate during the last hour. ",
+        "limitation": "SHAP explains original model class scores, not calibrated probability changes or causal relationships."
+      },
+      "latency_ms": 139.07100400001582
+    }
+  },
+  {
+    "sample_position": 774,
+    "payment_features": {
+      "error_source": "razorpay",
+      "error_step": "payment_processing",
+      "error_reason": "gateway_technical_error",
+      "payment_method": "card",
+      "amount_bucket": "micro",
+      "hour_of_day": 3,
+      "day_of_week": 5,
+      "bank_success_rate_1h": 0.02,
+      "bank_failure_count_1h": 6,
+      "method_success_rate_1h": 0.5728,
+      "customer_success_rate_30d": 0.9743180213906292,
+      "customer_failure_count_7d": 0,
+      "is_month_end": true,
+      "is_maintenance_window": true
+    },
+    "expected_payload": {
+      "model_version": "1.0.0",
+      "calibration_method": "Sigmoid",
+      "predicted_cause": "BANK_DOWNTIME",
+      "original_predicted_cause": "BANK_DOWNTIME",
+      "prediction_changed_by_calibration": false,
+      "confidence": 0.9983206549177728,
+      "confidence_level": "HIGH",
+      "normalized_entropy": 0.006771598390824418,
+      "probability_margin": 0.9969053042599708,
+      "probabilities": {
+        "AUTH_TIMEOUT": 1.2919489897699777e-06,
+        "BANK_DOWNTIME": 0.9983206549177728,
+        "INSUFFICIENT_FUNDS": 1.4662125727174887e-06,
+        "MERCHANT_ERROR": 0.0002574797174491826,
+        "NETWORK_TRANSIENT": 0.001415350657801927,
+        "PERMANENT_DECLINE": 3.154471760240931e-06,
+        "WRONG_CREDENTIALS": 6.020736531600204e-07
+      },
+      "diagnosis_status": "ACCEPTED",
+      "explanation_status": "AVAILABLE",
+      "fallback_reason": null,
+      "next_step": "RECOVERY_POLICY_EVALUATION",
+      "recovery_policy_allowed": true,
+      "automatic_payment_retry_allowed": false,
+      "manual_review_required": false,
+      "explanation": {
+        "method": "SHAP",
+        "explained_class": "BANK_DOWNTIME",
+        "output_space": "Raw Class Margin",
+        "baseline_score": -1.4214234165307238,
+        "original_model_score": 5.611147880554199,
+        "reconstructed_score": 5.611150151994063,
+        "additivity_error": 2.271439863754665e-06,
+        "top_features": [
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.02,
+            "shap_value": 2.7280063136222816,
+            "absolute_contribution": 2.7280063136222816,
+            "direction": "SUPPORTS",
+            "description": "Bank success rate during the last hour (0.02) increased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 3.0,
+            "shap_value": 1.7464622845943087,
+            "absolute_contribution": 1.7464622845943087,
+            "direction": "SUPPORTS",
+            "description": "Payment hour (3.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "gateway_technical_error",
+            "shap_value": 1.3887537709262687,
+            "absolute_contribution": 1.3887537709262687,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (gateway_technical_error) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "razorpay",
+            "shap_value": 0.5075659488677048,
+            "absolute_contribution": 0.5075659488677048,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (razorpay) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.9743180213906292,
+            "shap_value": 0.3646266048413236,
+            "absolute_contribution": 0.3646266048413236,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.9743180213906292) increased the explained model class score."
+          }
+        ],
+        "supporting_features": [
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.02,
+            "shap_value": 2.7280063136222816,
+            "absolute_contribution": 2.7280063136222816,
+            "direction": "SUPPORTS",
+            "description": "Bank success rate during the last hour (0.02) increased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 3.0,
+            "shap_value": 1.7464622845943087,
+            "absolute_contribution": 1.7464622845943087,
+            "direction": "SUPPORTS",
+            "description": "Payment hour (3.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "gateway_technical_error",
+            "shap_value": 1.3887537709262687,
+            "absolute_contribution": 1.3887537709262687,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (gateway_technical_error) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "razorpay",
+            "shap_value": 0.5075659488677048,
+            "absolute_contribution": 0.5075659488677048,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (razorpay) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.9743180213906292,
+            "shap_value": 0.3646266048413236,
+            "absolute_contribution": 0.3646266048413236,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.9743180213906292) increased the explained model class score."
+          }
+        ],
+        "opposing_features": [
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "card",
+            "shap_value": -0.05197035262477584,
+            "absolute_contribution": 0.05197035262477584,
+            "direction": "OPPOSES",
+            "description": "Payment method (card) decreased the explained model class score."
+          },
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "micro",
+            "shap_value": -0.014934433742891997,
+            "absolute_contribution": 0.014934433742891997,
+            "direction": "OPPOSES",
+            "description": "Payment amount category (micro) decreased the explained model class score."
+          },
+          {
+            "feature": "is_month_end",
+            "display_name": "Month-end payment",
+            "feature_value": true,
+            "shap_value": -0.0001707078528124839,
+            "absolute_contribution": 0.0001707078528124839,
+            "direction": "OPPOSES",
+            "description": "Month-end payment (True) decreased the explained model class score."
+          }
+        ],
+        "all_feature_contributions": [
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.02,
+            "shap_value": 2.7280063136222816,
+            "absolute_contribution": 2.7280063136222816,
+            "direction": "SUPPORTS",
+            "description": "Bank success rate during the last hour (0.02) increased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 3.0,
+            "shap_value": 1.7464622845943087,
+            "absolute_contribution": 1.7464622845943087,
+            "direction": "SUPPORTS",
+            "description": "Payment hour (3.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "gateway_technical_error",
+            "shap_value": 1.3887537709262687,
+            "absolute_contribution": 1.3887537709262687,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (gateway_technical_error) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "razorpay",
+            "shap_value": 0.5075659488677048,
+            "absolute_contribution": 0.5075659488677048,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (razorpay) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.9743180213906292,
+            "shap_value": 0.3646266048413236,
+            "absolute_contribution": 0.3646266048413236,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.9743180213906292) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 0.0,
+            "shap_value": 0.22167250699189026,
+            "absolute_contribution": 0.22167250699189026,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (0.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_processing",
+            "shap_value": 0.11246776629472154,
+            "absolute_contribution": 0.11246776629472154,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_processing) increased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "card",
+            "shap_value": -0.05197035262477584,
+            "absolute_contribution": 0.05197035262477584,
+            "direction": "OPPOSES",
+            "description": "Payment method (card) decreased the explained model class score."
+          },
+          {
+            "feature": "method_success_rate_1h",
+            "display_name": "Payment method success rate",
+            "feature_value": 0.5728,
+            "shap_value": 0.01596372259693453,
+            "absolute_contribution": 0.01596372259693453,
+            "direction": "SUPPORTS",
+            "description": "Payment method success rate (0.5728) increased the explained model class score."
+          },
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "micro",
+            "shap_value": -0.014934433742891997,
+            "absolute_contribution": 0.014934433742891997,
+            "direction": "OPPOSES",
+            "description": "Payment amount category (micro) decreased the explained model class score."
+          },
+          {
+            "feature": "day_of_week",
+            "display_name": "Day of the week",
+            "feature_value": 5.0,
+            "shap_value": 0.00796877981396392,
+            "absolute_contribution": 0.00796877981396392,
+            "direction": "SUPPORTS",
+            "description": "Day of the week (5.0) increased the explained model class score."
+          },
+          {
+            "feature": "bank_failure_count_1h",
+            "display_name": "Bank failures during the last hour",
+            "feature_value": 6.0,
+            "shap_value": 0.006161364195868373,
+            "absolute_contribution": 0.006161364195868373,
+            "direction": "SUPPORTS",
+            "description": "Bank failures during the last hour (6.0) increased the explained model class score."
+          },
+          {
+            "feature": "is_month_end",
+            "display_name": "Month-end payment",
+            "feature_value": true,
+            "shap_value": -0.0001707078528124839,
+            "absolute_contribution": 0.0001707078528124839,
+            "direction": "OPPOSES",
+            "description": "Month-end payment (True) decreased the explained model class score."
+          },
+          {
+            "feature": "is_maintenance_window",
+            "display_name": "Scheduled maintenance window",
+            "feature_value": true,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Scheduled maintenance window (True) had negligible contribution."
+          }
+        ],
+        "summary": "The model predicts BANK_DOWNTIME with calibrated confidence of 99.83%. The largest supporting contribution comes from Bank success rate during the last hour. The largest opposing contribution comes from Payment method. ",
+        "limitation": "SHAP explains original model class scores, not calibrated probability changes or causal relationships."
+      },
+      "latency_ms": 149.8376740000822
+    }
+  },
+  {
+    "sample_position": 29,
+    "payment_features": {
+      "error_source": "customer",
+      "error_step": "payment_processing",
+      "error_reason": "insufficient_funds",
+      "payment_method": "upi",
+      "amount_bucket": "small",
+      "hour_of_day": 18,
+      "day_of_week": 3,
+      "bank_success_rate_1h": 0.8067,
+      "bank_failure_count_1h": 1,
+      "method_success_rate_1h": 0.6001,
+      "customer_success_rate_30d": 0.8903006254357743,
+      "customer_failure_count_7d": 3,
+      "is_month_end": true,
+      "is_maintenance_window": false
+    },
+    "expected_payload": {
+      "model_version": "1.0.0",
+      "calibration_method": "Sigmoid",
+      "predicted_cause": "INSUFFICIENT_FUNDS",
+      "original_predicted_cause": "INSUFFICIENT_FUNDS",
+      "prediction_changed_by_calibration": false,
+      "confidence": 0.9995087696382404,
+      "confidence_level": "HIGH",
+      "normalized_entropy": 0.002501322910900149,
+      "probability_margin": 0.9992691913503972,
+      "probabilities": {
+        "AUTH_TIMEOUT": 4.447887026158714e-06,
+        "BANK_DOWNTIME": 4.771295552926265e-05,
+        "INSUFFICIENT_FUNDS": 0.9995087696382404,
+        "MERCHANT_ERROR": 9.522389152195724e-05,
+        "NETWORK_TRANSIENT": 0.00010179094136099659,
+        "PERMANENT_DECLINE": 0.0002395782878432656,
+        "WRONG_CREDENTIALS": 2.476398477840522e-06
+      },
+      "diagnosis_status": "ACCEPTED",
+      "explanation_status": "AVAILABLE",
+      "fallback_reason": null,
+      "next_step": "RECOVERY_POLICY_EVALUATION",
+      "recovery_policy_allowed": true,
+      "automatic_payment_retry_allowed": false,
+      "manual_review_required": false,
+      "explanation": {
+        "method": "SHAP",
+        "explained_class": "INSUFFICIENT_FUNDS",
+        "output_space": "Raw Class Margin",
+        "baseline_score": -1.8661751034048217,
+        "original_model_score": 5.288137912750244,
+        "reconstructed_score": 5.288138918414624,
+        "additivity_error": 1.005664380215876e-06,
+        "top_features": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "insufficient_funds",
+            "shap_value": 4.261760371082928,
+            "absolute_contribution": 4.261760371082928,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (insufficient_funds) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_processing",
+            "shap_value": 1.1466538431670052,
+            "absolute_contribution": 1.1466538431670052,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_processing) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "customer",
+            "shap_value": 0.563569482464809,
+            "absolute_contribution": 0.563569482464809,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (customer) increased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "upi",
+            "shap_value": 0.32381312510202404,
+            "absolute_contribution": 0.32381312510202404,
+            "direction": "SUPPORTS",
+            "description": "Payment method (upi) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 3.0,
+            "shap_value": 0.28657803156180306,
+            "absolute_contribution": 0.28657803156180306,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (3.0) increased the explained model class score."
+          }
+        ],
+        "supporting_features": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "insufficient_funds",
+            "shap_value": 4.261760371082928,
+            "absolute_contribution": 4.261760371082928,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (insufficient_funds) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_processing",
+            "shap_value": 1.1466538431670052,
+            "absolute_contribution": 1.1466538431670052,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_processing) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "customer",
+            "shap_value": 0.563569482464809,
+            "absolute_contribution": 0.563569482464809,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (customer) increased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "upi",
+            "shap_value": 0.32381312510202404,
+            "absolute_contribution": 0.32381312510202404,
+            "direction": "SUPPORTS",
+            "description": "Payment method (upi) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 3.0,
+            "shap_value": 0.28657803156180306,
+            "absolute_contribution": 0.28657803156180306,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (3.0) increased the explained model class score."
+          }
+        ],
+        "opposing_features": [
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 18.0,
+            "shap_value": -0.020664055172819645,
+            "absolute_contribution": 0.020664055172819645,
+            "direction": "OPPOSES",
+            "description": "Payment hour (18.0) decreased the explained model class score."
+          }
+        ],
+        "all_feature_contributions": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "insufficient_funds",
+            "shap_value": 4.261760371082928,
+            "absolute_contribution": 4.261760371082928,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (insufficient_funds) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_processing",
+            "shap_value": 1.1466538431670052,
+            "absolute_contribution": 1.1466538431670052,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_processing) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "customer",
+            "shap_value": 0.563569482464809,
+            "absolute_contribution": 0.563569482464809,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (customer) increased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "upi",
+            "shap_value": 0.32381312510202404,
+            "absolute_contribution": 0.32381312510202404,
+            "direction": "SUPPORTS",
+            "description": "Payment method (upi) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 3.0,
+            "shap_value": 0.28657803156180306,
+            "absolute_contribution": 0.28657803156180306,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (3.0) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.8903006254357743,
+            "shap_value": 0.2600408334983513,
+            "absolute_contribution": 0.2600408334983513,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.8903006254357743) increased the explained model class score."
+          },
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "small",
+            "shap_value": 0.25425818292307667,
+            "absolute_contribution": 0.25425818292307667,
+            "direction": "SUPPORTS",
+            "description": "Payment amount category (small) increased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.8067,
+            "shap_value": 0.05348579306853935,
+            "absolute_contribution": 0.05348579306853935,
+            "direction": "SUPPORTS",
+            "description": "Bank success rate during the last hour (0.8067) increased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 18.0,
+            "shap_value": -0.020664055172819645,
+            "absolute_contribution": 0.020664055172819645,
+            "direction": "OPPOSES",
+            "description": "Payment hour (18.0) decreased the explained model class score."
+          },
+          {
+            "feature": "day_of_week",
+            "display_name": "Day of the week",
+            "feature_value": 3.0,
+            "shap_value": 0.016201913962140678,
+            "absolute_contribution": 0.016201913962140678,
+            "direction": "SUPPORTS",
+            "description": "Day of the week (3.0) increased the explained model class score."
+          },
+          {
+            "feature": "method_success_rate_1h",
+            "display_name": "Payment method success rate",
+            "feature_value": 0.6001,
+            "shap_value": 0.008616500161588192,
+            "absolute_contribution": 0.008616500161588192,
+            "direction": "SUPPORTS",
+            "description": "Payment method success rate (0.6001) increased the explained model class score."
+          },
+          {
+            "feature": "bank_failure_count_1h",
+            "display_name": "Bank failures during the last hour",
+            "feature_value": 1.0,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Bank failures during the last hour (1.0) had negligible contribution."
+          },
+          {
+            "feature": "is_month_end",
+            "display_name": "Month-end payment",
+            "feature_value": true,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Month-end payment (True) had negligible contribution."
+          },
+          {
+            "feature": "is_maintenance_window",
+            "display_name": "Scheduled maintenance window",
+            "feature_value": false,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Scheduled maintenance window (False) had negligible contribution."
+          }
+        ],
+        "summary": "The model predicts INSUFFICIENT_FUNDS with calibrated confidence of 99.95%. The largest supporting contribution comes from Payment error reason. The largest opposing contribution comes from Payment hour. ",
+        "limitation": "SHAP explains original model class scores, not calibrated probability changes or causal relationships."
+      },
+      "latency_ms": 135.7733150000513
+    }
+  },
+  {
+    "sample_position": 653,
+    "payment_features": {
+      "error_source": "business",
+      "error_step": "payment_initiation",
+      "error_reason": "bank_not_enabled",
+      "payment_method": "netbanking",
+      "amount_bucket": "small",
+      "hour_of_day": 7,
+      "day_of_week": 6,
+      "bank_success_rate_1h": 0.4865,
+      "bank_failure_count_1h": 2,
+      "method_success_rate_1h": 0.475,
+      "customer_success_rate_30d": 0.8626018611287355,
+      "customer_failure_count_7d": 0,
+      "is_month_end": true,
+      "is_maintenance_window": false
+    },
+    "expected_payload": {
+      "model_version": "1.0.0",
+      "calibration_method": "Sigmoid",
+      "predicted_cause": "MERCHANT_ERROR",
+      "original_predicted_cause": "MERCHANT_ERROR",
+      "prediction_changed_by_calibration": false,
+      "confidence": 0.999876420076526,
+      "confidence_level": "HIGH",
+      "normalized_entropy": 0.0006998329057688801,
+      "probability_margin": 0.999797557008591,
+      "probabilities": {
+        "AUTH_TIMEOUT": 1.8983650225251857e-05,
+        "BANK_DOWNTIME": 7.886306793505737e-05,
+        "INSUFFICIENT_FUNDS": 1.4000874164016798e-06,
+        "MERCHANT_ERROR": 0.999876420076526,
+        "NETWORK_TRANSIENT": 2.1598162326250286e-05,
+        "PERMANENT_DECLINE": 2.4848361503581797e-06,
+        "WRONG_CREDENTIALS": 2.5011942055817193e-07
+      },
+      "diagnosis_status": "ACCEPTED",
+      "explanation_status": "AVAILABLE",
+      "fallback_reason": null,
+      "next_step": "RECOVERY_POLICY_EVALUATION",
+      "recovery_policy_allowed": true,
+      "automatic_payment_retry_allowed": false,
+      "manual_review_required": false,
+      "explanation": {
+        "method": "SHAP",
+        "explained_class": "MERCHANT_ERROR",
+        "output_space": "Raw Class Margin",
+        "baseline_score": -3.626198495437663,
+        "original_model_score": 7.614505767822266,
+        "reconstructed_score": 7.614505167725925,
+        "additivity_error": 6.00096340619416e-07,
+        "top_features": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "bank_not_enabled",
+            "shap_value": 3.648687888642308,
+            "absolute_contribution": 3.648687888642308,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (bank_not_enabled) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "business",
+            "shap_value": 3.393493714139331,
+            "absolute_contribution": 3.393493714139331,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (business) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_initiation",
+            "shap_value": 1.633911120366538,
+            "absolute_contribution": 1.633911120366538,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_initiation) increased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 7.0,
+            "shap_value": 0.8303828419931233,
+            "absolute_contribution": 0.8303828419931233,
+            "direction": "SUPPORTS",
+            "description": "Payment hour (7.0) increased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.4865,
+            "shap_value": 0.4456313758948818,
+            "absolute_contribution": 0.4456313758948818,
+            "direction": "SUPPORTS",
+            "description": "Bank success rate during the last hour (0.4865) increased the explained model class score."
+          }
+        ],
+        "supporting_features": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "bank_not_enabled",
+            "shap_value": 3.648687888642308,
+            "absolute_contribution": 3.648687888642308,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (bank_not_enabled) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "business",
+            "shap_value": 3.393493714139331,
+            "absolute_contribution": 3.393493714139331,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (business) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_initiation",
+            "shap_value": 1.633911120366538,
+            "absolute_contribution": 1.633911120366538,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_initiation) increased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 7.0,
+            "shap_value": 0.8303828419931233,
+            "absolute_contribution": 0.8303828419931233,
+            "direction": "SUPPORTS",
+            "description": "Payment hour (7.0) increased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.4865,
+            "shap_value": 0.4456313758948818,
+            "absolute_contribution": 0.4456313758948818,
+            "direction": "SUPPORTS",
+            "description": "Bank success rate during the last hour (0.4865) increased the explained model class score."
+          }
+        ],
+        "opposing_features": [
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 0.0,
+            "shap_value": -0.021828596513951196,
+            "absolute_contribution": 0.021828596513951196,
+            "direction": "OPPOSES",
+            "description": "Customer failures during the last seven days (0.0) decreased the explained model class score."
+          }
+        ],
+        "all_feature_contributions": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "bank_not_enabled",
+            "shap_value": 3.648687888642308,
+            "absolute_contribution": 3.648687888642308,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (bank_not_enabled) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "business",
+            "shap_value": 3.393493714139331,
+            "absolute_contribution": 3.393493714139331,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (business) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_initiation",
+            "shap_value": 1.633911120366538,
+            "absolute_contribution": 1.633911120366538,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_initiation) increased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 7.0,
+            "shap_value": 0.8303828419931233,
+            "absolute_contribution": 0.8303828419931233,
+            "direction": "SUPPORTS",
+            "description": "Payment hour (7.0) increased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.4865,
+            "shap_value": 0.4456313758948818,
+            "absolute_contribution": 0.4456313758948818,
+            "direction": "SUPPORTS",
+            "description": "Bank success rate during the last hour (0.4865) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.8626018611287355,
+            "shap_value": 0.35177765812317374,
+            "absolute_contribution": 0.35177765812317374,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.8626018611287355) increased the explained model class score."
+          },
+          {
+            "feature": "method_success_rate_1h",
+            "display_name": "Payment method success rate",
+            "feature_value": 0.475,
+            "shap_value": 0.3041062609554501,
+            "absolute_contribution": 0.3041062609554501,
+            "direction": "SUPPORTS",
+            "description": "Payment method success rate (0.475) increased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "netbanking",
+            "shap_value": 0.2975143426260911,
+            "absolute_contribution": 0.2975143426260911,
+            "direction": "SUPPORTS",
+            "description": "Payment method (netbanking) increased the explained model class score."
+          },
+          {
+            "feature": "day_of_week",
+            "display_name": "Day of the week",
+            "feature_value": 6.0,
+            "shap_value": 0.24520947786280886,
+            "absolute_contribution": 0.24520947786280886,
+            "direction": "SUPPORTS",
+            "description": "Day of the week (6.0) increased the explained model class score."
+          },
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "small",
+            "shap_value": 0.11109342197887599,
+            "absolute_contribution": 0.11109342197887599,
+            "direction": "SUPPORTS",
+            "description": "Payment amount category (small) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 0.0,
+            "shap_value": -0.021828596513951196,
+            "absolute_contribution": 0.021828596513951196,
+            "direction": "OPPOSES",
+            "description": "Customer failures during the last seven days (0.0) decreased the explained model class score."
+          },
+          {
+            "feature": "bank_failure_count_1h",
+            "display_name": "Bank failures during the last hour",
+            "feature_value": 2.0,
+            "shap_value": 0.0007241570949554443,
+            "absolute_contribution": 0.0007241570949554443,
+            "direction": "SUPPORTS",
+            "description": "Bank failures during the last hour (2.0) increased the explained model class score."
+          },
+          {
+            "feature": "is_month_end",
+            "display_name": "Month-end payment",
+            "feature_value": true,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Month-end payment (True) had negligible contribution."
+          },
+          {
+            "feature": "is_maintenance_window",
+            "display_name": "Scheduled maintenance window",
+            "feature_value": false,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Scheduled maintenance window (False) had negligible contribution."
+          }
+        ],
+        "summary": "The model predicts MERCHANT_ERROR with calibrated confidence of 99.99%. The largest supporting contribution comes from Payment error reason. The largest opposing contribution comes from Customer failures during the last seven days. ",
+        "limitation": "SHAP explains original model class scores, not calibrated probability changes or causal relationships."
+      },
+      "latency_ms": 137.8206740000678
+    }
+  },
+  {
+    "sample_position": 664,
+    "payment_features": {
+      "error_source": "razorpay",
+      "error_step": "payment_authentication",
+      "error_reason": "network_error",
+      "payment_method": "card",
+      "amount_bucket": "micro",
+      "hour_of_day": 9,
+      "day_of_week": 0,
+      "bank_success_rate_1h": 0.8108,
+      "bank_failure_count_1h": 1,
+      "method_success_rate_1h": 0.9298,
+      "customer_success_rate_30d": 0.8771786033083379,
+      "customer_failure_count_7d": 0,
+      "is_month_end": true,
+      "is_maintenance_window": false
+    },
+    "expected_payload": {
+      "model_version": "1.0.0",
+      "calibration_method": "Sigmoid",
+      "predicted_cause": "NETWORK_TRANSIENT",
+      "original_predicted_cause": "NETWORK_TRANSIENT",
+      "prediction_changed_by_calibration": false,
+      "confidence": 0.9898365681665942,
+      "confidence_level": "HIGH",
+      "normalized_entropy": 0.034839095916570986,
+      "probability_margin": 0.9844513016667436,
+      "probabilities": {
+        "AUTH_TIMEOUT": 0.005385266499850613,
+        "BANK_DOWNTIME": 0.0031651130724903755,
+        "INSUFFICIENT_FUNDS": 6.317929605158856e-05,
+        "MERCHANT_ERROR": 1.1743438128583747e-05,
+        "NETWORK_TRANSIENT": 0.9898365681665942,
+        "PERMANENT_DECLINE": 0.00021652211526869452,
+        "WRONG_CREDENTIALS": 0.001321607411615919
+      },
+      "diagnosis_status": "ACCEPTED",
+      "explanation_status": "AVAILABLE",
+      "fallback_reason": null,
+      "next_step": "RECOVERY_POLICY_EVALUATION",
+      "recovery_policy_allowed": true,
+      "automatic_payment_retry_allowed": false,
+      "manual_review_required": false,
+      "explanation": {
+        "method": "SHAP",
+        "explained_class": "NETWORK_TRANSIENT",
+        "output_space": "Raw Class Margin",
+        "baseline_score": -1.261528149865253,
+        "original_model_score": 3.2068865299224854,
+        "reconstructed_score": 3.206886635794154,
+        "additivity_error": 1.058716687651895e-07,
+        "top_features": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "network_error",
+            "shap_value": 2.282377029798227,
+            "absolute_contribution": 2.282377029798227,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (network_error) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "razorpay",
+            "shap_value": 0.7140336944739102,
+            "absolute_contribution": 0.7140336944739102,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (razorpay) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 0.0,
+            "shap_value": 0.6813801492999483,
+            "absolute_contribution": 0.6813801492999483,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (0.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_authentication",
+            "shap_value": 0.3026084647048265,
+            "absolute_contribution": 0.3026084647048265,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_authentication) increased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.8108,
+            "shap_value": 0.22521940901788184,
+            "absolute_contribution": 0.22521940901788184,
+            "direction": "SUPPORTS",
+            "description": "Bank success rate during the last hour (0.8108) increased the explained model class score."
+          }
+        ],
+        "supporting_features": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "network_error",
+            "shap_value": 2.282377029798227,
+            "absolute_contribution": 2.282377029798227,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (network_error) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "razorpay",
+            "shap_value": 0.7140336944739102,
+            "absolute_contribution": 0.7140336944739102,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (razorpay) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 0.0,
+            "shap_value": 0.6813801492999483,
+            "absolute_contribution": 0.6813801492999483,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (0.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_authentication",
+            "shap_value": 0.3026084647048265,
+            "absolute_contribution": 0.3026084647048265,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_authentication) increased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.8108,
+            "shap_value": 0.22521940901788184,
+            "absolute_contribution": 0.22521940901788184,
+            "direction": "SUPPORTS",
+            "description": "Bank success rate during the last hour (0.8108) increased the explained model class score."
+          }
+        ],
+        "opposing_features": [
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "card",
+            "shap_value": -0.19936872209611467,
+            "absolute_contribution": 0.19936872209611467,
+            "direction": "OPPOSES",
+            "description": "Payment method (card) decreased the explained model class score."
+          }
+        ],
+        "all_feature_contributions": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "network_error",
+            "shap_value": 2.282377029798227,
+            "absolute_contribution": 2.282377029798227,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (network_error) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "razorpay",
+            "shap_value": 0.7140336944739102,
+            "absolute_contribution": 0.7140336944739102,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (razorpay) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 0.0,
+            "shap_value": 0.6813801492999483,
+            "absolute_contribution": 0.6813801492999483,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (0.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_authentication",
+            "shap_value": 0.3026084647048265,
+            "absolute_contribution": 0.3026084647048265,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_authentication) increased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.8108,
+            "shap_value": 0.22521940901788184,
+            "absolute_contribution": 0.22521940901788184,
+            "direction": "SUPPORTS",
+            "description": "Bank success rate during the last hour (0.8108) increased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "card",
+            "shap_value": -0.19936872209611467,
+            "absolute_contribution": 0.19936872209611467,
+            "direction": "OPPOSES",
+            "description": "Payment method (card) decreased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.8771786033083379,
+            "shap_value": 0.1852588270243723,
+            "absolute_contribution": 0.1852588270243723,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.8771786033083379) increased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 9.0,
+            "shap_value": 0.12299362421850674,
+            "absolute_contribution": 0.12299362421850674,
+            "direction": "SUPPORTS",
+            "description": "Payment hour (9.0) increased the explained model class score."
+          },
+          {
+            "feature": "day_of_week",
+            "display_name": "Day of the week",
+            "feature_value": 0.0,
+            "shap_value": 0.10716410103836095,
+            "absolute_contribution": 0.10716410103836095,
+            "direction": "SUPPORTS",
+            "description": "Day of the week (0.0) increased the explained model class score."
+          },
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "micro",
+            "shap_value": 0.024320880761370067,
+            "absolute_contribution": 0.024320880761370067,
+            "direction": "SUPPORTS",
+            "description": "Payment amount category (micro) increased the explained model class score."
+          },
+          {
+            "feature": "method_success_rate_1h",
+            "display_name": "Payment method success rate",
+            "feature_value": 0.9298,
+            "shap_value": 0.015052547451923602,
+            "absolute_contribution": 0.015052547451923602,
+            "direction": "SUPPORTS",
+            "description": "Payment method success rate (0.9298) increased the explained model class score."
+          },
+          {
+            "feature": "is_month_end",
+            "display_name": "Month-end payment",
+            "feature_value": true,
+            "shap_value": 0.00682063824729994,
+            "absolute_contribution": 0.00682063824729994,
+            "direction": "SUPPORTS",
+            "description": "Month-end payment (True) increased the explained model class score."
+          },
+          {
+            "feature": "bank_failure_count_1h",
+            "display_name": "Bank failures during the last hour",
+            "feature_value": 1.0,
+            "shap_value": 0.0005541417188942433,
+            "absolute_contribution": 0.0005541417188942433,
+            "direction": "SUPPORTS",
+            "description": "Bank failures during the last hour (1.0) increased the explained model class score."
+          },
+          {
+            "feature": "is_maintenance_window",
+            "display_name": "Scheduled maintenance window",
+            "feature_value": false,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Scheduled maintenance window (False) had negligible contribution."
+          }
+        ],
+        "summary": "The model predicts NETWORK_TRANSIENT with calibrated confidence of 98.98%. The largest supporting contribution comes from Payment error reason. The largest opposing contribution comes from Payment method. ",
+        "limitation": "SHAP explains original model class scores, not calibrated probability changes or causal relationships."
+      },
+      "latency_ms": 133.2998249999946
+    }
+  },
+  {
+    "sample_position": 49,
+    "payment_features": {
+      "error_source": "gateway",
+      "error_step": "payment_processing",
+      "error_reason": "mandate_expired",
+      "payment_method": "card",
+      "amount_bucket": "large",
+      "hour_of_day": 18,
+      "day_of_week": 5,
+      "bank_success_rate_1h": 0.8008,
+      "bank_failure_count_1h": 1,
+      "method_success_rate_1h": 0.9261,
+      "customer_success_rate_30d": 0.5826705814434622,
+      "customer_failure_count_7d": 3,
+      "is_month_end": true,
+      "is_maintenance_window": false
+    },
+    "expected_payload": {
+      "model_version": "1.0.0",
+      "calibration_method": "Sigmoid",
+      "predicted_cause": "PERMANENT_DECLINE",
+      "original_predicted_cause": "PERMANENT_DECLINE",
+      "prediction_changed_by_calibration": false,
+      "confidence": 0.999530902615076,
+      "confidence_level": "HIGH",
+      "normalized_entropy": 0.002345040190804958,
+      "probability_margin": 0.9992546150344013,
+      "probabilities": {
+        "AUTH_TIMEOUT": 2.0259049820729418e-07,
+        "BANK_DOWNTIME": 3.327659323401319e-05,
+        "INSUFFICIENT_FUNDS": 0.0002762875806747798,
+        "MERCHANT_ERROR": 0.00013078238007987816,
+        "NETWORK_TRANSIENT": 2.152648463131969e-05,
+        "PERMANENT_DECLINE": 0.999530902615076,
+        "WRONG_CREDENTIALS": 7.021755805623719e-06
+      },
+      "diagnosis_status": "ACCEPTED",
+      "explanation_status": "AVAILABLE",
+      "fallback_reason": null,
+      "next_step": "RECOVERY_POLICY_EVALUATION",
+      "recovery_policy_allowed": true,
+      "automatic_payment_retry_allowed": false,
+      "manual_review_required": false,
+      "explanation": {
+        "method": "SHAP",
+        "explained_class": "PERMANENT_DECLINE",
+        "output_space": "Raw Class Margin",
+        "baseline_score": -3.4827704841372578,
+        "original_model_score": 7.725636005401611,
+        "reconstructed_score": 7.72563520993604,
+        "additivity_error": 7.954655716346792e-07,
+        "top_features": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "mandate_expired",
+            "shap_value": 4.757600956151727,
+            "absolute_contribution": 4.757600956151727,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (mandate_expired) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.5826705814434622,
+            "shap_value": 3.412257076554233,
+            "absolute_contribution": 3.412257076554233,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.5826705814434622) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 3.0,
+            "shap_value": 0.9937595855863764,
+            "absolute_contribution": 0.9937595855863764,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (3.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_processing",
+            "shap_value": 0.9575971728435252,
+            "absolute_contribution": 0.9575971728435252,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_processing) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "gateway",
+            "shap_value": 0.436559454324888,
+            "absolute_contribution": 0.436559454324888,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (gateway) increased the explained model class score."
+          }
+        ],
+        "supporting_features": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "mandate_expired",
+            "shap_value": 4.757600956151727,
+            "absolute_contribution": 4.757600956151727,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (mandate_expired) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.5826705814434622,
+            "shap_value": 3.412257076554233,
+            "absolute_contribution": 3.412257076554233,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.5826705814434622) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 3.0,
+            "shap_value": 0.9937595855863764,
+            "absolute_contribution": 0.9937595855863764,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (3.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_processing",
+            "shap_value": 0.9575971728435252,
+            "absolute_contribution": 0.9575971728435252,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_processing) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "gateway",
+            "shap_value": 0.436559454324888,
+            "absolute_contribution": 0.436559454324888,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (gateway) increased the explained model class score."
+          }
+        ],
+        "opposing_features": [
+          {
+            "feature": "method_success_rate_1h",
+            "display_name": "Payment method success rate",
+            "feature_value": 0.9261,
+            "shap_value": -0.009865194817539304,
+            "absolute_contribution": 0.009865194817539304,
+            "direction": "OPPOSES",
+            "description": "Payment method success rate (0.9261) decreased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 18.0,
+            "shap_value": -0.009196587917394937,
+            "absolute_contribution": 0.009196587917394937,
+            "direction": "OPPOSES",
+            "description": "Payment hour (18.0) decreased the explained model class score."
+          },
+          {
+            "feature": "is_month_end",
+            "display_name": "Month-end payment",
+            "feature_value": true,
+            "shap_value": -0.004905969016253948,
+            "absolute_contribution": 0.004905969016253948,
+            "direction": "OPPOSES",
+            "description": "Month-end payment (True) decreased the explained model class score."
+          }
+        ],
+        "all_feature_contributions": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "mandate_expired",
+            "shap_value": 4.757600956151727,
+            "absolute_contribution": 4.757600956151727,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (mandate_expired) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.5826705814434622,
+            "shap_value": 3.412257076554233,
+            "absolute_contribution": 3.412257076554233,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.5826705814434622) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 3.0,
+            "shap_value": 0.9937595855863764,
+            "absolute_contribution": 0.9937595855863764,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (3.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_processing",
+            "shap_value": 0.9575971728435252,
+            "absolute_contribution": 0.9575971728435252,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_processing) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "gateway",
+            "shap_value": 0.436559454324888,
+            "absolute_contribution": 0.436559454324888,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (gateway) increased the explained model class score."
+          },
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "large",
+            "shap_value": 0.3323511425964534,
+            "absolute_contribution": 0.3323511425964534,
+            "direction": "SUPPORTS",
+            "description": "Payment amount category (large) increased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "card",
+            "shap_value": 0.2958432293438818,
+            "absolute_contribution": 0.2958432293438818,
+            "direction": "SUPPORTS",
+            "description": "Payment method (card) increased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.8008,
+            "shap_value": 0.03688342845067382,
+            "absolute_contribution": 0.03688342845067382,
+            "direction": "SUPPORTS",
+            "description": "Bank success rate during the last hour (0.8008) increased the explained model class score."
+          },
+          {
+            "feature": "method_success_rate_1h",
+            "display_name": "Payment method success rate",
+            "feature_value": 0.9261,
+            "shap_value": -0.009865194817539304,
+            "absolute_contribution": 0.009865194817539304,
+            "direction": "OPPOSES",
+            "description": "Payment method success rate (0.9261) decreased the explained model class score."
+          },
+          {
+            "feature": "day_of_week",
+            "display_name": "Day of the week",
+            "feature_value": 5.0,
+            "shap_value": 0.009521399972727523,
+            "absolute_contribution": 0.009521399972727523,
+            "direction": "SUPPORTS",
+            "description": "Day of the week (5.0) increased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 18.0,
+            "shap_value": -0.009196587917394937,
+            "absolute_contribution": 0.009196587917394937,
+            "direction": "OPPOSES",
+            "description": "Payment hour (18.0) decreased the explained model class score."
+          },
+          {
+            "feature": "is_month_end",
+            "display_name": "Month-end payment",
+            "feature_value": true,
+            "shap_value": -0.004905969016253948,
+            "absolute_contribution": 0.004905969016253948,
+            "direction": "OPPOSES",
+            "description": "Month-end payment (True) decreased the explained model class score."
+          },
+          {
+            "feature": "bank_failure_count_1h",
+            "display_name": "Bank failures during the last hour",
+            "feature_value": 1.0,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Bank failures during the last hour (1.0) had negligible contribution."
+          },
+          {
+            "feature": "is_maintenance_window",
+            "display_name": "Scheduled maintenance window",
+            "feature_value": false,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Scheduled maintenance window (False) had negligible contribution."
+          }
+        ],
+        "summary": "The model predicts PERMANENT_DECLINE with calibrated confidence of 99.95%. The largest supporting contribution comes from Payment error reason. The largest opposing contribution comes from Payment method success rate. ",
+        "limitation": "SHAP explains original model class scores, not calibrated probability changes or causal relationships."
+      },
+      "latency_ms": 134.04187400010414
+    }
+  },
+  {
+    "sample_position": 586,
+    "payment_features": {
+      "error_source": "customer",
+      "error_step": "payment_authentication",
+      "error_reason": "authentication_failed",
+      "payment_method": "netbanking",
+      "amount_bucket": "micro",
+      "hour_of_day": 22,
+      "day_of_week": 4,
+      "bank_success_rate_1h": 0.7817,
+      "bank_failure_count_1h": 1,
+      "method_success_rate_1h": 0.1583,
+      "customer_success_rate_30d": 0.585903300107389,
+      "customer_failure_count_7d": 4,
+      "is_month_end": true,
+      "is_maintenance_window": false
+    },
+    "expected_payload": {
+      "model_version": "1.0.0",
+      "calibration_method": "Sigmoid",
+      "predicted_cause": "WRONG_CREDENTIALS",
+      "original_predicted_cause": "WRONG_CREDENTIALS",
+      "prediction_changed_by_calibration": false,
+      "confidence": 0.9990741335838653,
+      "confidence_level": "HIGH",
+      "normalized_entropy": 0.004162646821088482,
+      "probability_margin": 0.998376536400503,
+      "probabilities": {
+        "AUTH_TIMEOUT": 9.656814381671932e-05,
+        "BANK_DOWNTIME": 1.9658695056053227e-06,
+        "INSUFFICIENT_FUNDS": 0.00012429419212803074,
+        "MERCHANT_ERROR": 8.231107965971875e-07,
+        "NETWORK_TRANSIENT": 4.6179165252861896e-06,
+        "PERMANENT_DECLINE": 0.0006975971833623823,
+        "WRONG_CREDENTIALS": 0.9990741335838653
+      },
+      "diagnosis_status": "ACCEPTED",
+      "explanation_status": "AVAILABLE",
+      "fallback_reason": null,
+      "next_step": "RECOVERY_POLICY_EVALUATION",
+      "recovery_policy_allowed": true,
+      "automatic_payment_retry_allowed": false,
+      "manual_review_required": false,
+      "explanation": {
+        "method": "SHAP",
+        "explained_class": "WRONG_CREDENTIALS",
+        "output_space": "Raw Class Margin",
+        "baseline_score": -3.7109928162299406,
+        "original_model_score": 7.072967529296875,
+        "reconstructed_score": 7.072971329063052,
+        "additivity_error": 3.7997661772593005e-06,
+        "top_features": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "authentication_failed",
+            "shap_value": 3.5907895196368926,
+            "absolute_contribution": 3.5907895196368926,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (authentication_failed) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.585903300107389,
+            "shap_value": 2.8291458686301483,
+            "absolute_contribution": 2.8291458686301483,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.585903300107389) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 4.0,
+            "shap_value": 1.7838863204210065,
+            "absolute_contribution": 1.7838863204210065,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (4.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_authentication",
+            "shap_value": 1.3511458406297607,
+            "absolute_contribution": 1.3511458406297607,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_authentication) increased the explained model class score."
+          },
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "micro",
+            "shap_value": 0.4176672944775783,
+            "absolute_contribution": 0.4176672944775783,
+            "direction": "SUPPORTS",
+            "description": "Payment amount category (micro) increased the explained model class score."
+          }
+        ],
+        "supporting_features": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "authentication_failed",
+            "shap_value": 3.5907895196368926,
+            "absolute_contribution": 3.5907895196368926,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (authentication_failed) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.585903300107389,
+            "shap_value": 2.8291458686301483,
+            "absolute_contribution": 2.8291458686301483,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.585903300107389) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 4.0,
+            "shap_value": 1.7838863204210065,
+            "absolute_contribution": 1.7838863204210065,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (4.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_authentication",
+            "shap_value": 1.3511458406297607,
+            "absolute_contribution": 1.3511458406297607,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_authentication) increased the explained model class score."
+          },
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "micro",
+            "shap_value": 0.4176672944775783,
+            "absolute_contribution": 0.4176672944775783,
+            "direction": "SUPPORTS",
+            "description": "Payment amount category (micro) increased the explained model class score."
+          }
+        ],
+        "opposing_features": [
+          {
+            "feature": "method_success_rate_1h",
+            "display_name": "Payment method success rate",
+            "feature_value": 0.1583,
+            "shap_value": -0.11576298871688778,
+            "absolute_contribution": 0.11576298871688778,
+            "direction": "OPPOSES",
+            "description": "Payment method success rate (0.1583) decreased the explained model class score."
+          },
+          {
+            "feature": "day_of_week",
+            "display_name": "Day of the week",
+            "feature_value": 4.0,
+            "shap_value": -0.043303607548587024,
+            "absolute_contribution": 0.043303607548587024,
+            "direction": "OPPOSES",
+            "description": "Day of the week (4.0) decreased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.7817,
+            "shap_value": -0.004954465009504929,
+            "absolute_contribution": 0.004954465009504929,
+            "direction": "OPPOSES",
+            "description": "Bank success rate during the last hour (0.7817) decreased the explained model class score."
+          }
+        ],
+        "all_feature_contributions": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "authentication_failed",
+            "shap_value": 3.5907895196368926,
+            "absolute_contribution": 3.5907895196368926,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (authentication_failed) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.585903300107389,
+            "shap_value": 2.8291458686301483,
+            "absolute_contribution": 2.8291458686301483,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.585903300107389) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 4.0,
+            "shap_value": 1.7838863204210065,
+            "absolute_contribution": 1.7838863204210065,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (4.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_authentication",
+            "shap_value": 1.3511458406297607,
+            "absolute_contribution": 1.3511458406297607,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_authentication) increased the explained model class score."
+          },
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "micro",
+            "shap_value": 0.4176672944775783,
+            "absolute_contribution": 0.4176672944775783,
+            "direction": "SUPPORTS",
+            "description": "Payment amount category (micro) increased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 22.0,
+            "shap_value": 0.3859032339276746,
+            "absolute_contribution": 0.3859032339276746,
+            "direction": "SUPPORTS",
+            "description": "Payment hour (22.0) increased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "netbanking",
+            "shap_value": 0.2984766265470534,
+            "absolute_contribution": 0.2984766265470534,
+            "direction": "SUPPORTS",
+            "description": "Payment method (netbanking) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "customer",
+            "shap_value": 0.26712178498273714,
+            "absolute_contribution": 0.26712178498273714,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (customer) increased the explained model class score."
+          },
+          {
+            "feature": "method_success_rate_1h",
+            "display_name": "Payment method success rate",
+            "feature_value": 0.1583,
+            "shap_value": -0.11576298871688778,
+            "absolute_contribution": 0.11576298871688778,
+            "direction": "OPPOSES",
+            "description": "Payment method success rate (0.1583) decreased the explained model class score."
+          },
+          {
+            "feature": "day_of_week",
+            "display_name": "Day of the week",
+            "feature_value": 4.0,
+            "shap_value": -0.043303607548587024,
+            "absolute_contribution": 0.043303607548587024,
+            "direction": "OPPOSES",
+            "description": "Day of the week (4.0) decreased the explained model class score."
+          },
+          {
+            "feature": "is_month_end",
+            "display_name": "Month-end payment",
+            "feature_value": true,
+            "shap_value": 0.023848717315122486,
+            "absolute_contribution": 0.023848717315122486,
+            "direction": "SUPPORTS",
+            "description": "Month-end payment (True) increased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.7817,
+            "shap_value": -0.004954465009504929,
+            "absolute_contribution": 0.004954465009504929,
+            "direction": "OPPOSES",
+            "description": "Bank success rate during the last hour (0.7817) decreased the explained model class score."
+          },
+          {
+            "feature": "bank_failure_count_1h",
+            "display_name": "Bank failures during the last hour",
+            "feature_value": 1.0,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Bank failures during the last hour (1.0) had negligible contribution."
+          },
+          {
+            "feature": "is_maintenance_window",
+            "display_name": "Scheduled maintenance window",
+            "feature_value": false,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Scheduled maintenance window (False) had negligible contribution."
+          }
+        ],
+        "summary": "The model predicts WRONG_CREDENTIALS with calibrated confidence of 99.91%. The largest supporting contribution comes from Payment error reason. The largest opposing contribution comes from Payment method success rate. ",
+        "limitation": "SHAP explains original model class scores, not calibrated probability changes or causal relationships."
+      },
+      "latency_ms": 159.093053000106
+    }
+  },
+  {
+    "sample_position": 353,
+    "payment_features": {
+      "error_source": "gateway",
+      "error_step": "payment_initiation",
+      "error_reason": "payment_failed",
+      "payment_method": "netbanking",
+      "amount_bucket": "micro",
+      "hour_of_day": 12,
+      "day_of_week": 2,
+      "bank_success_rate_1h": 0.8042,
+      "bank_failure_count_1h": 1,
+      "method_success_rate_1h": 0.7917,
+      "customer_success_rate_30d": 0.7641480368002145,
+      "customer_failure_count_7d": 3,
+      "is_month_end": true,
+      "is_maintenance_window": false
+    },
+    "expected_payload": {
+      "model_version": "1.0.0",
+      "calibration_method": "Sigmoid",
+      "predicted_cause": "BANK_DOWNTIME",
+      "original_predicted_cause": "BANK_DOWNTIME",
+      "prediction_changed_by_calibration": false,
+      "confidence": 0.2938874992088666,
+      "confidence_level": "LOW",
+      "normalized_entropy": 0.8353464005880277,
+      "probability_margin": 0.08131901069913167,
+      "probabilities": {
+        "AUTH_TIMEOUT": 0.0602559999923722,
+        "BANK_DOWNTIME": 0.2938874992088666,
+        "INSUFFICIENT_FUNDS": 0.013280449805626697,
+        "MERCHANT_ERROR": 0.21256848850973492,
+        "NETWORK_TRANSIENT": 0.1989781125386671,
+        "PERMANENT_DECLINE": 0.015029419487156647,
+        "WRONG_CREDENTIALS": 0.2060000304575759
+      },
+      "diagnosis_status": "UNCERTAIN",
+      "explanation_status": "AVAILABLE",
+      "fallback_reason": "INSUFFICIENT_DIAGNOSIS_RELIABILITY",
+      "next_step": "MANUAL_REVIEW",
+      "recovery_policy_allowed": false,
+      "automatic_payment_retry_allowed": false,
+      "manual_review_required": true,
+      "explanation": {
+        "method": "SHAP",
+        "explained_class": "BANK_DOWNTIME",
+        "output_space": "Raw Class Margin",
+        "baseline_score": -1.4214234165307238,
+        "original_model_score": -1.0522394180297852,
+        "reconstructed_score": -1.0522392886721166,
+        "additivity_error": 1.2935766857680164e-07,
+        "top_features": [
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.8042,
+            "shap_value": -0.9743609980167821,
+            "absolute_contribution": 0.9743609980167821,
+            "direction": "OPPOSES",
+            "description": "Bank success rate during the last hour (0.8042) decreased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "gateway",
+            "shap_value": 0.8324173820670694,
+            "absolute_contribution": 0.8324173820670694,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (gateway) increased the explained model class score."
+          },
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "payment_failed",
+            "shap_value": 0.5441094894066919,
+            "absolute_contribution": 0.5441094894066919,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (payment_failed) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 3.0,
+            "shap_value": -0.23167915621539578,
+            "absolute_contribution": 0.23167915621539578,
+            "direction": "OPPOSES",
+            "description": "Customer failures during the last seven days (3.0) decreased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_initiation",
+            "shap_value": 0.20786169941304253,
+            "absolute_contribution": 0.20786169941304253,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_initiation) increased the explained model class score."
+          }
+        ],
+        "supporting_features": [
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "gateway",
+            "shap_value": 0.8324173820670694,
+            "absolute_contribution": 0.8324173820670694,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (gateway) increased the explained model class score."
+          },
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "payment_failed",
+            "shap_value": 0.5441094894066919,
+            "absolute_contribution": 0.5441094894066919,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (payment_failed) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_initiation",
+            "shap_value": 0.20786169941304253,
+            "absolute_contribution": 0.20786169941304253,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_initiation) increased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "netbanking",
+            "shap_value": 0.11084605612559244,
+            "absolute_contribution": 0.11084605612559244,
+            "direction": "SUPPORTS",
+            "description": "Payment method (netbanking) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.7641480368002145,
+            "shap_value": 0.028030681535601617,
+            "absolute_contribution": 0.028030681535601617,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.7641480368002145) increased the explained model class score."
+          }
+        ],
+        "opposing_features": [
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.8042,
+            "shap_value": -0.9743609980167821,
+            "absolute_contribution": 0.9743609980167821,
+            "direction": "OPPOSES",
+            "description": "Bank success rate during the last hour (0.8042) decreased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 3.0,
+            "shap_value": -0.23167915621539578,
+            "absolute_contribution": 0.23167915621539578,
+            "direction": "OPPOSES",
+            "description": "Customer failures during the last seven days (3.0) decreased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 12.0,
+            "shap_value": -0.15020440727705137,
+            "absolute_contribution": 0.15020440727705137,
+            "direction": "OPPOSES",
+            "description": "Payment hour (12.0) decreased the explained model class score."
+          },
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "micro",
+            "shap_value": -0.021338566769845784,
+            "absolute_contribution": 0.021338566769845784,
+            "direction": "OPPOSES",
+            "description": "Payment amount category (micro) decreased the explained model class score."
+          },
+          {
+            "feature": "method_success_rate_1h",
+            "display_name": "Payment method success rate",
+            "feature_value": 0.7917,
+            "shap_value": -0.0013172022160142661,
+            "absolute_contribution": 0.0013172022160142661,
+            "direction": "OPPOSES",
+            "description": "Payment method success rate (0.7917) decreased the explained model class score."
+          }
+        ],
+        "all_feature_contributions": [
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.8042,
+            "shap_value": -0.9743609980167821,
+            "absolute_contribution": 0.9743609980167821,
+            "direction": "OPPOSES",
+            "description": "Bank success rate during the last hour (0.8042) decreased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "gateway",
+            "shap_value": 0.8324173820670694,
+            "absolute_contribution": 0.8324173820670694,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (gateway) increased the explained model class score."
+          },
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "payment_failed",
+            "shap_value": 0.5441094894066919,
+            "absolute_contribution": 0.5441094894066919,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (payment_failed) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 3.0,
+            "shap_value": -0.23167915621539578,
+            "absolute_contribution": 0.23167915621539578,
+            "direction": "OPPOSES",
+            "description": "Customer failures during the last seven days (3.0) decreased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_initiation",
+            "shap_value": 0.20786169941304253,
+            "absolute_contribution": 0.20786169941304253,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_initiation) increased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 12.0,
+            "shap_value": -0.15020440727705137,
+            "absolute_contribution": 0.15020440727705137,
+            "direction": "OPPOSES",
+            "description": "Payment hour (12.0) decreased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "netbanking",
+            "shap_value": 0.11084605612559244,
+            "absolute_contribution": 0.11084605612559244,
+            "direction": "SUPPORTS",
+            "description": "Payment method (netbanking) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.7641480368002145,
+            "shap_value": 0.028030681535601617,
+            "absolute_contribution": 0.028030681535601617,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.7641480368002145) increased the explained model class score."
+          },
+          {
+            "feature": "day_of_week",
+            "display_name": "Day of the week",
+            "feature_value": 2.0,
+            "shap_value": 0.025683731439057743,
+            "absolute_contribution": 0.025683731439057743,
+            "direction": "SUPPORTS",
+            "description": "Day of the week (2.0) increased the explained model class score."
+          },
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "micro",
+            "shap_value": -0.021338566769845784,
+            "absolute_contribution": 0.021338566769845784,
+            "direction": "OPPOSES",
+            "description": "Payment amount category (micro) decreased the explained model class score."
+          },
+          {
+            "feature": "method_success_rate_1h",
+            "display_name": "Payment method success rate",
+            "feature_value": 0.7917,
+            "shap_value": -0.0013172022160142661,
+            "absolute_contribution": 0.0013172022160142661,
+            "direction": "OPPOSES",
+            "description": "Payment method success rate (0.7917) decreased the explained model class score."
+          },
+          {
+            "feature": "is_month_end",
+            "display_name": "Month-end payment",
+            "feature_value": true,
+            "shap_value": -0.0005615637265145778,
+            "absolute_contribution": 0.0005615637265145778,
+            "direction": "OPPOSES",
+            "description": "Month-end payment (True) decreased the explained model class score."
+          },
+          {
+            "feature": "bank_failure_count_1h",
+            "display_name": "Bank failures during the last hour",
+            "feature_value": 1.0,
+            "shap_value": -0.00030301790684461594,
+            "absolute_contribution": 0.00030301790684461594,
+            "direction": "OPPOSES",
+            "description": "Bank failures during the last hour (1.0) decreased the explained model class score."
+          },
+          {
+            "feature": "is_maintenance_window",
+            "display_name": "Scheduled maintenance window",
+            "feature_value": false,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Scheduled maintenance window (False) had negligible contribution."
+          }
+        ],
+        "summary": "The model predicts BANK_DOWNTIME with calibrated confidence of 29.39%. The largest supporting contribution comes from Payment error source. The largest opposing contribution comes from Bank success rate during the last hour. This diagnosis requires further verification or manual review.",
+        "limitation": "SHAP explains original model class scores, not calibrated probability changes or causal relationships."
+      },
+      "latency_ms": 127.44976499993754
+    }
+  },
+  {
+    "sample_position": 937,
+    "payment_features": {
+      "error_source": "customer",
+      "error_step": "payment_authentication",
+      "error_reason": "payment_cancelled",
+      "payment_method": "card",
+      "amount_bucket": "medium",
+      "hour_of_day": 9,
+      "day_of_week": 1,
+      "bank_success_rate_1h": 0.469,
+      "bank_failure_count_1h": 2,
+      "method_success_rate_1h": 0.9236,
+      "customer_success_rate_30d": 0.5846045491445558,
+      "customer_failure_count_7d": 2,
+      "is_month_end": false,
+      "is_maintenance_window": false
+    },
+    "expected_payload": {
+      "model_version": "1.0.0",
+      "calibration_method": "Sigmoid",
+      "predicted_cause": "WRONG_CREDENTIALS",
+      "original_predicted_cause": "WRONG_CREDENTIALS",
+      "prediction_changed_by_calibration": false,
+      "confidence": 0.9440728618653559,
+      "confidence_level": "HIGH",
+      "normalized_entropy": 0.14061366889670882,
+      "probability_margin": 0.9102502660297386,
+      "probabilities": {
+        "AUTH_TIMEOUT": 0.013819636273444649,
+        "BANK_DOWNTIME": 2.8614844622787347e-05,
+        "INSUFFICIENT_FUNDS": 0.03382259583561726,
+        "MERCHANT_ERROR": 1.1879092285465447e-05,
+        "NETWORK_TRANSIENT": 0.0033800306665774807,
+        "PERMANENT_DECLINE": 0.004864381422096549,
+        "WRONG_CREDENTIALS": 0.9440728618653559
+      },
+      "diagnosis_status": "ACCEPTED",
+      "explanation_status": "AVAILABLE",
+      "fallback_reason": null,
+      "next_step": "RECOVERY_POLICY_EVALUATION",
+      "recovery_policy_allowed": true,
+      "automatic_payment_retry_allowed": false,
+      "manual_review_required": false,
+      "explanation": {
+        "method": "SHAP",
+        "explained_class": "WRONG_CREDENTIALS",
+        "output_space": "Raw Class Margin",
+        "baseline_score": -3.7109928162299406,
+        "original_model_score": 3.3735246658325195,
+        "reconstructed_score": 3.3735229582830426,
+        "additivity_error": 1.7075494769258626e-06,
+        "top_features": [
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.5846045491445558,
+            "shap_value": 3.614485005957249,
+            "absolute_contribution": 3.614485005957249,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.5846045491445558) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_authentication",
+            "shap_value": 1.7013338500485407,
+            "absolute_contribution": 1.7013338500485407,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_authentication) increased the explained model class score."
+          },
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "payment_cancelled",
+            "shap_value": 0.7846845567098354,
+            "absolute_contribution": 0.7846845567098354,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (payment_cancelled) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 2.0,
+            "shap_value": 0.5564102585130604,
+            "absolute_contribution": 0.5564102585130604,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (2.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "customer",
+            "shap_value": 0.30537863086501604,
+            "absolute_contribution": 0.30537863086501604,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (customer) increased the explained model class score."
+          }
+        ],
+        "supporting_features": [
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.5846045491445558,
+            "shap_value": 3.614485005957249,
+            "absolute_contribution": 3.614485005957249,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.5846045491445558) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_authentication",
+            "shap_value": 1.7013338500485407,
+            "absolute_contribution": 1.7013338500485407,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_authentication) increased the explained model class score."
+          },
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "payment_cancelled",
+            "shap_value": 0.7846845567098354,
+            "absolute_contribution": 0.7846845567098354,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (payment_cancelled) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 2.0,
+            "shap_value": 0.5564102585130604,
+            "absolute_contribution": 0.5564102585130604,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (2.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "customer",
+            "shap_value": 0.30537863086501604,
+            "absolute_contribution": 0.30537863086501604,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (customer) increased the explained model class score."
+          }
+        ],
+        "opposing_features": [
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "medium",
+            "shap_value": -0.0650870288546139,
+            "absolute_contribution": 0.0650870288546139,
+            "direction": "OPPOSES",
+            "description": "Payment amount category (medium) decreased the explained model class score."
+          },
+          {
+            "feature": "method_success_rate_1h",
+            "display_name": "Payment method success rate",
+            "feature_value": 0.9236,
+            "shap_value": -0.023310337458678988,
+            "absolute_contribution": 0.023310337458678988,
+            "direction": "OPPOSES",
+            "description": "Payment method success rate (0.9236) decreased the explained model class score."
+          }
+        ],
+        "all_feature_contributions": [
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.5846045491445558,
+            "shap_value": 3.614485005957249,
+            "absolute_contribution": 3.614485005957249,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.5846045491445558) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_authentication",
+            "shap_value": 1.7013338500485407,
+            "absolute_contribution": 1.7013338500485407,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_authentication) increased the explained model class score."
+          },
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "payment_cancelled",
+            "shap_value": 0.7846845567098354,
+            "absolute_contribution": 0.7846845567098354,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (payment_cancelled) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 2.0,
+            "shap_value": 0.5564102585130604,
+            "absolute_contribution": 0.5564102585130604,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (2.0) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "customer",
+            "shap_value": 0.30537863086501604,
+            "absolute_contribution": 0.30537863086501604,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (customer) increased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 9.0,
+            "shap_value": 0.13322739556839225,
+            "absolute_contribution": 0.13322739556839225,
+            "direction": "SUPPORTS",
+            "description": "Payment hour (9.0) increased the explained model class score."
+          },
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "medium",
+            "shap_value": -0.0650870288546139,
+            "absolute_contribution": 0.0650870288546139,
+            "direction": "OPPOSES",
+            "description": "Payment amount category (medium) decreased the explained model class score."
+          },
+          {
+            "feature": "day_of_week",
+            "display_name": "Day of the week",
+            "feature_value": 1.0,
+            "shap_value": 0.055179998255334796,
+            "absolute_contribution": 0.055179998255334796,
+            "direction": "SUPPORTS",
+            "description": "Day of the week (1.0) increased the explained model class score."
+          },
+          {
+            "feature": "method_success_rate_1h",
+            "display_name": "Payment method success rate",
+            "feature_value": 0.9236,
+            "shap_value": -0.023310337458678988,
+            "absolute_contribution": 0.023310337458678988,
+            "direction": "OPPOSES",
+            "description": "Payment method success rate (0.9236) decreased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "card",
+            "shap_value": 0.01879404574865475,
+            "absolute_contribution": 0.01879404574865475,
+            "direction": "SUPPORTS",
+            "description": "Payment method (card) increased the explained model class score."
+          },
+          {
+            "feature": "is_month_end",
+            "display_name": "Month-end payment",
+            "feature_value": false,
+            "shap_value": 0.0029208248388022185,
+            "absolute_contribution": 0.0029208248388022185,
+            "direction": "SUPPORTS",
+            "description": "Month-end payment (False) increased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.469,
+            "shap_value": 0.0004985743213910609,
+            "absolute_contribution": 0.0004985743213910609,
+            "direction": "SUPPORTS",
+            "description": "Bank success rate during the last hour (0.469) increased the explained model class score."
+          },
+          {
+            "feature": "bank_failure_count_1h",
+            "display_name": "Bank failures during the last hour",
+            "feature_value": 2.0,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Bank failures during the last hour (2.0) had negligible contribution."
+          },
+          {
+            "feature": "is_maintenance_window",
+            "display_name": "Scheduled maintenance window",
+            "feature_value": false,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Scheduled maintenance window (False) had negligible contribution."
+          }
+        ],
+        "summary": "The model predicts WRONG_CREDENTIALS with calibrated confidence of 94.41%. The largest supporting contribution comes from Customer success rate during the last 30 days. The largest opposing contribution comes from Payment amount category. ",
+        "limitation": "SHAP explains original model class scores, not calibrated probability changes or causal relationships."
+      },
+      "latency_ms": 131.89053499991132
+    }
+  },
+  {
+    "sample_position": 395,
+    "payment_features": {
+      "error_source": "gateway",
+      "error_step": "payment_initiation",
+      "error_reason": "other",
+      "payment_method": "upi",
+      "amount_bucket": "large",
+      "hour_of_day": 11,
+      "day_of_week": 6,
+      "bank_success_rate_1h": 0.8008,
+      "bank_failure_count_1h": 1,
+      "method_success_rate_1h": 0.7716,
+      "customer_success_rate_30d": 0.995,
+      "customer_failure_count_7d": 0,
+      "is_month_end": true,
+      "is_maintenance_window": false
+    },
+    "expected_payload": {
+      "model_version": "1.0.0",
+      "calibration_method": "Sigmoid",
+      "predicted_cause": "MERCHANT_ERROR",
+      "original_predicted_cause": "AUTH_TIMEOUT",
+      "prediction_changed_by_calibration": true,
+      "confidence": 0.5052291992269858,
+      "confidence_level": "LOW",
+      "normalized_entropy": 0.42998603174395184,
+      "probability_margin": 0.043963858523894006,
+      "probabilities": {
+        "AUTH_TIMEOUT": 0.46126534070309183,
+        "BANK_DOWNTIME": 0.004029710797337188,
+        "INSUFFICIENT_FUNDS": 0.0014496164966002552,
+        "MERCHANT_ERROR": 0.5052291992269858,
+        "NETWORK_TRANSIENT": 0.027472859828129456,
+        "PERMANENT_DECLINE": 9.656358610835973e-05,
+        "WRONG_CREDENTIALS": 0.00045670936174688475
+      },
+      "diagnosis_status": "UNCERTAIN",
+      "explanation_status": "AVAILABLE",
+      "fallback_reason": "INSUFFICIENT_DIAGNOSIS_RELIABILITY",
+      "next_step": "MANUAL_REVIEW",
+      "recovery_policy_allowed": false,
+      "automatic_payment_retry_allowed": false,
+      "manual_review_required": true,
+      "explanation": {
+        "method": "SHAP",
+        "explained_class": "MERCHANT_ERROR",
+        "output_space": "Raw Class Margin",
+        "baseline_score": -3.626198495437663,
+        "original_model_score": -0.32365861535072327,
+        "reconstructed_score": -0.3236585668976,
+        "additivity_error": 4.845312329138096e-08,
+        "top_features": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "other",
+            "shap_value": 1.6487947602604978,
+            "absolute_contribution": 1.6487947602604978,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (other) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_initiation",
+            "shap_value": 1.4490389930992387,
+            "absolute_contribution": 1.4490389930992387,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_initiation) increased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 11.0,
+            "shap_value": -0.2637486398767214,
+            "absolute_contribution": 0.2637486398767214,
+            "direction": "OPPOSES",
+            "description": "Payment hour (11.0) decreased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "gateway",
+            "shap_value": 0.2625534013845026,
+            "absolute_contribution": 0.2625534013845026,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (gateway) increased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.8008,
+            "shap_value": -0.2286302769021131,
+            "absolute_contribution": 0.2286302769021131,
+            "direction": "OPPOSES",
+            "description": "Bank success rate during the last hour (0.8008) decreased the explained model class score."
+          }
+        ],
+        "supporting_features": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "other",
+            "shap_value": 1.6487947602604978,
+            "absolute_contribution": 1.6487947602604978,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (other) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_initiation",
+            "shap_value": 1.4490389930992387,
+            "absolute_contribution": 1.4490389930992387,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_initiation) increased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "gateway",
+            "shap_value": 0.2625534013845026,
+            "absolute_contribution": 0.2625534013845026,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (gateway) increased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.995,
+            "shap_value": 0.1883626223145984,
+            "absolute_contribution": 0.1883626223145984,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.995) increased the explained model class score."
+          },
+          {
+            "feature": "day_of_week",
+            "display_name": "Day of the week",
+            "feature_value": 6.0,
+            "shap_value": 0.13342426400864496,
+            "absolute_contribution": 0.13342426400864496,
+            "direction": "SUPPORTS",
+            "description": "Day of the week (6.0) increased the explained model class score."
+          }
+        ],
+        "opposing_features": [
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 11.0,
+            "shap_value": -0.2637486398767214,
+            "absolute_contribution": 0.2637486398767214,
+            "direction": "OPPOSES",
+            "description": "Payment hour (11.0) decreased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.8008,
+            "shap_value": -0.2286302769021131,
+            "absolute_contribution": 0.2286302769021131,
+            "direction": "OPPOSES",
+            "description": "Bank success rate during the last hour (0.8008) decreased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "upi",
+            "shap_value": -0.0006131778738927042,
+            "absolute_contribution": 0.0006131778738927042,
+            "direction": "OPPOSES",
+            "description": "Payment method (upi) decreased the explained model class score."
+          }
+        ],
+        "all_feature_contributions": [
+          {
+            "feature": "error_reason",
+            "display_name": "Payment error reason",
+            "feature_value": "other",
+            "shap_value": 1.6487947602604978,
+            "absolute_contribution": 1.6487947602604978,
+            "direction": "SUPPORTS",
+            "description": "Payment error reason (other) increased the explained model class score."
+          },
+          {
+            "feature": "error_step",
+            "display_name": "Payment failure step",
+            "feature_value": "payment_initiation",
+            "shap_value": 1.4490389930992387,
+            "absolute_contribution": 1.4490389930992387,
+            "direction": "SUPPORTS",
+            "description": "Payment failure step (payment_initiation) increased the explained model class score."
+          },
+          {
+            "feature": "hour_of_day",
+            "display_name": "Payment hour",
+            "feature_value": 11.0,
+            "shap_value": -0.2637486398767214,
+            "absolute_contribution": 0.2637486398767214,
+            "direction": "OPPOSES",
+            "description": "Payment hour (11.0) decreased the explained model class score."
+          },
+          {
+            "feature": "error_source",
+            "display_name": "Payment error source",
+            "feature_value": "gateway",
+            "shap_value": 0.2625534013845026,
+            "absolute_contribution": 0.2625534013845026,
+            "direction": "SUPPORTS",
+            "description": "Payment error source (gateway) increased the explained model class score."
+          },
+          {
+            "feature": "bank_success_rate_1h",
+            "display_name": "Bank success rate during the last hour",
+            "feature_value": 0.8008,
+            "shap_value": -0.2286302769021131,
+            "absolute_contribution": 0.2286302769021131,
+            "direction": "OPPOSES",
+            "description": "Bank success rate during the last hour (0.8008) decreased the explained model class score."
+          },
+          {
+            "feature": "customer_success_rate_30d",
+            "display_name": "Customer success rate during the last 30 days",
+            "feature_value": 0.995,
+            "shap_value": 0.1883626223145984,
+            "absolute_contribution": 0.1883626223145984,
+            "direction": "SUPPORTS",
+            "description": "Customer success rate during the last 30 days (0.995) increased the explained model class score."
+          },
+          {
+            "feature": "day_of_week",
+            "display_name": "Day of the week",
+            "feature_value": 6.0,
+            "shap_value": 0.13342426400864496,
+            "absolute_contribution": 0.13342426400864496,
+            "direction": "SUPPORTS",
+            "description": "Day of the week (6.0) increased the explained model class score."
+          },
+          {
+            "feature": "method_success_rate_1h",
+            "display_name": "Payment method success rate",
+            "feature_value": 0.7716,
+            "shap_value": 0.07055254216509638,
+            "absolute_contribution": 0.07055254216509638,
+            "direction": "SUPPORTS",
+            "description": "Payment method success rate (0.7716) increased the explained model class score."
+          },
+          {
+            "feature": "customer_failure_count_7d",
+            "display_name": "Customer failures during the last seven days",
+            "feature_value": 0.0,
+            "shap_value": 0.021223264262080193,
+            "absolute_contribution": 0.021223264262080193,
+            "direction": "SUPPORTS",
+            "description": "Customer failures during the last seven days (0.0) increased the explained model class score."
+          },
+          {
+            "feature": "amount_bucket",
+            "display_name": "Payment amount category",
+            "feature_value": "large",
+            "shap_value": 0.020858018603175876,
+            "absolute_contribution": 0.020858018603175876,
+            "direction": "SUPPORTS",
+            "description": "Payment amount category (large) increased the explained model class score."
+          },
+          {
+            "feature": "bank_failure_count_1h",
+            "display_name": "Bank failures during the last hour",
+            "feature_value": 1.0,
+            "shap_value": 0.0007241570949554443,
+            "absolute_contribution": 0.0007241570949554443,
+            "direction": "SUPPORTS",
+            "description": "Bank failures during the last hour (1.0) increased the explained model class score."
+          },
+          {
+            "feature": "payment_method",
+            "display_name": "Payment method",
+            "feature_value": "upi",
+            "shap_value": -0.0006131778738927042,
+            "absolute_contribution": 0.0006131778738927042,
+            "direction": "OPPOSES",
+            "description": "Payment method (upi) decreased the explained model class score."
+          },
+          {
+            "feature": "is_month_end",
+            "display_name": "Month-end payment",
+            "feature_value": true,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Month-end payment (True) had negligible contribution."
+          },
+          {
+            "feature": "is_maintenance_window",
+            "display_name": "Scheduled maintenance window",
+            "feature_value": false,
+            "shap_value": 0.0,
+            "absolute_contribution": 0.0,
+            "direction": "NEUTRAL",
+            "description": "Scheduled maintenance window (False) had negligible contribution."
+          }
+        ],
+        "summary": "The model predicts MERCHANT_ERROR with calibrated confidence of 50.52%. The largest supporting contribution comes from Payment error reason. The largest opposing contribution comes from Payment hour. This diagnosis requires further verification or manual review.",
+        "limitation": "SHAP explains original model class scores, not calibrated probability changes or causal relationships."
+      },
+      "latency_ms": 134.97732400014684
+    }
+  }
+]

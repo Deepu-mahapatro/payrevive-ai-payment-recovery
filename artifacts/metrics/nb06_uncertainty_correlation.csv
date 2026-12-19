@@ -1,0 +1,4 @@
+index,Confidence,Normalized Entropy,Probability Margin
+Confidence,1.0,-0.953615618211436,0.9850712002553903
+Normalized Entropy,-0.953615618211436,1.0,-0.9103220158978848
+Probability Margin,0.9850712002553903,-0.9103220158978848,1.0

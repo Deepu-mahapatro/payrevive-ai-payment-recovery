@@ -1,0 +1,168 @@
+Category,Verification,Status
+Artifact Integrity,artifacts/models/lr_baseline.joblib,PASSED
+Artifact Integrity,artifacts/models/lr_optimized.joblib,PASSED
+Artifact Integrity,artifacts/models/xgb_baseline.joblib,PASSED
+Artifact Integrity,artifacts/models/xgb_optimized.joblib,PASSED
+Artifact Integrity,artifacts/models/selected_model.joblib,PASSED
+Artifact Integrity,artifacts/models/alternative_model.joblib,PASSED
+Artifact Integrity,artifacts/models/xgb_baseline.json,PASSED
+Artifact Integrity,artifacts/models/xgb_optimized.json,PASSED
+Artifact Integrity,artifacts/models/selected_model.json,PASSED
+Artifact Integrity,artifacts/metrics/model_comparison.csv,PASSED
+Artifact Integrity,artifacts/metrics/model_generalization.csv,PASSED
+Artifact Integrity,artifacts/metrics/model_class_performance.csv,PASSED
+Artifact Integrity,artifacts/metrics/class_f1_comparison.csv,PASSED
+Artifact Integrity,artifacts/metrics/model_class_summary.csv,PASSED
+Artifact Integrity,artifacts/metrics/model_selection.csv,PASSED
+Artifact Integrity,artifacts/metrics/selected_model_summary.csv,PASSED
+Artifact Integrity,artifacts/metrics/selected_model_parameters.csv,PASSED
+Artifact Integrity,artifacts/metrics/selected_model_class_report.csv,PASSED
+Artifact Integrity,artifacts/metrics/selected_alternative_comparison.csv,PASSED
+Artifact Integrity,artifacts/metrics/single_record_prediction.csv,PASSED
+Artifact Integrity,artifacts/metrics/single_record_probabilities.csv,PASSED
+Artifact Integrity,artifacts/metrics/batch_prediction_test.csv,PASSED
+Artifact Integrity,artifacts/metrics/final_model_verification.csv,PASSED
+Artifact Integrity,artifacts/metrics/saved_model_artifacts.csv,PASSED
+Artifact Integrity,artifacts/metrics/all_model_parameters.csv,PASSED
+Artifact Integrity,artifacts/metrics/all_model_metrics.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_cv_fold_summary.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_cv_class_distribution.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_cv_group_distribution.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_cv_plot.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_configuration.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_baseline_cv_fold.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_baseline_cv_summary.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_baseline_training.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_baseline_metrics.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_baseline_train_report.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_baseline_validation_report.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_baseline_confusion_matrix.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_baseline_gap.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_baseline_prediction.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_metric_plot.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_class_f1.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_tuning_results.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_tuning_summary.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_best_parameters.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_optimized_metrics.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_optimized_validation_report.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_optimized_confusion_matrix.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_optimized_prediction.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_comparison.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_cv_comparison.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_comparison_plot.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_lr_tuning_report.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_configuration.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_baseline_cv_fold.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_baseline_cv_summary.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_baseline_training.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_baseline_metrics.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_baseline_train_report.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_baseline_validation_report.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_baseline_confusion_matrix.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_baseline_gap.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_baseline_prediction.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_metric_plot.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_class_f1.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_tuning_results.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_tuning_summary.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_best_parameters.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_optimized_metrics.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_optimized_validation_report.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_optimized_confusion_matrix.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_optimized_prediction.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_comparison.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_cv_comparison.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_top_configs.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_comparison_plot.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_tuning_report.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_baseline_importance.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_optimized_importance.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_importance_comparison.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_feature_source_mapping.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_baseline_grouped_importance.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_optimized_grouped_importance.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_baseline_top_features.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_optimized_top_features.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_importance_plot.csv,PASSED
+Artifact Integrity,artifacts/metrics/nb03_xgb_importance_summary.csv,PASSED
+Artifact Integrity,artifacts/plots/model_performance_comparison.png,PASSED
+Artifact Integrity,artifacts/plots/model_macro_f1_comparison.png,PASSED
+Artifact Integrity,artifacts/plots/model_log_loss_comparison.png,PASSED
+Artifact Integrity,artifacts/plots/model_inference_time.png,PASSED
+Artifact Integrity,artifacts/plots/model_generalization.png,PASSED
+Artifact Integrity,artifacts/plots/model_generalization_gap.png,PASSED
+Artifact Integrity,artifacts/plots/model_class_f1_heatmap.png,PASSED
+Artifact Integrity,artifacts/plots/model_minimum_class_f1.png,PASSED
+Artifact Integrity,artifacts/plots/model_selection_ranking.png,PASSED
+Artifact Integrity,artifacts/plots/single_payment_probabilities.png,PASSED
+Artifact Integrity,artifacts/preprocessors/preprocessor.joblib,PASSED
+Artifact Integrity,artifacts/preprocessors/label_encoder.joblib,PASSED
+Artifact Integrity,artifacts/metadata/feature_metadata.json,PASSED
+Artifact Integrity,artifacts/metadata/label_mapping.json,PASSED
+Artifact Integrity,artifacts/metadata/split_metadata.json,PASSED
+Artifact Integrity,artifacts/metadata/preprocessing_config.json,PASSED
+Artifact Integrity,artifacts/metadata/split_assignments.csv,PASSED
+Metadata,model_training_config.json,PASSED
+Metadata,model_selection_metadata.json,PASSED
+Metadata,selected_model_metadata.json,PASSED
+Metadata,alternative_model_metadata.json,PASSED
+Metadata,model_artifact_manifest.json,PASSED
+Joblib Model,lr_baseline.joblib - Model type,PASSED
+Joblib Model,lr_baseline.joblib - Feature count,PASSED
+Joblib Model,lr_baseline.joblib - Class order,PASSED
+Joblib Model,lr_baseline.joblib - Predictions,PASSED
+Joblib Model,lr_baseline.joblib - Probabilities,PASSED
+Joblib Model,lr_optimized.joblib - Model type,PASSED
+Joblib Model,lr_optimized.joblib - Feature count,PASSED
+Joblib Model,lr_optimized.joblib - Class order,PASSED
+Joblib Model,lr_optimized.joblib - Predictions,PASSED
+Joblib Model,lr_optimized.joblib - Probabilities,PASSED
+Joblib Model,xgb_baseline.joblib - Model type,PASSED
+Joblib Model,xgb_baseline.joblib - Feature count,PASSED
+Joblib Model,xgb_baseline.joblib - Class order,PASSED
+Joblib Model,xgb_baseline.joblib - Predictions,PASSED
+Joblib Model,xgb_baseline.joblib - Probabilities,PASSED
+Joblib Model,xgb_optimized.joblib - Model type,PASSED
+Joblib Model,xgb_optimized.joblib - Feature count,PASSED
+Joblib Model,xgb_optimized.joblib - Class order,PASSED
+Joblib Model,xgb_optimized.joblib - Predictions,PASSED
+Joblib Model,xgb_optimized.joblib - Probabilities,PASSED
+Joblib Model,selected_model.joblib - Model type,PASSED
+Joblib Model,selected_model.joblib - Feature count,PASSED
+Joblib Model,selected_model.joblib - Class order,PASSED
+Joblib Model,selected_model.joblib - Predictions,PASSED
+Joblib Model,selected_model.joblib - Probabilities,PASSED
+Joblib Model,alternative_model.joblib - Model type,PASSED
+Joblib Model,alternative_model.joblib - Feature count,PASSED
+Joblib Model,alternative_model.joblib - Class order,PASSED
+Joblib Model,alternative_model.joblib - Predictions,PASSED
+Joblib Model,alternative_model.joblib - Probabilities,PASSED
+Native XGBoost,xgb_baseline.json - Feature count,PASSED
+Native XGBoost,xgb_baseline.json - Class order,PASSED
+Native XGBoost,xgb_baseline.json - Predictions,PASSED
+Native XGBoost,xgb_baseline.json - Probabilities,PASSED
+Native XGBoost,xgb_optimized.json - Feature count,PASSED
+Native XGBoost,xgb_optimized.json - Class order,PASSED
+Native XGBoost,xgb_optimized.json - Predictions,PASSED
+Native XGBoost,xgb_optimized.json - Probabilities,PASSED
+Native XGBoost,selected_model.json - Feature count,PASSED
+Native XGBoost,selected_model.json - Class order,PASSED
+Native XGBoost,selected_model.json - Predictions,PASSED
+Native XGBoost,selected_model.json - Probabilities,PASSED
+Preprocessing,Preprocessor input feature order,PASSED
+Preprocessing,Preprocessor output feature order,PASSED
+Preprocessing,Label encoder class order,PASSED
+Pipeline,Validation source group alignment,PASSED
+Pipeline,Engineered input feature count,PASSED
+Pipeline,Processed output feature count,PASSED
+Pipeline,Processed validation feature equivalence,PASSED
+Pipeline,Validation target alignment,PASSED
+Pipeline,End-to-end prediction equivalence,PASSED
+Pipeline,End-to-end probability equivalence,PASSED
+Pipeline,Probability output dimensions,PASSED
+Pipeline,Finite probability values,PASSED
+Pipeline,Valid probability range,PASSED
+Pipeline,Probability row sums,PASSED
+Pipeline,Decoded prediction labels,PASSED
+Pipeline,Label encoding round trip,PASSED

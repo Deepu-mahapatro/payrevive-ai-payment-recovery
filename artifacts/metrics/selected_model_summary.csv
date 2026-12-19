@@ -1,0 +1,14 @@
+Property,Value
+Selected Model,Optimized XGBoost
+Algorithm,XGBoost
+Primary Selection Metric,Validation Macro F1
+Validation Macro F1,0.828707
+Validation Accuracy,0.836667
+Validation Log Loss,0.417727
+Minimum Class F1,0.707593
+Generalization Gap,0.034288
+Generalization Status,MODERATE GAP
+Alternative Model,Optimized Logistic Regression
+Calibration Status,PENDING
+Independent Test Status,PENDING
+Deployment Status,NOT APPROVED

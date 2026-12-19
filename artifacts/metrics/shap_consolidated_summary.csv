@@ -1,0 +1,27 @@
+Property,Value
+Notebook,05_shap_analysis
+Explainability Version,1.0.0
+Model Version,1.0.0
+Model Family,XGBoost
+Calibration Method,Sigmoid
+SHAP Explainer,TreeExplainer
+SHAP Output Space,Raw Class Margin
+Original Features,14
+Processed Features,44
+Failure Cause Classes,7
+Independent Test Explanations,1000
+Shifted Explanations,1000
+Local Explanations,10
+Verified Explanation Payloads,10
+Attribution Rank Correlation,1.0
+Jensen-Shannon Divergence,0.001717730925214548
+Maximum Test Additivity Error,6.776472986302906e-06
+Maximum Shifted Additivity Error,7.719155659557941e-06
+Mean Explanation Latency (ms),134.0213405333619
+P95 Explanation Latency (ms),147.563693949985
+Stage 1 Verification Checks,31
+Stage 2 Verification Checks,40
+Stage 3 Verification Checks,32
+Total Previous Failed Checks,0
+Automatic Payment Retry Allowed,False
+Deployment Status,NOT_APPROVED

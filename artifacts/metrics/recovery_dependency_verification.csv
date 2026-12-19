@@ -1,0 +1,18 @@
+Dependency,File,Actual Path,Exists,Size (Bytes),Status
+Selected Model,selected_model.joblib,/content/drive/MyDrive/ai-payment-recovery/artifacts/models/selected_model.joblib,True,364387,PASSED
+Preprocessor,preprocessor.joblib,/content/drive/MyDrive/ai-payment-recovery/artifacts/preprocessors/preprocessor.joblib,True,2183,PASSED
+Label Encoder,label_encoder.joblib,/content/drive/MyDrive/ai-payment-recovery/artifacts/preprocessors/label_encoder.joblib,True,422,PASSED
+Selected Calibrator,selected_calibrator.pkl,/content/drive/MyDrive/ai-payment-recovery/artifacts/calibration/selected_calibrator.pkl,True,7307,PASSED
+Calibration Configuration,calibration_config.json,/content/drive/MyDrive/ai-payment-recovery/artifacts/calibration/calibration_config.json,True,1226,PASSED
+Confidence Policy,confidence_policy.json,/content/drive/MyDrive/ai-payment-recovery/artifacts/calibration/confidence_policy.json,True,3600,PASSED
+Feature Metadata,feature_metadata.json,/content/drive/MyDrive/ai-payment-recovery/artifacts/metadata/feature_metadata.json,True,4929,PASSED
+Label Mapping,label_mapping.json,/content/drive/MyDrive/ai-payment-recovery/artifacts/metadata/label_mapping.json,True,786,PASSED
+Selected Model Metadata,selected_model_metadata.json,/content/drive/MyDrive/ai-payment-recovery/artifacts/metadata/selected_model_metadata.json,True,3311,PASSED
+SHAP Explanation Pipeline,shap_explanation_pipeline.pkl,/content/drive/MyDrive/ai-payment-recovery/artifacts/models/shap_explanation_pipeline.pkl,True,6746819,PASSED
+SHAP Feature Mapping,shap_feature_mapping.json,/content/drive/MyDrive/ai-payment-recovery/artifacts/metadata/shap_feature_mapping.json,True,5055,PASSED
+SHAP Configuration,shap_explainability_config.json,/content/drive/MyDrive/ai-payment-recovery/artifacts/metadata/shap_explainability_config.json,True,6875,PASSED
+SHAP Artifact Manifest,shap_artifact_manifest.json,/content/drive/MyDrive/ai-payment-recovery/artifacts/metadata/shap_artifact_manifest.json,True,40311,PASSED
+Notebook 03,notebook_03_summary.json,/content/drive/MyDrive/ai-payment-recovery/artifacts/metadata/notebook_03_summary.json,True,1910,PASSED
+Notebook 06,notebook_06_summary.json,/content/drive/MyDrive/ai-payment-recovery/artifacts/metadata/notebook_06_summary.json,True,2587,PASSED
+Notebook 04,notebook_04_summary.json,/content/drive/MyDrive/ai-payment-recovery/artifacts/metadata/notebook_04_summary.json,True,1773,PASSED
+Notebook 05,notebook_05_summary.json,/content/drive/MyDrive/ai-payment-recovery/artifacts/metadata/notebook_05_summary.json,True,1724,PASSED

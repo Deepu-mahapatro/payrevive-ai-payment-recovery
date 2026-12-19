@@ -1,0 +1,7 @@
+Property,Value
+Strongest Scenario,bank_downtime_surge
+Highest Accuracy,0.8608333333333333
+Weakest Scenario,customer_behavior_shift
+Lowest Accuracy,0.35
+Total Scenarios,5
+Total Seed Groups,5

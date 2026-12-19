@@ -1,0 +1,495 @@
+{
+    "created_at": "2026-11-26T16:49:36.107658+00:00",
+    "evaluation_version": "1.0.0",
+    "model_version": "1.0.0",
+    "checksum_algorithm": "SHA256",
+    "evaluation_reports": [
+        {
+            "path": "artifacts/metrics/evaluation_classification_metrics.csv",
+            "format": "csv",
+            "size_bytes": 700,
+            "sha256": "646b54c4a78f8ff80dfebf8edc98f604e32f05ec2f5fb8aa786d5ecf6ef700eb"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_test_predictions.csv",
+            "format": "csv",
+            "size_bytes": 633860,
+            "sha256": "91bac9d66b0dd42c3fc9847e7af49d373aae9d22a5d54bc961587953c448cd91"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_test_original_probabilities.csv",
+            "format": "csv",
+            "size_bytes": 916282,
+            "sha256": "017326599dd7f9ccbd4b1c578b7a22c92bea321442fd32fd803ad8f84c9e3dba"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_test_calibrated_probabilities.csv",
+            "format": "csv",
+            "size_bytes": 917733,
+            "sha256": "31a4eb83c9b4a68b0c86626dfc2a166d2f0ea649385ef1703c91fe1cb08600a9"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_test_classwise.csv",
+            "format": "csv",
+            "size_bytes": 1777,
+            "sha256": "97aefc95ef32354c1fea2acbcef7109aa1cb14065cea6e04c304a73f9b38bc1d"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_test_discrimination.csv",
+            "format": "csv",
+            "size_bytes": 1015,
+            "sha256": "ad2160ca80a80cf98cdff601cbac9e36aaf275587fd2382fed5ecdd67425bcab"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_test_original_confusion.csv",
+            "format": "csv",
+            "size_bytes": 380,
+            "sha256": "82218a640a86f9fce0609b0158bb099a778dfb3c61cb0f0c0567ebcf21c0bdc4"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_test_calibrated_confusion.csv",
+            "format": "csv",
+            "size_bytes": 380,
+            "sha256": "0970a413646dd60944f64681940aa5c4ae997fe45111841662f1ddab5495b0fc"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_test_normalized_confusion.csv",
+            "format": "csv",
+            "size_bytes": 1195,
+            "sha256": "d69bb4eeb7f5446995d942bc45ff0cc812ea5233b8e9f39045345f4972e0eb51"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_predictions.csv",
+            "format": "csv",
+            "size_bytes": 743780,
+            "sha256": "b2be0e7105c95b4b3f74437730a204dc18ffa850253ba3f863366a21d8f2b022"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_original_probabilities.csv",
+            "format": "csv",
+            "size_bytes": 915373,
+            "sha256": "0d9fe011cb09106db23ff40781440b3d11f93b04b89abbf177866a2aa3bd11db"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_calibrated_probabilities.csv",
+            "format": "csv",
+            "size_bytes": 916817,
+            "sha256": "521c77187ea2e71e578c2bdbf7d151d629259c9ea7f597bf2aa293c8fcdfcb44"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_classwise.csv",
+            "format": "csv",
+            "size_bytes": 1774,
+            "sha256": "1919a3e5dafbcb5dbdf2decdcd06d17179bb92bfb9d9eca888b1a70f0830fafe"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_discrimination.csv",
+            "format": "csv",
+            "size_bytes": 1018,
+            "sha256": "66ea6a4bcb0d5db4e4ced34e678d9f9ee8873d43482e1f56a5624ee45958cc1d"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_original_confusion.csv",
+            "format": "csv",
+            "size_bytes": 387,
+            "sha256": "b641d5eefc92e96442f56a02b0671142ee977435c903202bffbe726e94b8f6f0"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_calibrated_confusion.csv",
+            "format": "csv",
+            "size_bytes": 386,
+            "sha256": "5a93147590953932ee14c9ec93996b5dcdb70117ecfa5ed2ef48c9d50fd848de"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_normalized_confusion.csv",
+            "format": "csv",
+            "size_bytes": 1153,
+            "sha256": "ed6b7ab974f9760e0278a2d552a5a5d65505822235825163c4821bf7c750fa1b"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_misclassification_pairs.csv",
+            "format": "csv",
+            "size_bytes": 1372,
+            "sha256": "f153e759ad7de8ea066d2e54101d38e38231c8f487eeae46764ea37511fa9072"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_calibration_metrics.csv",
+            "format": "csv",
+            "size_bytes": 657,
+            "sha256": "eb51479a26b158413eae88de1fc973510bd59f61bd48abb19b2b45e9a2e3165f"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_reliability.csv",
+            "format": "csv",
+            "size_bytes": 3880,
+            "sha256": "b32aef1bcbc60c34a540ef16e57961adcd0897f3ea87b6983033d2256f6e8513"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_test_uncertainty.csv",
+            "format": "csv",
+            "size_bytes": 918743,
+            "sha256": "fb514d93c3fd49174573e87758fdfe7b1f9f984c8d531336afcacf7c598977b8"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_uncertainty.csv",
+            "format": "csv",
+            "size_bytes": 1053503,
+            "sha256": "9fc46f463d1c8c2315d5a2f647456d55c65991c99395b7930faf9a5382b3073e"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_uncertainty_summary.csv",
+            "format": "csv",
+            "size_bytes": 204,
+            "sha256": "1ad89e675599b25728798e173c29ddc57fc24618377c83690d91f6b76230741e"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_test_diagnosis.csv",
+            "format": "csv",
+            "size_bytes": 1274283,
+            "sha256": "40690716fe32056fe1ebb7470932a2177bc41c5a1a192b91b2b7969d26dd7ea0"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_diagnosis.csv",
+            "format": "csv",
+            "size_bytes": 1405598,
+            "sha256": "e7ef6d81be953b583431c5abab8c8ef543ebb2579cef15a5e8a25a05230eb71e"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_test_confidence_levels.csv",
+            "format": "csv",
+            "size_bytes": 335,
+            "sha256": "139f708641688fe6fc06c2a4b47088f1587400a8664c70ad59359f1625015c35"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_confidence_levels.csv",
+            "format": "csv",
+            "size_bytes": 335,
+            "sha256": "18b0adcd2e0b8e6b59cb2be2ecd16aafaab9a843ebf63b9b27163e6d60f7801b"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_test_threshold_analysis.csv",
+            "format": "csv",
+            "size_bytes": 3275,
+            "sha256": "ad1311ac28cba4593d8a3c23ffb9726c94478dc2985dbcf933991bcacd2cbf3a"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_threshold_analysis.csv",
+            "format": "csv",
+            "size_bytes": 3211,
+            "sha256": "2e99329cc5072fa18411b7df376894242574b58a665c6b9a2aa1c830ca268c45"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_fixed_policy.csv",
+            "format": "csv",
+            "size_bytes": 295,
+            "sha256": "23b0bb1f2b2217ca6a5a7e573fd85d32e6420448bdf7f0e4942f6911874a4720"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_fallback_summary.csv",
+            "format": "csv",
+            "size_bytes": 199,
+            "sha256": "77307d304c2489b1e6e1d220b181ace7167589a4ab4488aebbbf412f48149677"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_confidence_generalization.csv",
+            "format": "csv",
+            "size_bytes": 358,
+            "sha256": "104ae93c7a44ca2d112a849d1a0ccc8032a5a95ed48f122ccbe03a7ec05f2faa"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_scenarios.csv",
+            "format": "csv",
+            "size_bytes": 1131,
+            "sha256": "eb66dd71d961b3cc8209862f41f0cf889e02456e7398b3448055aaefdf1b9ea4"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_shifted_groups.csv",
+            "format": "csv",
+            "size_bytes": 1062,
+            "sha256": "5d456502b1da39845fb02659cae5c77d2a5364201611b5c01a78f144a93f353e"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_test_groups.csv",
+            "format": "csv",
+            "size_bytes": 2504,
+            "sha256": "768191ad9b3848425f10a713c33272afafa21519c749ac1c9f473b8dbb55dd0e"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_scenario_summary.csv",
+            "format": "csv",
+            "size_bytes": 190,
+            "sha256": "fca948a0687ada4d05d7185b123ff07e600d1dd5fb732f22518c44607d1b6670"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_feature_drift.csv",
+            "format": "csv",
+            "size_bytes": 3638,
+            "sha256": "a477d8312a316431a1f14ba858ac38e6bf07ea3ffc3f1863199f83ef18bfc27c"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_feature_drift_summary.csv",
+            "format": "csv",
+            "size_bytes": 65,
+            "sha256": "c4d87f8bc651a058c5d7226f93e002520c223f4f6ad34b552d0e497c57456f9d"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_drift_alerts.csv",
+            "format": "csv",
+            "size_bytes": 509,
+            "sha256": "05d7ff337d854b841d6624fafef5238fb78149f54807c06c306b8080d7d4f10e"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_model_generalization.csv",
+            "format": "csv",
+            "size_bytes": 601,
+            "sha256": "2f3d108c3eb6b048899cdff5ec47e9114aadd7b30bbe2b3dd20617a8456bdb7a"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_calibrated_generalization.csv",
+            "format": "csv",
+            "size_bytes": 361,
+            "sha256": "a0d2e33ada4e6438dc6654d2738039577e04f30c8d1b857afa4de48444cb7691"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_calibration_generalization.csv",
+            "format": "csv",
+            "size_bytes": 350,
+            "sha256": "d9fedd9f72b84219da0f121134ec7c97cd5b9f24cdb51cf38cff9a8104c9f7a6"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_performance_degradation.csv",
+            "format": "csv",
+            "size_bytes": 663,
+            "sha256": "513acf3840021b50791b05c5877a4b507f9a500cd2a20dd27f15b82b7d1c8913"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_robustness_assessment.csv",
+            "format": "csv",
+            "size_bytes": 222,
+            "sha256": "a21e2f410730a2beb03988891abfdcb6ddcddce8a0fa27a440090c28e6058443"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_inference_benchmark.csv",
+            "format": "csv",
+            "size_bytes": 3657,
+            "sha256": "b163f8a73cfc22804cfbb41a562237dce0ec138cd1a799b8c906636d21c1baa3"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_classifier_latency.csv",
+            "format": "csv",
+            "size_bytes": 495,
+            "sha256": "f522b32e167a67f32be52ca6dae850270fc8b01b0ec9b47f88d275f23df3d3c1"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_robustness_verification.csv",
+            "format": "csv",
+            "size_bytes": 863,
+            "sha256": "af60d5927c3b3d8b20d91b80801d54a94974be6281fbd4b72044326d91e7715d"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_stage_03_summary.csv",
+            "format": "csv",
+            "size_bytes": 638,
+            "sha256": "9d3eb9d62b1454364a8e1f5a2c73ed38c2ae42ac70265f75d288a05b211b3d76"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_artifact_integrity.csv",
+            "format": "csv",
+            "size_bytes": 6106,
+            "sha256": "fd98c02cff70120a4312b7b3e6087001cae060f3a6ed734e79056115ae1615f3"
+        },
+        {
+            "path": "artifacts/metrics/evaluation_artifact_integrity_summary.csv",
+            "format": "csv",
+            "size_bytes": 139,
+            "sha256": "b3ce1e7291a4efcc6236dc519b23e5ba896dbe3590419b72a7ee04304581b34a"
+        },
+        {
+            "path": "artifacts/metrics/notebook_04_verification.csv",
+            "format": "csv",
+            "size_bytes": 1366,
+            "sha256": "51b2137437df271c146dc3aeafb76ff3511d5f59f36d6ad64078fc01fa90bfa9"
+        }
+    ],
+    "evaluation_plots": [
+        {
+            "path": "artifacts/plots/evaluation_test_original_confusion.png",
+            "format": "png",
+            "size_bytes": 177561,
+            "sha256": "5f241b8e61ff4814403c54a8a21f4ef9b23bbf370447e8ddc83091afc4363644"
+        },
+        {
+            "path": "artifacts/plots/evaluation_test_calibrated_confusion.png",
+            "format": "png",
+            "size_bytes": 177471,
+            "sha256": "eb22e2a869c63b9e9b1335728af7015db5a37a0e6e73ca55567e4026594a47fa"
+        },
+        {
+            "path": "artifacts/plots/evaluation_shifted_original_confusion.png",
+            "format": "png",
+            "size_bytes": 183050,
+            "sha256": "d729705cb78bf38196f3d55f6f5e92415393066ec7954150993f1543c863e393"
+        },
+        {
+            "path": "artifacts/plots/evaluation_shifted_calibrated_confusion.png",
+            "format": "png",
+            "size_bytes": 181571,
+            "sha256": "de669a0a4641503cc0a2bb73393bab4dec8828acf4e760417c602f6e76e6b7c2"
+        },
+        {
+            "path": "artifacts/plots/evaluation_classification_performance.png",
+            "format": "png",
+            "size_bytes": 77703,
+            "sha256": "04a23cc85d87cee13fd9685e69cfadae6175d33753902171001c83bd39f78a9a"
+        },
+        {
+            "path": "artifacts/plots/evaluation_reliability.png",
+            "format": "png",
+            "size_bytes": 194010,
+            "sha256": "83d5cb312d7f1ec985e66ce481e9e577045c7251cfb7ab5b8dc43509084a4d47"
+        },
+        {
+            "path": "artifacts/plots/evaluation_confidence.png",
+            "format": "png",
+            "size_bytes": 62489,
+            "sha256": "7f6c5241b518eb06290730ab07e3e1469989741b031d1f4e65fe422d436035a0"
+        },
+        {
+            "path": "artifacts/plots/evaluation_entropy.png",
+            "format": "png",
+            "size_bytes": 75386,
+            "sha256": "d49af030310be8ba59bef5d1020a8fb149bb4e2e6fdbff3ccee5ccfd91850371"
+        },
+        {
+            "path": "artifacts/plots/evaluation_probability_margin.png",
+            "format": "png",
+            "size_bytes": 64394,
+            "sha256": "5c094bc869601f689456ed6f2abfdac56aeb46aaf9b19ee5f9fca8ea7195e33e"
+        },
+        {
+            "path": "artifacts/plots/evaluation_confidence_levels.png",
+            "format": "png",
+            "size_bytes": 55585,
+            "sha256": "3c83815c12456b461e58d631957348ee220fbe245d4a7b4511091259f2568275"
+        },
+        {
+            "path": "artifacts/plots/evaluation_risk_coverage.png",
+            "format": "png",
+            "size_bytes": 101608,
+            "sha256": "33e6c631d0c9c83f5f32702cbf4ffd8df3aab8a00b286d208ae3001161e4f668"
+        },
+        {
+            "path": "artifacts/plots/evaluation_scenario_performance.png",
+            "format": "png",
+            "size_bytes": 74858,
+            "sha256": "87b0ef6a4e3c229b487559ffa2fa9c7c3584bd513f4e1403d94b91b9c214c6c0"
+        },
+        {
+            "path": "artifacts/plots/evaluation_seed_group_performance.png",
+            "format": "png",
+            "size_bytes": 51113,
+            "sha256": "3660085bdf9d56bcc41cd9f564da15e47683d318491eb7ed81fae36c285f5c16"
+        },
+        {
+            "path": "artifacts/plots/evaluation_numerical_drift.png",
+            "format": "png",
+            "size_bytes": 108616,
+            "sha256": "a510c247caafa7c7c15b27e67e9686b9b72d40b359e284e784eae44eeff6aff2"
+        },
+        {
+            "path": "artifacts/plots/evaluation_categorical_drift.png",
+            "format": "png",
+            "size_bytes": 87208,
+            "sha256": "8cfaa44054d690f1b5732938690b914a104492b7e4a88014ccd90b98ecb6c48a"
+        },
+        {
+            "path": "artifacts/plots/evaluation_feature_drift.png",
+            "format": "png",
+            "size_bytes": 53102,
+            "sha256": "f70d9d868e546ea034e1972b8c30f237d4f184086c6ce0a6bcd7dc9ab70b8a84"
+        },
+        {
+            "path": "artifacts/plots/evaluation_generalization.png",
+            "format": "png",
+            "size_bytes": 61448,
+            "sha256": "41aea1348f5857ea7ed0cd6e8f2bfc19b1eb729c258183fd587b0221ae28db99"
+        },
+        {
+            "path": "artifacts/plots/evaluation_performance_degradation.png",
+            "format": "png",
+            "size_bytes": 61084,
+            "sha256": "d0631583a5e151168944909c20c882115072f0147d6a23ad1bb9d1f533a5c73f"
+        },
+        {
+            "path": "artifacts/plots/evaluation_inference_latency.png",
+            "format": "png",
+            "size_bytes": 103938,
+            "sha256": "4fe0914810da3efe21c907c7dff67a055a70db24ec81cf9e30a178eb97fd8c51"
+        },
+        {
+            "path": "artifacts/plots/evaluation_inference_throughput.png",
+            "format": "png",
+            "size_bytes": 103773,
+            "sha256": "bc9d2485be5b3689074859109657822c8649d7023a78441c27b3fde1399b152b"
+        }
+    ],
+    "evaluation_metadata": [
+        {
+            "path": "artifacts/metadata/evaluation_config.json",
+            "format": "json",
+            "size_bytes": 5036,
+            "sha256": "db250751d2496e217a83160e058466767cdb9c8d109f4b9dfec39c28670d2e3f"
+        },
+        {
+            "path": "artifacts/metadata/evaluation_metadata.json",
+            "format": "json",
+            "size_bytes": 5354,
+            "sha256": "be6b1311a767568a82f13e589bac150039b52305014d7b62e204b9c3f7939ed1"
+        },
+        {
+            "path": "artifacts/metadata/notebook_04_summary.json",
+            "format": "json",
+            "size_bytes": 1773,
+            "sha256": "ba40323524688664842568d920862ac5dfb93e6c7b412802b85e1ffe84c1f618"
+        }
+    ],
+    "model_dependencies": [
+        {
+            "path": "artifacts/models/selected_model.joblib",
+            "format": "joblib",
+            "size_bytes": 364387,
+            "sha256": "345772b2ea30a244fb7479cbf1905c2a842ed1d566d98f64b35b05aed689df67"
+        },
+        {
+            "path": "artifacts/preprocessors/preprocessor.joblib",
+            "format": "joblib",
+            "size_bytes": 2183,
+            "sha256": "2076045077bf0c6acba0fdfe016ef7db2437f180b840e0c8ed565dc073207010"
+        },
+        {
+            "path": "artifacts/preprocessors/label_encoder.joblib",
+            "format": "joblib",
+            "size_bytes": 422,
+            "sha256": "239f14d9198b058cca72256822ed3e1ed519d4b813ec4f6b86e2b9d3e75c9941"
+        },
+        {
+            "path": "artifacts/calibration/selected_calibrator.pkl",
+            "format": "pkl",
+            "size_bytes": 7307,
+            "sha256": "29ceff40e5c21e449e5051c09e0f8217d46e158d356ebd19cd79b0eed6efe247"
+        },
+        {
+            "path": "artifacts/calibration/confidence_policy.json",
+            "format": "json",
+            "size_bytes": 3600,
+            "sha256": "ececa227ca3f2251944b5806af8d136637f8dd63fe3ffd11af4ef185503b4966"
+        }
+    ],
+    "artifact_counts": {
+        "reports": 51,
+        "plots": 20,
+        "metadata_excluding_manifest": 3,
+        "dependencies": 5
+    },
+    "finalized_at": "2026-11-26T17:00:31.053054+00:00"
+}

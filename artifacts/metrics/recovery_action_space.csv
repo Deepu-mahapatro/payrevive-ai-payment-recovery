@@ -1,0 +1,9 @@
+Action,Description,Retry Authorization Required,Customer Interaction Required,Minimum Delay Minutes,Learnable Action
+IMMEDIATE_RETRY,Retry an eligible temporary failure,True,False,0,True
+DELAYED_RETRY,Retry after a configured delay,True,False,15,True
+REQUEST_REAUTHENTICATION,Request customer authentication,False,True,0,True
+REQUEST_CORRECTION,Request corrected payment information,False,True,0,True
+NOTIFY_CUSTOMER,Notify the customer about the failure,False,True,0,True
+ESCALATE_MERCHANT,Escalate a merchant-side issue,False,False,0,True
+MANUAL_REVIEW,Request human verification,False,False,0,False
+STOP_RETRY,Stop further recovery attempts,False,False,0,False

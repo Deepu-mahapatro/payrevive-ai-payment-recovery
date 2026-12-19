@@ -1,0 +1,7 @@
+Category,PASSED,FAILED,Total
+Artifact Integrity,104,0,104
+Joblib Model,30,0,30
+Metadata,5,0,5
+Native XGBoost,12,0,12
+Pipeline,13,0,13
+Preprocessing,3,0,3

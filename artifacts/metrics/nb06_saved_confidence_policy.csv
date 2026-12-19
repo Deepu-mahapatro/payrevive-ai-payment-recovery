@@ -1,0 +1,11 @@
+Property,Value
+Policy Version,1.0.0
+Policy Status,CANDIDATE_POLICY
+High Confidence Enabled,True
+High Confidence Threshold,0.8
+Medium Confidence Enabled,False
+Medium Confidence Threshold,
+Maximum Entropy,0.5
+Minimum Margin,0.2
+Automatic Payment Retry,DISABLED
+Deployment Status,NOT_APPROVED

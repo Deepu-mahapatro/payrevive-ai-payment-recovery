@@ -1,0 +1,3 @@
+Partition,Records,Unique Payments,Record Proportion,Failure Causes,Payment Methods
+WARMUP,14047,4198,0.70235,7,4
+EVALUATION,5953,1800,0.29765,7,4

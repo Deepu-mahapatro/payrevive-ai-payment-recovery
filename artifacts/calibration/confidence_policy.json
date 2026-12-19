@@ -1,0 +1,119 @@
+{
+    "created_at": "2026-11-26T15:33:13.790977+00:00",
+    "policy_version": "1.0.0",
+    "model_version": "1.0.0",
+    "calibration_version": "1.0.0",
+    "calibration_method": "Sigmoid",
+    "policy_status": "CANDIDATE_POLICY",
+    "candidate_thresholds": [
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95
+    ],
+    "high_confidence": {
+        "enabled": true,
+        "threshold": 0.8,
+        "target_accuracy": 0.95,
+        "minimum_coverage": 0.2,
+        "minimum_records": 100,
+        "minimum_records_per_group": 30
+    },
+    "medium_confidence": {
+        "enabled": false,
+        "threshold": null,
+        "target_accuracy": 0.8,
+        "minimum_coverage": 0.2,
+        "minimum_records": 100,
+        "minimum_records_per_group": 30
+    },
+    "uncertainty_safeguards": {
+        "maximum_normalized_entropy": 0.5,
+        "minimum_probability_margin": 0.2,
+        "applied_to": "HIGH"
+    },
+    "routing_policy": {
+        "HIGH": {
+            "diagnosis_status": "ACCEPTED",
+            "next_step": "RECOVERY_POLICY_EVALUATION",
+            "recovery_policy_allowed": true,
+            "automatic_payment_retry_allowed": false,
+            "manual_review_required": false
+        },
+        "MEDIUM": {
+            "diagnosis_status": "REQUIRES_VERIFICATION",
+            "next_step": "ADDITIONAL_VERIFICATION",
+            "recovery_policy_allowed": false,
+            "automatic_payment_retry_allowed": false,
+            "manual_review_required": true
+        },
+        "LOW": {
+            "diagnosis_status": "UNCERTAIN",
+            "next_step": "MANUAL_REVIEW",
+            "recovery_policy_allowed": false,
+            "automatic_payment_retry_allowed": false,
+            "manual_review_required": true
+        }
+    },
+    "invalid_input_fallback": {
+        "diagnosis_status": "INVALID_INPUT",
+        "next_step": "MANUAL_REVIEW",
+        "recovery_policy_allowed": false,
+        "automatic_payment_retry_allowed": false,
+        "manual_review_required": true
+    },
+    "inference_failure_fallback": {
+        "diagnosis_status": "INFERENCE_FAILED",
+        "next_step": "MANUAL_REVIEW",
+        "recovery_policy_allowed": false,
+        "automatic_payment_retry_allowed": false,
+        "manual_review_required": true
+    },
+    "assessment_performance": [
+        {
+            "Confidence Level": "HIGH",
+            "Records": 499,
+            "Coverage": 0.62375,
+            "Correct Predictions": 477,
+            "Accuracy": 0.9559118236472945,
+            "Mean Confidence": 0.9428923799544634,
+            "Mean Entropy": 0.11473328548095525,
+            "Mean Margin": 0.8986265950839486
+        },
+        {
+            "Confidence Level": "MEDIUM",
+            "Records": 0,
+            "Coverage": 0.0,
+            "Correct Predictions": 0,
+            "Accuracy": null,
+            "Mean Confidence": null,
+            "Mean Entropy": null,
+            "Mean Margin": null
+        },
+        {
+            "Confidence Level": "LOW",
+            "Records": 301,
+            "Coverage": 0.37625,
+            "Correct Predictions": 173,
+            "Accuracy": 0.574750830564784,
+            "Mean Confidence": 0.62060862014542,
+            "Mean Entropy": 0.44937146198287603,
+            "Mean Margin": 0.33954863708725563
+        }
+    ],
+    "automatic_payment_retry_allowed": false,
+    "independent_evaluation_status": "PENDING",
+    "deployment_status": "NOT_APPROVED"
+}

@@ -1,0 +1,21 @@
+Verification,Status
+Calibration record count,PASSED
+Feature and label alignment,PASSED
+Processed feature count,PASSED
+Processed feature order,PASSED
+Numeric feature types,PASSED
+Missing feature values,PASSED
+Missing target values,PASSED
+Finite feature values,PASSED
+Integer target labels,PASSED
+Valid target labels,PASSED
+Complete target classes,PASSED
+Excluded feature verification,PASSED
+Source seed alignment,PASSED
+Calibration group metadata,PASSED
+Training group separation,PASSED
+Validation group separation,PASSED
+Engineered feature count,PASSED
+Engineered feature completeness,PASSED
+Processed feature equivalence,PASSED
+Encoded target equivalence,PASSED

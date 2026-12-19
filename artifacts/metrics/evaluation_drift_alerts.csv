@@ -1,0 +1,5 @@
+Dataset,Feature,Feature Type,Primary Metric,Drift Score,KS Statistic,KS P-Value,Unknown Category Rate,Drift Level
+Shifted,bank_success_rate_1h,Numerical,PSI,0.8246885151927633,0.36475595238095243,0.0,,HIGH
+Shifted,bank_failure_count_1h,Numerical,PSI,1.4739367983480558,0.5457916666666667,0.0,,HIGH
+Shifted,method_success_rate_1h,Numerical,PSI,0.8676174096779578,0.4200714285714286,0.0,,HIGH
+Shifted,customer_success_rate_30d,Numerical,PSI,0.12371886370900155,0.1252797619047619,6.57717959208791e-54,,MODERATE

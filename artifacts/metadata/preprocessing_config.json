@@ -1,0 +1,43 @@
+{
+    "created_at": "2026-11-26T04:05:40.295647+00:00",
+    "preprocessing_version": "1.0.0",
+    "fit_dataset": "training",
+    "feature_engineering": {
+        "method": "cyclical_encoding",
+        "hour_period": 24,
+        "day_period": 7,
+        "retain_original_time_features": true
+    },
+    "categorical_transformer": {
+        "name": "OneHotEncoder",
+        "handle_unknown": "ignore",
+        "sparse_output": false,
+        "dtype": "float64"
+    },
+    "numerical_transformer": {
+        "name": "StandardScaler",
+        "with_mean": true,
+        "with_std": true
+    },
+    "boolean_transformer": {
+        "name": "FunctionTransformer",
+        "dtype": "float64"
+    },
+    "target_transformer": {
+        "name": "LabelEncoder"
+    },
+    "pipeline_input": "selected_engineered_features",
+    "missing_value_policy": "reject_invalid_input",
+    "remainder": "drop",
+    "artifact_paths": {
+        "preprocessor": "artifacts/preprocessors/preprocessor.joblib",
+        "label_encoder": "artifacts/preprocessors/label_encoder.joblib"
+    },
+    "library_versions": {
+        "python": "3.13.18",
+        "pandas": "2.2.3",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.6.1",
+        "joblib": "1.6.0"
+    }
+}

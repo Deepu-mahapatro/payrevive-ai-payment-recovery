@@ -1,0 +1,9 @@
+Test,Rejected,State Unchanged,Status
+Invalid binary outcome,True,True,PASSED
+Negative recovered amount,True,True,PASSED
+Excess recovered amount,True,True,PASSED
+Negative recovery cost,True,True,PASSED
+Negative recovery time,True,True,PASSED
+Non-finite recovery cost,True,True,PASSED
+Inconsistent recovery outcome,True,True,PASSED
+Unknown decision,True,True,PASSED

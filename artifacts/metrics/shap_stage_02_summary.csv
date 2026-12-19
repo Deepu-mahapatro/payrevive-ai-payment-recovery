@@ -1,0 +1,20 @@
+Property,Value
+Stage,Global Model Explainability
+Explanation Records,1000
+Processed Features,44
+Engineered Features,18
+Original Features,14
+Target Classes,7
+Total SHAP Contributions,308000
+Global Importance Records,44
+Class-wise Importance Records,308
+Original Feature Importance Records,14
+Most Influential Processed Feature,customer_success_rate_30d
+Most Influential Original Feature,error_reason
+Maximum Additivity Error,6.776472986302906e-06
+Explanation Seconds,129.548967295
+Generated Visualizations,23
+Verification Checks,40
+Passed Checks,40
+Failed Checks,0
+Stage Status,COMPLETED

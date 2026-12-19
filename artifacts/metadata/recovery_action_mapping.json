@@ -1,0 +1,109 @@
+{
+  "policy_version": "1.0.0",
+  "actions": [
+    "IMMEDIATE_RETRY",
+    "DELAYED_RETRY",
+    "REQUEST_REAUTHENTICATION",
+    "REQUEST_CORRECTION",
+    "NOTIFY_CUSTOMER",
+    "ESCALATE_MERCHANT",
+    "MANUAL_REVIEW",
+    "STOP_RETRY"
+  ],
+  "learnable_actions": [
+    "IMMEDIATE_RETRY",
+    "DELAYED_RETRY",
+    "REQUEST_REAUTHENTICATION",
+    "REQUEST_CORRECTION",
+    "NOTIFY_CUSTOMER",
+    "ESCALATE_MERCHANT"
+  ],
+  "retry_actions": [
+    "DELAYED_RETRY",
+    "IMMEDIATE_RETRY"
+  ],
+  "action_configuration": {
+    "IMMEDIATE_RETRY": {
+      "description": "Retry an eligible temporary failure",
+      "requires_retry_authorization": true,
+      "requires_customer_interaction": false,
+      "minimum_delay_minutes": 0
+    },
+    "DELAYED_RETRY": {
+      "description": "Retry after a configured delay",
+      "requires_retry_authorization": true,
+      "requires_customer_interaction": false,
+      "minimum_delay_minutes": 15
+    },
+    "REQUEST_REAUTHENTICATION": {
+      "description": "Request customer authentication",
+      "requires_retry_authorization": false,
+      "requires_customer_interaction": true,
+      "minimum_delay_minutes": 0
+    },
+    "REQUEST_CORRECTION": {
+      "description": "Request corrected payment information",
+      "requires_retry_authorization": false,
+      "requires_customer_interaction": true,
+      "minimum_delay_minutes": 0
+    },
+    "NOTIFY_CUSTOMER": {
+      "description": "Notify the customer about the failure",
+      "requires_retry_authorization": false,
+      "requires_customer_interaction": true,
+      "minimum_delay_minutes": 0
+    },
+    "ESCALATE_MERCHANT": {
+      "description": "Escalate a merchant-side issue",
+      "requires_retry_authorization": false,
+      "requires_customer_interaction": false,
+      "minimum_delay_minutes": 0
+    },
+    "MANUAL_REVIEW": {
+      "description": "Request human verification",
+      "requires_retry_authorization": false,
+      "requires_customer_interaction": false,
+      "minimum_delay_minutes": 0
+    },
+    "STOP_RETRY": {
+      "description": "Stop further recovery attempts",
+      "requires_retry_authorization": false,
+      "requires_customer_interaction": false,
+      "minimum_delay_minutes": 0
+    }
+  },
+  "failure_cause_mapping": {
+    "AUTH_TIMEOUT": [
+      "REQUEST_REAUTHENTICATION",
+      "NOTIFY_CUSTOMER",
+      "MANUAL_REVIEW"
+    ],
+    "BANK_DOWNTIME": [
+      "DELAYED_RETRY",
+      "NOTIFY_CUSTOMER",
+      "MANUAL_REVIEW"
+    ],
+    "INSUFFICIENT_FUNDS": [
+      "NOTIFY_CUSTOMER",
+      "MANUAL_REVIEW"
+    ],
+    "MERCHANT_ERROR": [
+      "ESCALATE_MERCHANT",
+      "MANUAL_REVIEW"
+    ],
+    "NETWORK_TRANSIENT": [
+      "IMMEDIATE_RETRY",
+      "DELAYED_RETRY",
+      "NOTIFY_CUSTOMER",
+      "MANUAL_REVIEW"
+    ],
+    "PERMANENT_DECLINE": [
+      "STOP_RETRY"
+    ],
+    "WRONG_CREDENTIALS": [
+      "REQUEST_CORRECTION",
+      "NOTIFY_CUSTOMER",
+      "MANUAL_REVIEW"
+    ]
+  }
+}

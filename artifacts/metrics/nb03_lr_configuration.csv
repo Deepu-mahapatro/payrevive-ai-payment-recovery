@@ -1,0 +1,7 @@
+Parameter,Value
+C,1.0
+solver,lbfgs
+max_iter,1000
+class_weight,None
+tol,0.0001
+random_state,42

@@ -1,0 +1,13 @@
+Property,Value
+Processed Feedback,2
+Learning Updates,2
+Successful Recoveries,1
+Unsuccessful Recoveries,1
+Total Recovered Amount,1000.0
+Total Recovery Cost,4.0
+Total Recovery Time (Minutes),30.0
+Net Recovery Value,996.0
+Duplicate Feedback Protection,PASSED
+Conflicting Feedback Protection,PASSED
+Invalid Feedback Protection,PASSED
+Main Policy State Unchanged,True

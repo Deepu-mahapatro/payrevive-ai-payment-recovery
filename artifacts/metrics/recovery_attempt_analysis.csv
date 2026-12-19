@@ -1,0 +1,2 @@
+attempt_number,Records,Successful_Recoveries,Recovery_Rate,Mean_Confidence,Mean_Recovery_Cost,Total_Recovered_Amount,Total_Recovery_Cost,Mean_Reward,Failed_Recoveries,Coverage,Mean_Successful_Recovery_Time
+1,20000,5830,0.2915,0.76404339,5.158225,12222476.53,103164.5,0.2915,14170,1.0,708.6811320754717

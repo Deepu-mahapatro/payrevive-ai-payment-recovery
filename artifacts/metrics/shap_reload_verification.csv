@@ -1,0 +1,18 @@
+Check,Status,Details
+Artifact manifest verified before reload,PASSED,
+Explanation pipeline successfully reloaded,PASSED,
+Model version preserved,PASSED,
+Explainability version preserved,PASSED,
+Class ordering preserved,PASSED,
+Original feature ordering preserved,PASSED,
+Processed feature ordering preserved,PASSED,
+Processed-to-original feature mapping preserved,PASSED,
+Explanation output space preserved,PASSED,
+Saved independent test SHAP arrays verified,PASSED,
+Saved shifted SHAP arrays verified,PASSED,
+Reloaded prediction and explanation consistency,PASSED,10 records
+Reloaded invalid input fallback,PASSED,
+Reloaded unknown category fallback,PASSED,
+Independent Python process explanations verified,PASSED,
+Independent Python process fallback verified,PASSED,
+Original dependencies unchanged after reload,PASSED,

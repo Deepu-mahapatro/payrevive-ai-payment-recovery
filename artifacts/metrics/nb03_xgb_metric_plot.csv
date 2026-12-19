@@ -1,0 +1,13 @@
+Dataset,Metric,Score
+Training,accuracy,0.8510714285714286
+Validation,accuracy,0.8283333333333334
+Training,precision_macro,0.8582466021320533
+Validation,precision_macro,0.8300566504041431
+Training,recall_macro,0.8430580351487321
+Validation,recall_macro,0.8129132828436275
+Training,f1_macro,0.8500240530148474
+Validation,f1_macro,0.8204090549852543
+Training,f1_weighted,0.8504366267798444
+Validation,f1_weighted,0.8275835850618908
+Training,balanced_accuracy,0.8430580351487321
+Validation,balanced_accuracy,0.8129132828436275

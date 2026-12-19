@@ -1,0 +1,9 @@
+Property,Value
+Independent Test Records,1000.0
+Shifted Explanation Records,1000.0
+Original Features,14.0
+Rank Correlation,1.0
+Jensen-Shannon Distance,0.041445517552740826
+Jensen-Shannon Divergence,0.001717730925214548
+Maximum Shifted Additivity Error,7.719155659557941e-06
+Shifted Explanation Seconds,125.16685173999997

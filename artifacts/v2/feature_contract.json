@@ -1,0 +1,95 @@
+{
+    "feature_version": "2.0.0",
+    "timezone": "Asia/Kolkata",
+    "currency": "INR",
+    "amount_unit": "rupees",
+    "target_column": "true_cause",
+    "raw_features": [
+        "error_source",
+        "error_step",
+        "error_reason",
+        "payment_method",
+        "amount_rupees",
+        "hour_of_day",
+        "day_of_week",
+        "is_month_end",
+        "bank_success_rate_1h",
+        "bank_failure_count_1h",
+        "method_success_rate_1h",
+        "customer_success_rate_30d",
+        "customer_failure_count_7d",
+        "bank_history_count_1h",
+        "method_history_count_1h",
+        "customer_history_count_30d",
+        "customer_history_count_7d",
+        "bank_history_available",
+        "method_history_available",
+        "customer_history_available_30d",
+        "customer_history_available_7d"
+    ],
+    "categorical_features": [
+        "error_source",
+        "error_step",
+        "error_reason",
+        "payment_method"
+    ],
+    "numeric_features": [
+        "amount_rupees",
+        "hour_of_day",
+        "day_of_week",
+        "is_month_end",
+        "bank_success_rate_1h",
+        "bank_failure_count_1h",
+        "method_success_rate_1h",
+        "customer_success_rate_30d",
+        "customer_failure_count_7d",
+        "bank_history_count_1h",
+        "method_history_count_1h",
+        "customer_history_count_30d",
+        "customer_history_count_7d",
+        "bank_history_available",
+        "method_history_available",
+        "customer_history_available_30d",
+        "customer_history_available_7d"
+    ],
+    "feature_count": 21,
+    "failure_classes": [
+        "AUTH_TIMEOUT",
+        "BANK_DOWNTIME",
+        "INSUFFICIENT_FUNDS",
+        "MERCHANT_ERROR",
+        "NETWORK_TRANSIENT",
+        "PERMANENT_DECLINE",
+        "WRONG_CREDENTIALS"
+    ],
+    "history_windows": {
+        "bank": "1h",
+        "method": "1h",
+        "customer_success": "30d",
+        "customer_failure": "7d"
+    },
+    "history_scope": [
+        "merchant_id",
+        "currency"
+    ],
+    "history_policy": {
+        "strictly_before_payment_timestamp": true,
+        "terminal_statuses": [
+            "captured",
+            "failed"
+        ],
+        "missing_history_value": null,
+        "missing_history_indicators": true,
+        "exclude_current_payment": true,
+        "missing_identity": "history_unavailable"
+    },
+    "categorical_policy": {
+        "preserve_gateway_categories": true,
+        "missing_category": "__missing__"
+    },
+    "excluded_features": {
+        "is_maintenance_window": "No reliable maintenance source",
+        "amount_bucket": "Replaced with numeric payment amount"
+    },
+    "automatic_recovery_approved": false
+}

@@ -1,0 +1,5 @@
+Feature,Minimum,Maximum,Missing Values
+hour_sin,-1.0,1.0,0
+hour_cos,-1.0,1.0,0
+day_sin,-0.9749279121818236,0.9749279121818236,0
+day_cos,-0.9009688679024191,1.0,0

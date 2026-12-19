@@ -1,0 +1,2 @@
+Model,Candidate Configurations,CV Folds,Total CV Fits,Best CV Macro F1,Validation Macro F1,Boosting Rounds,Total Trees,Tuning Time (Seconds),Refit Time (Seconds),Status
+Optimized XGBoost,20,5,100,0.8137145936375407,0.8287068762499151,300,2100,243.7459282289999,3.3353500366210938,TRAINED

@@ -1,0 +1,12 @@
+Property,Value
+Model Version,1.0.0
+Model Family,XGBoost
+Calibration Method,Sigmoid
+Explainability Version,1.0.0
+Original Features,14
+Processed Features,44
+Failure Cause Classes,7
+High Confidence Enabled,True
+High Confidence Threshold,0.8
+Medium Confidence Enabled,False
+Medium Confidence Threshold,

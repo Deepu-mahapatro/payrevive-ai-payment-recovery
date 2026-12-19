@@ -1,0 +1,37 @@
+Verification,Status
+Project directory,PASSED
+Notebook file,PASSED
+Calibration output directory,PASSED
+Metrics output directory,PASSED
+Plots output directory,PASSED
+Metadata output directory,PASSED
+Notebook 03 completed,PASSED
+Assessment record count,PASSED
+Assessment seed groups,PASSED
+Failure cause classes,PASSED
+Original probability dimensions,PASSED
+Final probability dimensions,PASSED
+Final probability validity,PASSED
+Selected calibration method,PASSED
+Confidence distribution analysis,PASSED
+Class-wise confidence analysis,PASSED
+Entropy analysis,PASSED
+Probability margin analysis,PASSED
+Combined uncertainty analysis,PASSED
+Confidence threshold candidates,PASSED
+Threshold performance analysis,PASSED
+Confidence policy status,PASSED
+Confidence level classification,PASSED
+High confidence safety,PASSED
+Automatic payment retry disabled,PASSED
+Diagnosis verification,PASSED
+Calibration artifacts saved,PASSED
+Analysis reports saved,PASSED
+Analysis visualizations saved,PASSED
+Calibration metadata saved,PASSED
+Calibration manifest saved,PASSED
+Calibration artifact reload,PASSED
+End-to-end pipeline verification,PASSED
+Original selected model unchanged,PASSED
+Deployment restriction,PASSED
+Final verification reports saved,PASSED

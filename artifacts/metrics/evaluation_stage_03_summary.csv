@@ -1,0 +1,20 @@
+Property,Value
+Shifted Records,6000
+Shifted Scenarios,5
+Shifted Seed Groups,5
+Shifted Accuracy,0.7155
+Shifted Macro F1,0.7005560940979029
+Shifted ECE,0.09231477653891572
+Accuracy Degradation,0.11499999999999999
+Macro F1 Degradation,0.12467962425086987
+High Confidence Policy,TARGETS_NOT_MET
+Medium Confidence Policy,DISABLED
+Drift Review Status,REVIEW_REQUIRED
+Model Robustness Status,REVIEW_REQUIRED
+Classifier Latency Status,TARGET_MET
+Shifted Independence,NO_DETECTED_OVERLAP_PROVENANCE_UNVERIFIED
+Technical Verification,VERIFIED
+Model Retrained,False
+Calibration Refitted,False
+Threshold Modified,False
+Deployment Status,NOT_APPROVED

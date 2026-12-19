@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "return_code": 0,
+  "result": {
+    "status": "VERIFIED",
+    "policy_cases_verified": 5,
+    "diagnosis_integration_verified": true,
+    "actual_payment_execution": false
+  },
+  "stderr": "",
+  "python_version": "3.13.18"
+}

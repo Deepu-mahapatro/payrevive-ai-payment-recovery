@@ -1,0 +1,138 @@
+{
+    "created_at": "2026-11-26T16:49:36.107658+00:00",
+    "evaluation_version": "1.0.0",
+    "model_version": "1.0.0",
+    "selected_model": "Optimized XGBoost",
+    "selected_algorithm": "XGBoost",
+    "calibration_method": "Sigmoid",
+    "independent_test_completed": true,
+    "shifted_evaluation_completed": true,
+    "shifted_independence_status": "NO_DETECTED_OVERLAP_PROVENANCE_UNVERIFIED",
+    "test_classification_metrics": {
+        "original": {
+            "Accuracy": 0.8301666666666667,
+            "Macro Precision": 0.8348785958173529,
+            "Macro Recall": 0.8173223950623452,
+            "Macro F1": 0.8252533901429214,
+            "Weighted F1": 0.8291222335279097,
+            "Balanced Accuracy": 0.8173223950623452,
+            "Log Loss": 0.42651507114213283
+        },
+        "calibrated": {
+            "Accuracy": 0.8305,
+            "Macro Precision": 0.8323984719640999,
+            "Macro Recall": 0.8193416770915862,
+            "Macro F1": 0.8252357183487727,
+            "Weighted F1": 0.8293805066517497,
+            "Balanced Accuracy": 0.8193416770915862,
+            "Log Loss": 0.4241411773765209
+        }
+    },
+    "shifted_classification_metrics": {
+        "original": {
+            "Accuracy": 0.7188333333333333,
+            "Macro Precision": 0.7226541373190375,
+            "Macro Recall": 0.7360330629939481,
+            "Macro F1": 0.7035767635544409,
+            "Weighted F1": 0.7211775733069038,
+            "Balanced Accuracy": 0.7360330629939481,
+            "Log Loss": 0.7459562070312413
+        },
+        "calibrated": {
+            "Accuracy": 0.7155,
+            "Macro Precision": 0.7208855759912669,
+            "Macro Recall": 0.7357497536023038,
+            "Macro F1": 0.7005560940979029,
+            "Weighted F1": 0.7171604763579001,
+            "Balanced Accuracy": 0.7357497536023038,
+            "Log Loss": 0.7727172726270943
+        }
+    },
+    "test_calibration_metrics": {
+        "Accuracy": 0.8305,
+        "Log Loss": 0.4241411773765209,
+        "Multiclass Brier Score": 0.2396300938486826,
+        "Expected Calibration Error": 0.00788983131742265,
+        "Maximum Calibration Error": 0.27564255607775395,
+        "Mean Confidence": 0.8243180925680375
+    },
+    "shifted_calibration_metrics": {
+        "Accuracy": 0.7155,
+        "Log Loss": 0.7727172726270943,
+        "Multiclass Brier Score": 0.4073047770894115,
+        "Expected Calibration Error": 0.09231477653891572,
+        "Maximum Calibration Error": 0.21868685204396715,
+        "Mean Confidence": 0.805595765783686
+    },
+    "confidence_policy_results": {
+        "test_high_policy_status": "TARGETS_NOT_MET",
+        "shifted_high_policy_status": "TARGETS_NOT_MET",
+        "shifted_medium_policy_status": "DISABLED",
+        "test_high_policy_metrics": {
+            "Total Records": 6000,
+            "Accepted Records": 3800,
+            "Rejected Records": 2200,
+            "Correct Accepted": 3595,
+            "Incorrect Accepted": 205,
+            "Accepted Accuracy": 0.9460526315789474,
+            "Coverage": 0.6333333333333333,
+            "Risk": 0.05394736842105263
+        },
+        "shifted_high_policy_metrics": {
+            "Total Records": 6000,
+            "Accepted Records": 3535,
+            "Rejected Records": 2465,
+            "Correct Accepted": 2966,
+            "Incorrect Accepted": 569,
+            "Accepted Accuracy": 0.839038189533239,
+            "Coverage": 0.5891666666666666,
+            "Risk": 0.16096181046676097
+        },
+        "shifted_medium_policy_metrics": {
+            "Total Records": 6000,
+            "Accepted Records": 0,
+            "Rejected Records": 6000,
+            "Correct Accepted": 0,
+            "Incorrect Accepted": 0,
+            "Accepted Accuracy": null,
+            "Coverage": 0.0,
+            "Risk": null
+        },
+        "unsupported_test_records": 0,
+        "unsupported_shifted_records": 0
+    },
+    "robustness_results": {
+        "accuracy_degradation": 0.11499999999999999,
+        "macro_f1_degradation": 0.12467962425086987,
+        "ece_increase": 0.08442494522149308,
+        "robustness_status": "REVIEW_REQUIRED",
+        "weakest_scenario": "customer_behavior_shift",
+        "strongest_scenario": "bank_downtime_surge"
+    },
+    "drift_results": {
+        "drift_review_status": "REVIEW_REQUIRED",
+        "features_evaluated": 18,
+        "shifted_features_requiring_review": 4
+    },
+    "inference_results": {
+        "classifier_latency_status": "TARGET_MET",
+        "benchmark_records": 24
+    },
+    "technical_verification_status": "VERIFIED",
+    "model_retrained": false,
+    "calibration_refitted": false,
+    "confidence_thresholds_modified": false,
+    "shap_analysis_completed": false,
+    "recovery_policy_completed": false,
+    "automatic_payment_retry_allowed": false,
+    "deployment_status": "NOT_APPROVED",
+    "limitations": [
+        "Evaluation uses synthetic payment data.",
+        "Shifted dataset independence requires provenance verification.",
+        "Diagnostic thresholds are provisional.",
+        "Local inference latency excludes backend and network overhead.",
+        "Evaluation does not establish real-world payment recovery lift.",
+        "Technical verification does not establish production readiness."
+    ],
+    "next_notebook": "05_shap_analysis.ipynb"
+}

@@ -1,0 +1,4 @@
+Dataset,Records,Percentage,Features,Target Categories,Seed Groups
+Training,11200,70.0,18,7,28
+Validation,2400,15.0,18,7,6
+Calibration,2400,15.0,18,7,6

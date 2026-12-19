@@ -1,0 +1,11 @@
+Property,Value
+context_dimensions,"['failure_cause', 'payment_method', 'bank_reliability', 'customer_reliability', 'amount_bucket', 'attempt_bucket']"
+supported_payment_methods,"['CARD', 'NETBANKING', 'UPI', 'WALLET']"
+low_reliability_threshold,0.5
+high_reliability_threshold,0.85
+low_amount_threshold,651.87
+high_amount_threshold,1832.58
+amount_threshold_source,WARMUP_CONTEXTS_ONLY
+confidence_used_as_safety_gate,True
+unknown_payment_method_bucket,OTHER
+outcome_features_used,False

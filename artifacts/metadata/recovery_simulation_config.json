@@ -1,0 +1,263 @@
+{
+  "simulation": {
+    "simulation_version": "1.0.0",
+    "outcome_source": "EXPLICIT_SYNTHETIC_SIMULATOR",
+    "observation_horizon_minutes": 1440,
+    "default_compatible_probability": 0.35,
+    "manual_review_probability": 0.35,
+    "natural_recovery_probability": 0.05,
+    "probability_shift": 0.0,
+    "cost_multiplier": 1.0,
+    "duration_multiplier": 1.0,
+    "synthetic_confidence_threshold": 0.8,
+    "synthetic_medium_threshold": 0.6,
+    "diagnosis_correctness_assumed": true,
+    "historical_outcomes_used": false,
+    "actual_payment_execution": false
+  },
+  "benchmark": {
+    "strategies": [
+      "DO_NOTHING",
+      "NAIVE_RETRY",
+      "RULE_BASED",
+      "ENHANCED_THOMPSON_SAMPLING"
+    ],
+    "repetitions": 10,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "warmup_records": 4198,
+    "evaluation_records": 1800,
+    "episode_unit": "ONE_DECISION_PER_PAYMENT",
+    "warmup_learning_enabled": true,
+    "evaluation_learning_enabled": true,
+    "common_random_numbers": true,
+    "independent_policy_states": true,
+    "historical_outcomes_used": false,
+    "actual_payment_execution": false
+  },
+  "dataset": {
+    "simulation_version": "1.0.0",
+    "random_state": 42,
+    "dataset_path": "data/recovery/recovery_outcomes.csv",
+    "dataset_sha256": "4224da5987e369ad526039c045bc545f4202e49e2b1366c8758288ad84231fff",
+    "dataset_records": 20000,
+    "warmup_records": 14047,
+    "evaluation_records": 5953,
+    "warmup_proportion": 0.7,
+    "evaluation_proportion": 0.3,
+    "split_method": "PAYMENT_GROUP_SHUFFLE_SPLIT",
+    "temporal_generalization_verified": false,
+    "payment_group_overlap": 0,
+    "decision_overlap": 0,
+    "context_features": [
+      "predicted_cause",
+      "payment_method",
+      "amount",
+      "diagnosis_confidence",
+      "bank_success_rate_1h",
+      "customer_success_rate_30d",
+      "attempt_number"
+    ],
+    "prohibited_decision_features": [
+      "eligible_actions",
+      "selected_action",
+      "outcome_timestamp",
+      "recovery_success",
+      "recovered_amount",
+      "recovery_time_minutes",
+      "recovery_cost",
+      "reward"
+    ],
+    "confidence_source": "RECORDED_SYNTHETIC_CONFIDENCE_UNVERIFIED",
+    "recorded_confidence_verified": false,
+    "full_diagnosis_features_available": false,
+    "missing_raw_diagnosis_features": [
+      "amount_bucket",
+      "bank_failure_count_1h",
+      "customer_failure_count_7d",
+      "day_of_week",
+      "error_reason",
+      "error_source",
+      "error_step",
+      "hour_of_day",
+      "is_maintenance_window",
+      "is_month_end",
+      "method_success_rate_1h"
+    ],
+    "logged_action_propensity_available": false,
+    "historical_posterior_initialization_allowed": false,
+    "counterfactual_outcomes_available": false,
+    "evaluation_mode": "CONTROLLED_SIMULATION",
+    "outcome_source": "EXPLICIT_SIMULATOR_PENDING_STAGE_03",
+    "benchmark_repetitions": 10,
+    "benchmark_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "common_random_numbers_required": true,
+    "independent_policy_states_required": true,
+    "evaluation_outcomes_used_for_initialization": false,
+    "automatic_payment_retry_allowed": false
+  },
+  "action_parameters": {
+    "IMMEDIATE_RETRY": {
+      "cost": 1.0,
+      "duration": 2.0
+    },
+    "DELAYED_RETRY": {
+      "cost": 1.5,
+      "duration": 30.0
+    },
+    "REQUEST_REAUTHENTICATION": {
+      "cost": 2.0,
+      "duration": 15.0
+    },
+    "REQUEST_CORRECTION": {
+      "cost": 2.0,
+      "duration": 20.0
+    },
+    "NOTIFY_CUSTOMER": {
+      "cost": 0.5,
+      "duration": 60.0
+    },
+    "ESCALATE_MERCHANT": {
+      "cost": 5.0,
+      "duration": 120.0
+    },
+    "MANUAL_REVIEW": {
+      "cost": 8.0,
+      "duration": 180.0
+    },
+    "STOP_RETRY": {
+      "cost": 0.0,
+      "duration": 0.0
+    },
+    "NO_ACTION": {
+      "cost": 0.0,
+      "duration": 0.0
+    }
+  },
+  "cause_action_probabilities": {
+    "AUTH_TIMEOUT": {
+      "IMMEDIATE_RETRY": 0.45,
+      "DELAYED_RETRY": 0.58,
+      "REQUEST_REAUTHENTICATION": 0.76,
+      "NOTIFY_CUSTOMER": 0.35
+    },
+    "BANK_DOWNTIME": {
+      "IMMEDIATE_RETRY": 0.15,
+      "DELAYED_RETRY": 0.78,
+      "NOTIFY_CUSTOMER": 0.4,
+      "ESCALATE_MERCHANT": 0.45
+    },
+    "INSUFFICIENT_FUNDS": {
+      "DELAYED_RETRY": 0.48,
+      "NOTIFY_CUSTOMER": 0.62
+    },
+    "MERCHANT_ERROR": {
+      "REQUEST_CORRECTION": 0.6,
+      "ESCALATE_MERCHANT": 0.8,
+      "NOTIFY_CUSTOMER": 0.25
+    },
+    "NETWORK_TRANSIENT": {
+      "IMMEDIATE_RETRY": 0.75,
+      "DELAYED_RETRY": 0.7,
+      "NOTIFY_CUSTOMER": 0.3
+    },
+    "PERMANENT_DECLINE": {},
+    "WRONG_CREDENTIALS": {
+      "REQUEST_CORRECTION": 0.78,
+      "REQUEST_REAUTHENTICATION": 0.65,
+      "NOTIFY_CUSTOMER": 0.5
+    }
+  },
+  "rule_based_preferences": {
+    "AUTH_TIMEOUT": [
+      "REQUEST_REAUTHENTICATION",
+      "DELAYED_RETRY",
+      "IMMEDIATE_RETRY"
+    ],
+    "BANK_DOWNTIME": [
+      "DELAYED_RETRY",
+      "NOTIFY_CUSTOMER",
+      "ESCALATE_MERCHANT"
+    ],
+    "INSUFFICIENT_FUNDS": [
+      "NOTIFY_CUSTOMER",
+      "DELAYED_RETRY"
+    ],
+    "MERCHANT_ERROR": [
+      "ESCALATE_MERCHANT",
+      "REQUEST_CORRECTION"
+    ],
+    "NETWORK_TRANSIENT": [
+      "IMMEDIATE_RETRY",
+      "DELAYED_RETRY"
+    ],
+    "PERMANENT_DECLINE": [
+      "STOP_RETRY"
+    ],
+    "WRONG_CREDENTIALS": [
+      "REQUEST_CORRECTION",
+      "REQUEST_REAUTHENTICATION",
+      "NOTIFY_CUSTOMER"
+    ]
+  },
+  "robustness_scenarios": {
+    "REFERENCE": {},
+    "LOWER_RECOVERY_PROBABILITY": {
+      "probability_shift": -0.15
+    },
+    "HIGHER_RECOVERY_COST": {
+      "cost_multiplier": 2.0
+    },
+    "SLOWER_RECOVERY": {
+      "duration_multiplier": 2.0
+    },
+    "STRICT_CONFIDENCE_ROUTING": {
+      "synthetic_confidence_threshold": 0.9
+    },
+    "COMBINED_ADVERSE_CONDITIONS": {
+      "probability_shift": -0.15,
+      "cost_multiplier": 2.0,
+      "duration_multiplier": 2.0,
+      "synthetic_confidence_threshold": 0.9
+    }
+  },
+  "robustness_seeds": [
+    42,
+    43,
+    44
+  ],
+  "robustness_sample_size": 1000,
+  "limitations": [
+    "Synthetic recovery probabilities and costs",
+    "Recorded diagnosis correctness assumed",
+    "Synthetic confidence routing thresholds",
+    "Synthetic operational permissions",
+    "One recovery decision per payment",
+    "Online evaluation learning enabled",
+    "No real-world causal recovery lift established",
+    "Expected regret based on assumed probabilities",
+    "Immediate simulated feedback",
+    "No multi-attempt payment lifecycle simulation"
+  ]
+}

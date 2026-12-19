@@ -1,0 +1,15 @@
+Property,Value
+Recovery Policy Version,1.0.0
+Simulation Version,1.0.0
+Random State,42
+Thompson Prior Alpha,1.0
+Thompson Prior Beta,1.0
+Warm-Up Proportion,0.7
+Evaluation Proportion,0.3
+Benchmark Repetitions,10
+Maximum Retry Attempts,3
+Success Reward,1
+Failure Reward,0
+Simulation Mode,True
+Automatic Payment Retry Allowed,False
+Deployment Status,NOT_APPROVED

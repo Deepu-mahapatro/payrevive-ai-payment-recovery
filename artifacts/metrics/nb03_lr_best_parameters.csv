@@ -1,0 +1,5 @@
+Parameter,Best Value
+C,10.0
+class_weight,None
+max_iter,3000
+solver,lbfgs

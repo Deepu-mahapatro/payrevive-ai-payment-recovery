@@ -1,0 +1,41 @@
+Verification,Status
+Stage 1 completed,PASSED
+Processed SHAP dimensions valid,PASSED
+Engineered SHAP dimensions valid,PASSED
+Original SHAP dimensions valid,PASSED
+Base value dimensions valid,PASSED
+Processed SHAP values finite,PASSED
+Engineered SHAP values finite,PASSED
+Original SHAP values finite,PASSED
+Base values finite,PASSED
+All processed features mapped,PASSED
+All engineered features represented,PASSED
+All original features represented,PASSED
+Global importance contains 44 features,PASSED
+Class-wise importance contains 308 records,PASSED
+Engineered importance contains 18 features,PASSED
+Original importance contains 14 features,PASSED
+Global importance values nonnegative,PASSED
+Global importance percentages sum to 100,PASSED
+Global and class-wise importance consistent,PASSED
+Engineered signed contributions preserved,PASSED
+Original signed contributions preserved,PASSED
+Processed model score additivity,PASSED
+Engineered model score additivity,PASSED
+Original model score additivity,PASSED
+Original probabilities valid,PASSED
+Calibrated probabilities valid,PASSED
+Original probabilities match Notebook 04,PASSED
+Calibrated probabilities match Notebook 04,PASSED
+All seven actual classes represented,PASSED
+Seven class explanation objects generated,PASSED
+Numerical dependence report complete,PASSED
+Categorical dependence record counts valid,PASSED
+Class-wise direction report complete,PASSED
+Direction percentages sum to 100,PASSED
+Repeated SHAP values consistent,PASSED
+Repeated SHAP baseline values consistent,PASSED
+Unsupported categories receive LOW confidence,PASSED
+Automatic payment retry remains disabled,PASSED
+All planned Stage 2 visualizations generated,PASSED
+Existing model dependencies unchanged,PASSED

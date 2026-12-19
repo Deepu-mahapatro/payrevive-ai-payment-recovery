@@ -1,0 +1,28 @@
+Property,Value
+Stage,Stage 1
+Status,COMPLETED
+Recovery Policy Version,1.0.0
+Model Version,1.0.0
+Model Family,XGBoost
+Calibration Method,Sigmoid
+Original Diagnosis Features,14
+Processed Diagnosis Features,44
+Failure Cause Classes,7
+Recovery Dataset Records,20000
+Unique Payments,5998
+Observed Recovery Actions,8
+Recovery Context Features,7
+Warm-Up Records,14047
+Evaluation Records,5953
+Payment Group Overlap,0
+Decision Overlap,0
+Recorded Confidence Verified,False
+Full Diagnosis Features Available,False
+Registered Visualizations,10
+Total Verification Checks,42
+Passed Checks,42
+Failed Checks,0
+Simulation Mode,True
+Automatic Payment Retry Allowed,False
+Deployment Status,NOT_APPROVED
+Next Stage,Context-Aware Recovery Policy Development

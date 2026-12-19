@@ -1,0 +1,113 @@
+Model,Parameter,Value
+Baseline Logistic Regression,C,1.0
+Baseline Logistic Regression,class_weight,None
+Baseline Logistic Regression,dual,False
+Baseline Logistic Regression,fit_intercept,True
+Baseline Logistic Regression,intercept_scaling,1
+Baseline Logistic Regression,l1_ratio,None
+Baseline Logistic Regression,max_iter,1000
+Baseline Logistic Regression,multi_class,deprecated
+Baseline Logistic Regression,n_jobs,None
+Baseline Logistic Regression,penalty,l2
+Baseline Logistic Regression,random_state,42
+Baseline Logistic Regression,solver,lbfgs
+Baseline Logistic Regression,tol,0.0001
+Baseline Logistic Regression,verbose,0
+Baseline Logistic Regression,warm_start,False
+Optimized Logistic Regression,C,10.0
+Optimized Logistic Regression,class_weight,None
+Optimized Logistic Regression,dual,False
+Optimized Logistic Regression,fit_intercept,True
+Optimized Logistic Regression,intercept_scaling,1
+Optimized Logistic Regression,l1_ratio,None
+Optimized Logistic Regression,max_iter,3000
+Optimized Logistic Regression,multi_class,deprecated
+Optimized Logistic Regression,n_jobs,None
+Optimized Logistic Regression,penalty,l2
+Optimized Logistic Regression,random_state,42
+Optimized Logistic Regression,solver,lbfgs
+Optimized Logistic Regression,tol,0.0001
+Optimized Logistic Regression,verbose,0
+Optimized Logistic Regression,warm_start,False
+Baseline XGBoost,objective,multi:softprob
+Baseline XGBoost,base_score,None
+Baseline XGBoost,booster,None
+Baseline XGBoost,callbacks,None
+Baseline XGBoost,colsample_bylevel,None
+Baseline XGBoost,colsample_bynode,None
+Baseline XGBoost,colsample_bytree,0.8
+Baseline XGBoost,device,None
+Baseline XGBoost,early_stopping_rounds,None
+Baseline XGBoost,enable_categorical,True
+Baseline XGBoost,eval_metric,mlogloss
+Baseline XGBoost,feature_types,None
+Baseline XGBoost,feature_weights,None
+Baseline XGBoost,gamma,0
+Baseline XGBoost,grow_policy,None
+Baseline XGBoost,importance_type,None
+Baseline XGBoost,interaction_constraints,None
+Baseline XGBoost,learning_rate,0.1
+Baseline XGBoost,max_bin,None
+Baseline XGBoost,max_cat_threshold,None
+Baseline XGBoost,max_cat_to_onehot,None
+Baseline XGBoost,max_delta_step,None
+Baseline XGBoost,max_depth,4
+Baseline XGBoost,max_leaves,None
+Baseline XGBoost,min_child_weight,1
+Baseline XGBoost,missing,nan
+Baseline XGBoost,monotone_constraints,None
+Baseline XGBoost,multi_strategy,None
+Baseline XGBoost,n_estimators,100
+Baseline XGBoost,n_jobs,1
+Baseline XGBoost,num_parallel_tree,None
+Baseline XGBoost,random_state,42
+Baseline XGBoost,reg_alpha,0
+Baseline XGBoost,reg_lambda,1
+Baseline XGBoost,sampling_method,None
+Baseline XGBoost,scale_pos_weight,None
+Baseline XGBoost,subsample,0.8
+Baseline XGBoost,tree_method,hist
+Baseline XGBoost,validate_parameters,None
+Baseline XGBoost,verbosity,0
+Baseline XGBoost,num_class,7
+Optimized XGBoost,objective,multi:softprob
+Optimized XGBoost,base_score,None
+Optimized XGBoost,booster,None
+Optimized XGBoost,callbacks,None
+Optimized XGBoost,colsample_bylevel,None
+Optimized XGBoost,colsample_bynode,None
+Optimized XGBoost,colsample_bytree,1.0
+Optimized XGBoost,device,None
+Optimized XGBoost,early_stopping_rounds,None
+Optimized XGBoost,enable_categorical,True
+Optimized XGBoost,eval_metric,mlogloss
+Optimized XGBoost,feature_types,None
+Optimized XGBoost,feature_weights,None
+Optimized XGBoost,gamma,0.1
+Optimized XGBoost,grow_policy,None
+Optimized XGBoost,importance_type,None
+Optimized XGBoost,interaction_constraints,None
+Optimized XGBoost,learning_rate,0.1
+Optimized XGBoost,max_bin,None
+Optimized XGBoost,max_cat_threshold,None
+Optimized XGBoost,max_cat_to_onehot,None
+Optimized XGBoost,max_delta_step,None
+Optimized XGBoost,max_depth,3
+Optimized XGBoost,max_leaves,None
+Optimized XGBoost,min_child_weight,5
+Optimized XGBoost,missing,nan
+Optimized XGBoost,monotone_constraints,None
+Optimized XGBoost,multi_strategy,None
+Optimized XGBoost,n_estimators,300
+Optimized XGBoost,n_jobs,1
+Optimized XGBoost,num_parallel_tree,None
+Optimized XGBoost,random_state,42
+Optimized XGBoost,reg_alpha,0.1
+Optimized XGBoost,reg_lambda,1
+Optimized XGBoost,sampling_method,None
+Optimized XGBoost,scale_pos_weight,None
+Optimized XGBoost,subsample,1.0
+Optimized XGBoost,tree_method,hist
+Optimized XGBoost,validate_parameters,None
+Optimized XGBoost,verbosity,0
+Optimized XGBoost,num_class,7
