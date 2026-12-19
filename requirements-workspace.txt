@@ -1,0 +1,6 @@
+-r requirements.txt
+cryptography>=42
+PyJWT[crypto]>=2.10,<3
+pytest-cov
+
+socksio>=1.0,<2
