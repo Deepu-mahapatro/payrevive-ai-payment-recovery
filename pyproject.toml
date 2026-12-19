@@ -1,0 +1,43 @@
+[tool.pytest.ini_options]
+
+minversion = "8.0"
+
+testpaths = ["tests"]
+
+python_files = ["test_*.py"]
+
+python_classes = ["Test*"]
+
+python_functions = ["test_*"]
+
+pythonpath = ["."]
+
+addopts = "-ra --strict-markers --strict-config"
+
+markers = [
+    "unit: isolated component tests",
+    "integration: combined pipeline tests",
+    "regression: existing behavior verification",
+    "simulation: synthetic simulation tests",
+    "slow: computationally intensive tests",
+    "safety: recovery safety verification",
+]
+
+[tool.coverage.run]
+
+source = ["app"]
+
+branch = true
+
+omit = [
+    "*/__init__.py",
+    "*/__pycache__/*",
+]
+
+[tool.coverage.report]
+
+show_missing = true
+
+skip_covered = false
+
+precision = 2
